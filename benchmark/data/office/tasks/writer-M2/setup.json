@@ -1,0 +1,10 @@
+{
+  "inputs": [
+    {
+      "src": "inputs/Contract_MSA_Northwind.docx",
+      "dst": "/home/user/Desktop/office/writer-M2/Contract_MSA_Northwind.docx",
+      "sha256": "64165bb42f42887c9264dae03bd21e989258483eb19b6288efe2ae059efde545"
+    }
+  ],
+  "open": "/home/user/Desktop/office/writer-M2/Contract_MSA_Northwind.docx"
+}

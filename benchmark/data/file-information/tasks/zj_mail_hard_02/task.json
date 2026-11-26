@@ -1,0 +1,5 @@
+{
+  "id": "zj_mail_hard_02",
+  "instruction": "From both Inbox and Holding, move Project update messages from Orion Lead into Projects/Orion, mark them unread and starred and give exactly Work and To Do. Move Project update messages from Vega Lead into Projects/Vega, mark them read and unstarred and give exactly Work. Keep updates from Observer in their original folders. Preserve the existing Keep messages in Projects/Orion and Projects/Vega. Work only in Thunderbird's Local Folders using GUI controls, without entering text. All destination folders and standard tags already exist. Preserve every message's sender, subject, date and body, and do not send email. Unless explicitly requested, leave each message's folder, read status, star and tags unchanged. Automatic marking-as-read on selection is disabled.",
+  "difficulty": "hard"
+}

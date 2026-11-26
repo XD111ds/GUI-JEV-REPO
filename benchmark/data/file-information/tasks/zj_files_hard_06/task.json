@@ -1,0 +1,5 @@
+{
+  "id": "zj_files_hard_06",
+  "instruction": "Send the obsolete Library/Docs/Setup.txt and Library/Images/Front.png to Trash. Extract Manuals.zip and Media.zip in Workspace. Move Manuals/Setup.txt and User.txt into Library/Docs, and Media/Front.png and Side.png into Library/Images. Copy the new Library/Docs/Setup.txt into Delivery, retaining the library copy. Recover License.txt from Trash into Library/Docs; its old location was Recovery/License.txt. Keep both ZIPs, the emptied Manuals and Media folders and all KEEP files. Use only the graphical file manager without entering text. Keep all file contents intact. Leave every unmentioned item in place and leave no extra copies. All named destinations already exist unless they are created by extracting an archive.",
+  "difficulty": "hard"
+}

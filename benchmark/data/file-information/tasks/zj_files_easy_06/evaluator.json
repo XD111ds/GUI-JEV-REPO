@@ -1,0 +1,21 @@
+{
+  "final_directories": [
+    "Release"
+  ],
+  "files": {
+    "file-001": {
+      "final": [
+        "Release/Release-Notes.txt"
+      ],
+      "trash": false,
+      "final_mode": 292
+    },
+    "file-002": {
+      "final": [
+        "Release/Editable-Draft.txt"
+      ],
+      "trash": false,
+      "final_mode": 420
+    }
+  }
+}

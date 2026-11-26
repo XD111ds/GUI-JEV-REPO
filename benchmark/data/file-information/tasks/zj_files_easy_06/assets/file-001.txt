@@ -1,0 +1,2 @@
+Protect a release note from editing: Release-Notes.txt
+Original task-owned content; preserve this file.

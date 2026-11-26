@@ -1,0 +1,5 @@
+{
+  "id": "calc-H3",
+  "instruction": "Staff_Survey_2026.xlsx is open. HR wants one chart per question on the Survey sheet. For each of the 6 questions, insert a pie chart of that question's answers (all of its answer options with their Responses counts). Every pie must show data labels as percentages. Place each chart to the right of its own question without covering the question text: the top edge of the chart must lie within that question's block (from the question row down to the row before the next question) and its left edge must be in column E or further right. Do not change any cell values or the Notes sheet, and do not add any other charts or sheets. Save the file in place, keeping its current format.",
+  "difficulty": "medium"
+}

@@ -1,0 +1,5 @@
+{
+  "id": "writer-M2",
+  "instruction": "Contract_MSA_Northwind.docx is open. It contains tracked changes from three reviewers. Accept every change made by Anna Weber (Legal) and reject every change made by Tom Fischer (Sales). Leave the changes made by Kevin Osei (Finance) pending: do not accept or reject them, because Finance will review them separately. Make no other edits. Save the file in place, keeping its current format.",
+  "difficulty": "easy"
+}

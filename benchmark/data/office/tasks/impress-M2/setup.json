@@ -1,0 +1,10 @@
+{
+  "inputs": [
+    {
+      "src": "inputs/Northwind_Q3_QBR.pptx",
+      "dst": "/home/user/Desktop/office/impress-M2/Northwind_Q3_QBR.pptx",
+      "sha256": "4a714860ec048214c85f6408085326a43a63a3c4c6b39338c93d5fab1dffe28d"
+    }
+  ],
+  "open": "/home/user/Desktop/office/impress-M2/Northwind_Q3_QBR.pptx"
+}

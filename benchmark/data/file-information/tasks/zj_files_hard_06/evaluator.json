@@ -1,0 +1,76 @@
+{
+  "final_directories": [
+    "Delivery",
+    "Library",
+    "Library/Docs",
+    "Library/Images",
+    "Manuals",
+    "Media",
+    "Recovery"
+  ],
+  "files": {
+    "file-001": {
+      "final": [
+        "Manuals.zip"
+      ],
+      "trash": false
+    },
+    "file-002": {
+      "final": [
+        "Library/Docs/Setup.txt",
+        "Delivery/Setup.txt"
+      ],
+      "trash": false
+    },
+    "file-003": {
+      "final": [
+        "Library/Docs/User.txt"
+      ],
+      "trash": false
+    },
+    "file-004": {
+      "final": [
+        "Media.zip"
+      ],
+      "trash": false
+    },
+    "file-005": {
+      "final": [
+        "Library/Images/Front.png"
+      ],
+      "trash": false
+    },
+    "file-006": {
+      "final": [
+        "Library/Images/Side.png"
+      ],
+      "trash": false
+    },
+    "file-007": {
+      "final": [],
+      "trash": true
+    },
+    "file-008": {
+      "final": [],
+      "trash": true
+    },
+    "file-009": {
+      "final": [
+        "Library/Docs/License.txt"
+      ],
+      "trash": false
+    },
+    "file-010": {
+      "final": [
+        "Library/Docs/KEEP-Index.txt"
+      ],
+      "trash": false
+    },
+    "file-011": {
+      "final": [
+        "Delivery/KEEP-Contact.txt"
+      ],
+      "trash": false
+    }
+  }
+}

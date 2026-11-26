@@ -1,0 +1,113 @@
+{
+ "order": [
+  "Q3 2026 Quarterly Business Review",
+  "Agenda",
+  "Q3 Highlights",
+  "Revenue by Region",
+  "Gross Margin",
+  "Customer Metrics",
+  "Q4 Outlook",
+  "Appendix: Regional Detail",
+  "Thank You"
+ ],
+ "slides": [
+  {
+   "title": "Q3 2026 Quarterly Business Review",
+   "texts": [
+    "Northwind Traders, EMEA region\nExecutive team meeting, October 2026",
+    "Q3 2026 Quarterly Business Review"
+   ],
+   "n_shapes": 2,
+   "layout": "Title Slide"
+  },
+  {
+   "title": "Agenda",
+   "texts": [
+    "Agenda",
+    "Q3 Highlights\nRevenue by Region\nGross Margin\nCustomer Metrics\nQ4 Outlook\nAppendix: Regional Detail"
+   ],
+   "n_shapes": 2,
+   "layout": "Title and Content"
+  },
+  {
+   "title": "Q3 Highlights",
+   "texts": [
+    "Q3 Highlights",
+    "Revenue 48.6 million EUR, up 7% on Q3 2025\nTwo new distribution contracts signed in Poland\nOnline orders now 31% of revenue"
+   ],
+   "n_shapes": 2,
+   "layout": "Title and Content"
+  },
+  {
+   "title": "Revenue by Region",
+   "texts": [
+    "DACH 17.9 million EUR (+5%)\nNordics 11.2 million EUR (+9%)\nSouthern Europe 19.5 million EUR (+8%)",
+    "Revenue by Region"
+   ],
+   "n_shapes": 2,
+   "layout": "Title and Content (2024)"
+  },
+  {
+   "title": "Gross Margin",
+   "texts": [
+    "Gross Margin",
+    "Gross margin 38.4%, down 0.6 points\nFreight costs up 4% after the carrier change\nPrice review planned for January"
+   ],
+   "n_shapes": 2,
+   "layout": "Title and Content"
+  },
+  {
+   "title": "Customer Metrics",
+   "texts": [
+    "Active customers 12,840 (+6%)\nNet promoter score 47 (target 45)\nAverage order value 312 EUR",
+    "Customer Metrics"
+   ],
+   "n_shapes": 2,
+   "layout": "Title and Content (2024)"
+  },
+  {
+   "title": "Q4 Outlook",
+   "texts": [
+    "Q4 Outlook",
+    "Revenue forecast 52 to 54 million EUR\nPeak season staffing confirmed for the Lyon warehouse\nMargin recovery expected from December"
+   ],
+   "n_shapes": 2,
+   "layout": "Title and Content (2024)"
+  },
+  {
+   "title": "Appendix: Regional Detail",
+   "texts": [
+    "Appendix: Regional Detail",
+    "DACH: 3,910 customers, 41 sales staff\nNordics: 2,470 customers, 22 sales staff\nSouthern Europe: 6,460 customers, 58 sales staff"
+   ],
+   "n_shapes": 2,
+   "layout": "Title and Content (2024)"
+  },
+  {
+   "title": "Thank You",
+   "texts": [
+    "Questions and discussion\nemea.finance@northwind.example",
+    "Thank You"
+   ],
+   "n_shapes": 2,
+   "layout": "Title Slide"
+  }
+ ],
+ "legacy": [
+  "Revenue by Region",
+  "Customer Metrics",
+  "Q4 Outlook",
+  "Appendix: Regional Detail"
+ ],
+ "no_footer": [
+  "Q3 2026 Quarterly Business Review",
+  "Thank You"
+ ],
+ "title_slide_layout": [
+  "Q3 2026 Quarterly Business Review",
+  "Thank You"
+ ],
+ "brand_band": "1F3864",
+ "legacy_bg": "F3EAD7",
+ "input_sha256": "4a714860ec048214c85f6408085326a43a63a3c4c6b39338c93d5fab1dffe28d"
+}

@@ -1,0 +1,81 @@
+{
+  "task_id": "zj_mail_medium_01",
+  "kind": "mail",
+  "folders": [
+    "Design",
+    "Facilities",
+    "Finance",
+    "Inbox",
+    "Trash",
+    "Unsent Messages"
+  ],
+  "messages": [
+    {
+      "key": "message-001",
+      "asset": "assets/message-001.eml",
+      "subject": "Status update",
+      "initial_folder": "Inbox",
+      "initial_read": false,
+      "initial_starred": false,
+      "initial_tags": []
+    },
+    {
+      "key": "message-002",
+      "asset": "assets/message-002.eml",
+      "subject": "Status update",
+      "initial_folder": "Inbox",
+      "initial_read": false,
+      "initial_starred": false,
+      "initial_tags": []
+    },
+    {
+      "key": "message-003",
+      "asset": "assets/message-003.eml",
+      "subject": "Status update",
+      "initial_folder": "Inbox",
+      "initial_read": false,
+      "initial_starred": false,
+      "initial_tags": []
+    },
+    {
+      "key": "message-004",
+      "asset": "assets/message-004.eml",
+      "subject": "Status update",
+      "initial_folder": "Inbox",
+      "initial_read": false,
+      "initial_starred": false,
+      "initial_tags": []
+    },
+    {
+      "key": "message-005",
+      "asset": "assets/message-005.eml",
+      "subject": "Keep - general reference",
+      "initial_folder": "Inbox",
+      "initial_read": true,
+      "initial_starred": true,
+      "initial_tags": []
+    }
+  ],
+  "assets": {
+    "assets/message-001.eml": {
+      "sha256": "ed800ca19034136e61aaf27907b0f3a225382f16af1148a36b584dfa4798a92f",
+      "bytes": 450
+    },
+    "assets/message-002.eml": {
+      "sha256": "43a224741ad851dbdb721a6f184593e1af2d447e7c589f7fc0adb75bb4d88d43",
+      "bytes": 448
+    },
+    "assets/message-003.eml": {
+      "sha256": "d6eec07ce2920b296c71e4ba6c34f53da5fa5d35b02eb5f96e1dc8216fc406d1",
+      "bytes": 456
+    },
+    "assets/message-004.eml": {
+      "sha256": "faa72423393c97e84e4d62e77866872f9415ad2b8a45021f4c54f2224b63540f",
+      "bytes": 450
+    },
+    "assets/message-005.eml": {
+      "sha256": "64fac05267361edfb097a2bbee4429d64c9e4569d905ca1be3f8127bff47490a",
+      "bytes": 473
+    }
+  }
+}

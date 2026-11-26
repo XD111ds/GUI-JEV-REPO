@@ -1,0 +1,5 @@
+{
+  "id": "calc-M2",
+  "instruction": "AP_Invoice_Register_Oct2026.xlsx is open. Before the payment run, accounts payable must find invoices that were entered more than once. Create a pivot table on a new sheet that lists each Invoice No from the Invoices sheet with the number of times it occurs (Invoice No as the row field and Count of Invoice No as the data field). Then, on the Invoices sheet, give every row whose Invoice No occurs more than once the background color Yellow (columns A to F of that row), and give no other cell a background color. Do not sort, delete, hide or edit any rows of the Invoices sheet, and leave the Vendors and Notes sheets unchanged. Save the file in place, keeping its current format.",
+  "difficulty": "hard"
+}

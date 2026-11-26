@@ -1,0 +1,74 @@
+{
+  "task_id": "zj_mail_medium_02",
+  "kind": "mail",
+  "folders": [
+    "Inbox",
+    "Trash",
+    "Unsent Messages"
+  ],
+  "messages": [
+    {
+      "key": "message-001",
+      "asset": "assets/message-001.eml",
+      "subject": "Action - contract",
+      "initial_folder": "Inbox",
+      "initial_read": false,
+      "initial_starred": false,
+      "initial_tags": [
+        "$label5"
+      ]
+    },
+    {
+      "key": "message-002",
+      "asset": "assets/message-002.eml",
+      "subject": "Action - itinerary",
+      "initial_folder": "Inbox",
+      "initial_read": false,
+      "initial_starred": false,
+      "initial_tags": [
+        "$label1"
+      ]
+    },
+    {
+      "key": "message-003",
+      "asset": "assets/message-003.eml",
+      "subject": "Done - catering",
+      "initial_folder": "Inbox",
+      "initial_read": false,
+      "initial_starred": true,
+      "initial_tags": [
+        "$label2",
+        "$label4"
+      ]
+    },
+    {
+      "key": "message-004",
+      "asset": "assets/message-004.eml",
+      "subject": "Keep - escalation",
+      "initial_folder": "Inbox",
+      "initial_read": false,
+      "initial_starred": true,
+      "initial_tags": [
+        "$label1"
+      ]
+    }
+  ],
+  "assets": {
+    "assets/message-001.eml": {
+      "sha256": "914902017d3d23d20dc5cb3a4931a80ffe982b60981db808d3cf03836a8941e3",
+      "bytes": 459
+    },
+    "assets/message-002.eml": {
+      "sha256": "c0c2d3fddc7c7299f342fd2e74c1de0d8b221ae55a2fd01e1ae2e3f18f6efaf7",
+      "bytes": 461
+    },
+    "assets/message-003.eml": {
+      "sha256": "216312300647a7929ae10e467a42dcde365cff766e63056b092bd8f39419a931",
+      "bytes": 455
+    },
+    "assets/message-004.eml": {
+      "sha256": "559de513f70d96ef61d4430a843ad94c2b73d9b5bf5bc3d976532fc9b72945df",
+      "bytes": 459
+    }
+  }
+}

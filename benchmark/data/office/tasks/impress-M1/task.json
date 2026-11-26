@@ -1,0 +1,5 @@
+{
+  "id": "impress-M1",
+  "instruction": "Woodgrove_Atlas_SteerCo.pptx is open. Tidy this deck up for tomorrow's steering committee. Some topics appear twice: keep only the most recent version of each (the latest \"as of\" date in the title) and delete the older slide. Put the section slides in the order listed on the Agenda slide; the cover and the Agenda stay first and the Thank You slide comes last. A few section slides were built on the Two Content layout by mistake (their text sits in the left half next to an empty box): every section slide must use the Title, Content layout, while the cover and the Thank You slide keep the Title Slide layout. Do not change the text of any slide. Save the file in place, keeping its current format.",
+  "difficulty": "medium"
+}

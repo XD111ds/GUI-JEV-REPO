@@ -1,0 +1,10 @@
+{
+  "inputs": [
+    {
+      "src": "inputs/Closeout_Report_WMS.docx",
+      "dst": "/home/user/Desktop/office/writer-M1/Closeout_Report_WMS.docx",
+      "sha256": "2a09895f35f16502482faac7d62db3459218a8396b13e26847f3ba172e1cd849"
+    }
+  ],
+  "open": "/home/user/Desktop/office/writer-M1/Closeout_Report_WMS.docx"
+}

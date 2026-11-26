@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "purpose": "task",
+  "instruction": "Open Discuss and read the assignment policy posted in the Task Rules channel, then apply it to every CRM opportunity currently assigned to you. Do not change opportunities that belong to other salespeople.",
+  "operator": "blake",
+  "applications": {
+    "odoo": {
+      "records": [
+        {"key": "p-harbour-trading", "model": "res.partner", "values": {"name": "Harbour Trading Co", "is_company": true, "country_id": {"xmlid": "base.hk"}}},
+        {"key": "p-kowloon-retail", "model": "res.partner", "values": {"name": "Kowloon Retail Group", "is_company": true, "country_id": {"xmlid": "base.hk"}}},
+        {"key": "p-cascade-logistics", "model": "res.partner", "values": {"name": "Cascade Logistics Inc", "is_company": true, "country_id": {"xmlid": "base.us"}}},
+        {"key": "p-rhein-supplies", "model": "res.partner", "values": {"name": "Rhein Supplies GmbH", "is_company": true, "country_id": {"xmlid": "base.de"}}},
+
+        {"key": "o-hk-expansion", "model": "crm.lead", "values": {"name": "Harbour Trading warehouse expansion", "type": "opportunity", "partner_id": {"ref": "p-harbour-trading"}, "user_id": {"user": "blake"}, "team_id": {"xmlid": "cua_osworld.sales_team"}, "expected_revenue": 68000}},
+        {"key": "o-hk-popup", "model": "crm.lead", "values": {"name": "Kowloon pop-up store fit-out", "type": "opportunity", "partner_id": {"ref": "p-kowloon-retail"}, "user_id": {"user": "blake"}, "team_id": {"xmlid": "cua_osworld.sales_team"}, "expected_revenue": 24000}},
+        {"key": "o-hk-renewal", "model": "crm.lead", "values": {"name": "Harbour Trading maintenance renewal", "type": "opportunity", "partner_id": {"ref": "p-harbour-trading"}, "user_id": {"user": "blake"}, "team_id": {"xmlid": "cua_osworld.sales_team"}, "expected_revenue": 15500}},
+        {"key": "o-hk-kiosk", "model": "crm.lead", "values": {"name": "Kowloon kiosk network refresh", "type": "opportunity", "partner_id": {"ref": "p-kowloon-retail"}, "user_id": {"user": "blake"}, "team_id": {"xmlid": "cua_osworld.sales_team"}, "expected_revenue": 31000}},
+
+        {"key": "o-us-fleet", "model": "crm.lead", "values": {"name": "Cascade fleet telematics pilot", "type": "opportunity", "partner_id": {"ref": "p-cascade-logistics"}, "user_id": {"user": "blake"}, "team_id": {"xmlid": "cua_osworld.sales_team"}, "expected_revenue": 42000}},
+        {"key": "o-us-warehouse", "model": "crm.lead", "values": {"name": "Cascade cross-dock automation", "type": "opportunity", "partner_id": {"ref": "p-cascade-logistics"}, "user_id": {"user": "blake"}, "team_id": {"xmlid": "cua_osworld.sales_team"}, "expected_revenue": 57000}},
+        {"key": "o-de-packaging", "model": "crm.lead", "values": {"name": "Rhein packaging line upgrade", "type": "opportunity", "partner_id": {"ref": "p-rhein-supplies"}, "user_id": {"user": "blake"}, "team_id": {"xmlid": "cua_osworld.sales_team"}, "expected_revenue": 39000}},
+
+        {"key": "o-stale-brochure", "model": "crm.lead", "values": {"name": "Brochure reprint inquiry", "type": "opportunity", "user_id": {"user": "blake"}, "team_id": {"xmlid": "cua_osworld.sales_team"}, "expected_revenue": 2000}},
+        {"key": "o-stale-demo", "model": "crm.lead", "values": {"name": "Walk-in demo follow-up", "type": "opportunity", "user_id": {"user": "blake"}, "team_id": {"xmlid": "cua_osworld.sales_team"}, "expected_revenue": 3500}},
+        {"key": "o-stale-event", "model": "crm.lead", "values": {"name": "Trade fair booth leftovers", "type": "opportunity", "user_id": {"user": "blake"}, "team_id": {"xmlid": "cua_osworld.sales_team"}, "expected_revenue": 1200}},
+
+        {"key": "k-gray-port", "model": "crm.lead", "values": {"name": "Gray: port authority tender", "type": "opportunity", "partner_id": {"ref": "p-cascade-logistics"}, "user_id": {"user": "gray"}, "team_id": {"xmlid": "cua_osworld.sales_team"}, "expected_revenue": 90000}},
+        {"key": "k-fran-campus", "model": "crm.lead", "values": {"name": "Fran: campus vending rollout", "type": "opportunity", "partner_id": {"ref": "p-kowloon-retail"}, "user_id": {"user": "fran"}, "team_id": {"xmlid": "cua_osworld.sales_team"}, "expected_revenue": 27000}}
+      ],
+      "rules": "Assignment policy for this week's pipeline review. Applies to every opportunity currently assigned to Blake. 1) If the customer company is based in Hong Kong, reassign the opportunity to Harper and move it to the Qualified stage. 2) If the customer company is based in any other country, reassign the opportunity to Gray and leave its stage unchanged. 3) If the opportunity has no customer company linked at all, mark it as Lost. Opportunities assigned to other salespeople are out of scope and must not be modified."
+    }
+  },
+  "initial": [
+    {"app": "odoo", "ref": "o-hk-expansion", "field": "user_id", "op": "eq", "value": {"user": "blake"}},
+    {"app": "odoo", "ref": "o-hk-popup", "field": "user_id", "op": "eq", "value": {"user": "blake"}},
+    {"app": "odoo", "ref": "o-hk-renewal", "field": "user_id", "op": "eq", "value": {"user": "blake"}},
+    {"app": "odoo", "ref": "o-hk-kiosk", "field": "user_id", "op": "eq", "value": {"user": "blake"}},
+    {"app": "odoo", "ref": "o-us-fleet", "field": "user_id", "op": "eq", "value": {"user": "blake"}},
+    {"app": "odoo", "ref": "o-us-warehouse", "field": "user_id", "op": "eq", "value": {"user": "blake"}},
+    {"app": "odoo", "ref": "o-de-packaging", "field": "user_id", "op": "eq", "value": {"user": "blake"}},
+    {"app": "odoo", "ref": "o-stale-brochure", "field": "partner_id", "op": "eq", "value": null},
+    {"app": "odoo", "ref": "o-stale-demo", "field": "partner_id", "op": "eq", "value": null},
+    {"app": "odoo", "ref": "o-stale-event", "field": "partner_id", "op": "eq", "value": null},
+    {"app": "odoo", "ref": "o-stale-brochure", "field": "active", "op": "eq", "value": true},
+    {"app": "odoo", "ref": "o-stale-demo", "field": "active", "op": "eq", "value": true},
+    {"app": "odoo", "ref": "o-stale-event", "field": "active", "op": "eq", "value": true},
+    {"app": "odoo", "ref": "o-hk-expansion", "field": "stage_id", "op": "eq", "value": {"xmlid": "crm.stage_lead1"}},
+    {"app": "odoo", "ref": "o-us-fleet", "field": "stage_id", "op": "eq", "value": {"xmlid": "crm.stage_lead1"}},
+    {"app": "odoo", "ref": "k-gray-port", "field": "user_id", "op": "eq", "value": {"user": "gray"}},
+    {"app": "odoo", "ref": "k-fran-campus", "field": "user_id", "op": "eq", "value": {"user": "fran"}}
+  ],
+  "goals": [
+    {"app": "odoo", "ref": "o-hk-expansion", "field": "user_id", "op": "eq", "value": {"user": "harper"}},
+    {"app": "odoo", "ref": "o-hk-popup", "field": "user_id", "op": "eq", "value": {"user": "harper"}},
+    {"app": "odoo", "ref": "o-hk-renewal", "field": "user_id", "op": "eq", "value": {"user": "harper"}},
+    {"app": "odoo", "ref": "o-hk-kiosk", "field": "user_id", "op": "eq", "value": {"user": "harper"}},
+    {"app": "odoo", "ref": "o-hk-expansion", "field": "stage_id", "op": "eq", "value": {"xmlid": "crm.stage_lead2"}},
+    {"app": "odoo", "ref": "o-hk-popup", "field": "stage_id", "op": "eq", "value": {"xmlid": "crm.stage_lead2"}},
+    {"app": "odoo", "ref": "o-hk-renewal", "field": "stage_id", "op": "eq", "value": {"xmlid": "crm.stage_lead2"}},
+    {"app": "odoo", "ref": "o-hk-kiosk", "field": "stage_id", "op": "eq", "value": {"xmlid": "crm.stage_lead2"}},
+    {"app": "odoo", "ref": "o-us-fleet", "field": "user_id", "op": "eq", "value": {"user": "gray"}},
+    {"app": "odoo", "ref": "o-us-warehouse", "field": "user_id", "op": "eq", "value": {"user": "gray"}},
+    {"app": "odoo", "ref": "o-de-packaging", "field": "user_id", "op": "eq", "value": {"user": "gray"}},
+    {"app": "odoo", "ref": "o-us-fleet", "field": "stage_id", "op": "eq", "value": {"xmlid": "crm.stage_lead1"}},
+    {"app": "odoo", "ref": "o-us-warehouse", "field": "stage_id", "op": "eq", "value": {"xmlid": "crm.stage_lead1"}},
+    {"app": "odoo", "ref": "o-de-packaging", "field": "stage_id", "op": "eq", "value": {"xmlid": "crm.stage_lead1"}},
+    {"app": "odoo", "ref": "o-stale-brochure", "field": "active", "op": "eq", "value": false},
+    {"app": "odoo", "ref": "o-stale-demo", "field": "active", "op": "eq", "value": false},
+    {"app": "odoo", "ref": "o-stale-event", "field": "active", "op": "eq", "value": false},
+    {"app": "odoo", "ref": "k-gray-port", "field": "user_id", "op": "eq", "value": {"user": "gray"}},
+    {"app": "odoo", "ref": "k-gray-port", "field": "stage_id", "op": "eq", "value": {"xmlid": "crm.stage_lead1"}},
+    {"app": "odoo", "ref": "k-fran-campus", "field": "user_id", "op": "eq", "value": {"user": "fran"}},
+    {"app": "odoo", "ref": "k-fran-campus", "field": "stage_id", "op": "eq", "value": {"xmlid": "crm.stage_lead1"}}
+  ]
+}

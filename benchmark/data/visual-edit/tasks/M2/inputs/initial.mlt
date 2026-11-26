@@ -1,0 +1,157 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mlt LC_NUMERIC="C" version="7.4.0" producer="main_bin">
+  <profile description="HD 720p30" width="1280" height="720" progressive="1" sample_aspect_num="1" sample_aspect_den="1" display_aspect_num="16" display_aspect_den="9" frame_rate_num="30" frame_rate_den="1" colorspace="709" />
+  <producer id="black" in="0" out="299">
+    <property name="resource">0</property>
+    <property name="mlt_service">color</property>
+    <property name="length">300</property>
+    <property name="eof">pause</property>
+  </producer>
+  <producer id="shot01" in="0" out="299">
+    <property name="resource">shot01.mp4</property>
+    <property name="mlt_service">avformat</property>
+    <property name="length">300</property>
+    <property name="eof">pause</property>
+    <property name="audio_index">-1</property>
+    <property name="shotcut:caption">shot01.mp4</property>
+    <property name="seekable">1</property>
+    <filter in="0" out="299">
+      <property name="mlt_service">qtcrop</property>
+      <property name="shotcut:filter">cropRectangle</property>
+      <property name="rect">0 0 1280 720</property>
+      <property name="color">#00000000</property>
+      <property name="radius">0</property>
+    </filter>
+    <filter in="0" out="299">
+      <property name="mlt_service">affine</property>
+      <property name="shotcut:filter">affineSizePosition</property>
+      <property name="transition.rect">0 0 1280 720 1</property>
+      <property name="transition.fill">0</property>
+      <property name="transition.distort">0</property>
+      <property name="transition.valign">middle</property>
+      <property name="transition.halign">center</property>
+      <property name="transition.fix_rotate_x">0</property>
+      <property name="transition.threads">0</property>
+    </filter>
+  </producer>
+  <producer id="shot02" in="0" out="299">
+    <property name="resource">shot02.mp4</property>
+    <property name="mlt_service">avformat</property>
+    <property name="length">300</property>
+    <property name="eof">pause</property>
+    <property name="audio_index">-1</property>
+    <property name="shotcut:caption">shot02.mp4</property>
+    <property name="seekable">1</property>
+    <filter in="0" out="299">
+      <property name="mlt_service">qtcrop</property>
+      <property name="shotcut:filter">cropRectangle</property>
+      <property name="rect">0 0 1280 720</property>
+      <property name="color">#00000000</property>
+      <property name="radius">0</property>
+    </filter>
+    <filter in="0" out="299">
+      <property name="mlt_service">affine</property>
+      <property name="shotcut:filter">affineSizePosition</property>
+      <property name="transition.rect">0 0 1280 720 1</property>
+      <property name="transition.fill">0</property>
+      <property name="transition.distort">0</property>
+      <property name="transition.valign">middle</property>
+      <property name="transition.halign">center</property>
+      <property name="transition.fix_rotate_x">0</property>
+      <property name="transition.threads">0</property>
+    </filter>
+  </producer>
+  <producer id="shot03" in="0" out="299">
+    <property name="resource">shot03.mp4</property>
+    <property name="mlt_service">avformat</property>
+    <property name="length">300</property>
+    <property name="eof">pause</property>
+    <property name="audio_index">-1</property>
+    <property name="shotcut:caption">shot03.mp4</property>
+    <property name="seekable">1</property>
+    <filter in="0" out="299">
+      <property name="mlt_service">qtcrop</property>
+      <property name="shotcut:filter">cropRectangle</property>
+      <property name="rect">0 0 1280 720</property>
+      <property name="color">#00000000</property>
+      <property name="radius">0</property>
+    </filter>
+    <filter in="0" out="299">
+      <property name="mlt_service">affine</property>
+      <property name="shotcut:filter">affineSizePosition</property>
+      <property name="transition.rect">0 0 1280 720 1</property>
+      <property name="transition.fill">0</property>
+      <property name="transition.distort">0</property>
+      <property name="transition.valign">middle</property>
+      <property name="transition.halign">center</property>
+      <property name="transition.fix_rotate_x">0</property>
+      <property name="transition.threads">0</property>
+    </filter>
+  </producer>
+  <producer id="divider" in="0" out="299">
+    <property name="resource">divider.png</property>
+    <property name="mlt_service">qimage</property>
+    <property name="length">300</property>
+    <property name="eof">pause</property>
+    <property name="audio_index">-1</property>
+    <property name="shotcut:caption">divider.png</property>
+    <property name="seekable">1</property>
+  </producer>
+  <playlist id="main_bin">
+    <property name="xml_retain">1</property>
+    <entry producer="shot01" in="0" out="299" />
+    <entry producer="shot02" in="0" out="299" />
+    <entry producer="shot03" in="0" out="299" />
+    <entry producer="divider" in="0" out="299" />
+  </playlist>
+  <playlist id="background">
+    <entry producer="black" in="0" out="299" />
+  </playlist>
+  <playlist id="playlist0">
+    <property name="shotcut:video">1</property>
+    <property name="shotcut:name">V1 Subject</property>
+    <entry producer="shot01" in="0" out="299" />
+  </playlist>
+  <playlist id="playlist1">
+    <property name="shotcut:video">1</property>
+    <property name="shotcut:name">V2 Subject</property>
+    <entry producer="shot02" in="0" out="299" />
+  </playlist>
+  <playlist id="playlist2">
+    <property name="shotcut:video">1</property>
+    <property name="shotcut:name">V3 Subject</property>
+    <entry producer="shot03" in="0" out="299" />
+  </playlist>
+  <playlist id="playlist3">
+    <property name="shotcut:video">1</property>
+    <property name="shotcut:name">V4 Dividers</property>
+  </playlist>
+  <tractor id="tractor" title="Shotcut version 22.01.30" in="0" out="299">
+    <property name="shotcut">1</property>
+    <property name="shotcut:projectAudioChannels">2</property>
+    <property name="shotcut:projectFolder">0</property>
+    <track producer="background" />
+    <track producer="playlist0" />
+    <track producer="playlist1" />
+    <track producer="playlist2" />
+    <track producer="playlist3" />
+    <transition>
+      <property name="a_track">1</property>
+      <property name="b_track">2</property>
+      <property name="mlt_service">frei0r.cairoblend</property>
+      <property name="disable">0</property>
+    </transition>
+    <transition>
+      <property name="a_track">1</property>
+      <property name="b_track">3</property>
+      <property name="mlt_service">frei0r.cairoblend</property>
+      <property name="disable">0</property>
+    </transition>
+    <transition>
+      <property name="a_track">1</property>
+      <property name="b_track">4</property>
+      <property name="mlt_service">frei0r.cairoblend</property>
+      <property name="disable">0</property>
+    </transition>
+  </tractor>
+</mlt>

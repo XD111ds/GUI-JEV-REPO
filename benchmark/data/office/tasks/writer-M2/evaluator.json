@@ -1,0 +1,5 @@
+{
+  "output": "/home/user/Desktop/office/writer-M2/Contract_MSA_Northwind.docx",
+  "module": "evaluator.py",
+  "expected": "goals.json"
+}

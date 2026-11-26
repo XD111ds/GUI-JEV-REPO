@@ -1,0 +1,5 @@
+{
+  "output": "/home/user/Desktop/office/writer-M3/Ops_Review_Appendix_B.docx",
+  "module": "evaluator.py",
+  "expected": "goals.json"
+}

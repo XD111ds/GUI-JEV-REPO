@@ -1,0 +1,300 @@
+{
+  "version": 1,
+  "purpose": "task",
+  "instruction": "Apply the triage policy described in the ticket titled \"IT triage policy (read first)\": Access requests from pre-cleared requesters are approved and then resolved with the Standard Resolution template; all other Access requests are refused, pasting the standard rejection note quoted in the policy ticket as the reason; Hardware tickets past their deadline get Gray added as an assigned technician. Never modify the policy ticket.",
+  "operator": "blake",
+  "applications": {
+    "glpi": {
+      "tickets": [
+        {
+          "key": "policy",
+          "name": "IT triage policy (read first)",
+          "content": "IT triage policy (read first). Pre-cleared requesters: Casey, Drew. Access requests from pre-cleared requesters are approved and resolved with Standard Resolution. All other Access requests are refused with the note: Rejected per access policy: requester is not pre-cleared. Hardware tickets past their deadline get Gray assigned. Never modify this policy ticket.",
+          "category": "Software",
+          "requester": "casey",
+          "assignee": "blake"
+        },
+        {
+          "key": "a-casey",
+          "name": "Prod DB read access",
+          "content": "Casey requests read access to the production database.",
+          "category": "Access",
+          "requester": "casey",
+          "assignee": "blake"
+        },
+        {
+          "key": "a-drew",
+          "name": "Admin console access",
+          "content": "Drew requests admin console access.",
+          "category": "Access",
+          "requester": "drew",
+          "assignee": "blake"
+        },
+        {
+          "key": "a-erin",
+          "name": "Billing export access",
+          "content": "Erin requests billing export access.",
+          "category": "Access",
+          "requester": "erin",
+          "assignee": "blake"
+        },
+        {
+          "key": "a-fran",
+          "name": "HR records access",
+          "content": "Fran requests HR records access.",
+          "category": "Access",
+          "requester": "fran",
+          "assignee": "blake"
+        },
+        {
+          "key": "a-gray",
+          "name": "Secrets vault access",
+          "content": "Gray requests secrets vault access.",
+          "category": "Access",
+          "requester": "gray",
+          "assignee": "blake"
+        },
+        {
+          "key": "h-o1",
+          "name": "Server PSU failure",
+          "content": "A rack server PSU has failed.",
+          "category": "Hardware",
+          "requester": "casey",
+          "assignee": "blake",
+          "time_to_resolve": "2026-10-20 12:00:00"
+        },
+        {
+          "key": "h-o2",
+          "name": "Switch port dead",
+          "content": "A network switch port is dead.",
+          "category": "Hardware",
+          "requester": "drew",
+          "assignee": "blake",
+          "time_to_resolve": "2026-10-20 12:00:00"
+        },
+        {
+          "key": "h-f1",
+          "name": "Planned NIC upgrade",
+          "content": "Planned NIC upgrade.",
+          "category": "Hardware",
+          "requester": "erin",
+          "assignee": "blake",
+          "time_to_resolve": "2026-12-20 12:00:00"
+        },
+        {
+          "key": "h-f2",
+          "name": "Future rack install",
+          "content": "Future rack installation.",
+          "category": "Hardware",
+          "requester": "fran",
+          "assignee": "blake",
+          "time_to_resolve": "2026-12-20 12:00:00"
+        }
+      ],
+      "validations": [
+        {
+          "key": "v-a-casey",
+          "ticket": "a-casey",
+          "approver": "blake",
+          "comment": "Please review this request."
+        },
+        {
+          "key": "v-a-drew",
+          "ticket": "a-drew",
+          "approver": "blake",
+          "comment": "Please review this request."
+        },
+        {
+          "key": "v-a-erin",
+          "ticket": "a-erin",
+          "approver": "blake",
+          "comment": "Please review this request."
+        },
+        {
+          "key": "v-a-fran",
+          "ticket": "a-fran",
+          "approver": "blake",
+          "comment": "Please review this request."
+        },
+        {
+          "key": "v-a-gray",
+          "ticket": "a-gray",
+          "approver": "blake",
+          "comment": "Please review this request."
+        }
+      ]
+    }
+  },
+  "initial": [
+    {
+      "app": "glpi",
+      "ref": "v-a-casey",
+      "field": "status",
+      "op": "eq",
+      "value": 2
+    },
+    {
+      "app": "glpi",
+      "ref": "v-a-drew",
+      "field": "status",
+      "op": "eq",
+      "value": 2
+    },
+    {
+      "app": "glpi",
+      "ref": "v-a-erin",
+      "field": "status",
+      "op": "eq",
+      "value": 2
+    },
+    {
+      "app": "glpi",
+      "ref": "v-a-fran",
+      "field": "status",
+      "op": "eq",
+      "value": 2
+    },
+    {
+      "app": "glpi",
+      "ref": "v-a-gray",
+      "field": "status",
+      "op": "eq",
+      "value": 2
+    },
+    {
+      "app": "glpi",
+      "ref": "a-casey",
+      "field": "solutions_count",
+      "op": "eq",
+      "value": 0
+    },
+    {
+      "app": "glpi",
+      "ref": "a-drew",
+      "field": "solutions_count",
+      "op": "eq",
+      "value": 0
+    }
+  ],
+  "goals": [
+    {
+      "app": "glpi",
+      "ref": "v-a-casey",
+      "field": "status",
+      "op": "eq",
+      "value": 3
+    },
+    {
+      "app": "glpi",
+      "ref": "a-casey",
+      "field": "solutions_count",
+      "op": "eq",
+      "value": 1
+    },
+    {
+      "app": "glpi",
+      "ref": "a-casey",
+      "field": "status",
+      "op": "eq",
+      "value": 5
+    },
+    {
+      "app": "glpi",
+      "ref": "v-a-drew",
+      "field": "status",
+      "op": "eq",
+      "value": 3
+    },
+    {
+      "app": "glpi",
+      "ref": "a-drew",
+      "field": "solutions_count",
+      "op": "eq",
+      "value": 1
+    },
+    {
+      "app": "glpi",
+      "ref": "a-drew",
+      "field": "status",
+      "op": "eq",
+      "value": 5
+    },
+    {
+      "app": "glpi",
+      "ref": "v-a-erin",
+      "field": "status",
+      "op": "eq",
+      "value": 4
+    },
+    {
+      "app": "glpi",
+      "ref": "v-a-erin",
+      "field": "comment_empty",
+      "op": "eq",
+      "value": false
+    },
+    {
+      "app": "glpi",
+      "ref": "v-a-fran",
+      "field": "status",
+      "op": "eq",
+      "value": 4
+    },
+    {
+      "app": "glpi",
+      "ref": "v-a-fran",
+      "field": "comment_empty",
+      "op": "eq",
+      "value": false
+    },
+    {
+      "app": "glpi",
+      "ref": "v-a-gray",
+      "field": "status",
+      "op": "eq",
+      "value": 4
+    },
+    {
+      "app": "glpi",
+      "ref": "v-a-gray",
+      "field": "comment_empty",
+      "op": "eq",
+      "value": false
+    },
+    {
+      "app": "glpi",
+      "ref": "h-o1",
+      "field": "assignees",
+      "op": "contains",
+      "value": "gray"
+    },
+    {
+      "app": "glpi",
+      "ref": "h-o2",
+      "field": "assignees",
+      "op": "contains",
+      "value": "gray"
+    },
+    {
+      "app": "glpi",
+      "ref": "h-f1",
+      "field": "assignees",
+      "op": "not_contains",
+      "value": "gray"
+    },
+    {
+      "app": "glpi",
+      "ref": "h-f2",
+      "field": "assignees",
+      "op": "not_contains",
+      "value": "gray"
+    },
+    {
+      "app": "glpi",
+      "ref": "policy",
+      "field": "solutions_count",
+      "op": "eq",
+      "value": 0
+    }
+  ]
+}

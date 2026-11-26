@@ -1,0 +1,2 @@
+Distribute references but relocate working documents: Roster.txt
+Original task-owned content; preserve this file.

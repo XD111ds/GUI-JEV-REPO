@@ -1,0 +1,5 @@
+{
+  "id": "calc-H1",
+  "instruction": "Q3_Sales_Review.xlsx is open. Build the year-to-date sales summary for management from the Sales sheet (A1:H73) with LibreOffice pivot tables, each placed on its own new sheet (keep the sheet names LibreOffice assigns). (1) Q3 product pivot table: Product as the row field, Channel as the column field, Sum of Revenue as the only data field, and Quarter as a filter field set to show Q3 only. Cobalt Lamp has been discontinued, so hide it in this pivot table (do not delete any source rows). (2) Regional pivot table: Region as the row field, Quarter as the column field, Sum of Revenue as the only data field, and Channel as a filter field that excludes Wholesale (Online and Retail only). (3) On the regional pivot table's sheet, insert one column chart of the regional pivot table (regions as categories, one series per quarter, no totals), with value data labels on all series and the legend at the bottom. Do not change the Sales, Targets or Notes sheets, and do not add any other sheets or charts. Save the file in place, keeping its current format.",
+  "difficulty": "hard"
+}

@@ -1,0 +1,5 @@
+{
+  "id": "JEV-CS-CHR-H01",
+  "instruction": "请按岗位规则审计已有六个站点（域名均以 .lab.test 结尾）：meet 可用摄像头、麦克风、通知；listen 仅麦克风；maps 仅定位；dispatch 仅通知；news 与 training 四项均禁止；各站未列为允许的这四项均阻止。 默认摄像头、麦克风和位置均询问，默认通知阻止。 所有设置原位生效；仅使用可见界面的控件和非文本快捷键，不键入新文字；可以复制粘贴已有元素或内容。billing.lab.test 全部例外、四项默认值、下载设置和登录数据不变。",
+  "difficulty": "hard"
+}

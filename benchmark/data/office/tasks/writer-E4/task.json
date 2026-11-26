@@ -1,0 +1,5 @@
+{
+  "id": "writer-E4",
+  "instruction": "Cleaning_Services_Agreement.docx is open. Please finish the review of this agreement: remove all of the yellow highlighting from the document, and strike through the clauses that the reviewer note at the top lists as obsolete (each whole clause, including its number) without deleting them. Do not strike through anything else, and leave the wording and all other formatting unchanged. Save the file in place, keeping its current format.",
+  "difficulty": "medium"
+}

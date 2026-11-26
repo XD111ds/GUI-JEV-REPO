@@ -1,0 +1,297 @@
+{
+  "id": "H08",
+  "categories": [
+    "Video",
+    "Network",
+    "Power",
+    "Storage"
+  ],
+  "price_filters": [
+    60,
+    100,
+    160
+  ],
+  "products": [
+    {
+      "id": "ST482",
+      "sku": "RN-482S",
+      "name": "Cobalt Arc Storage Device",
+      "category": "Storage",
+      "price": 126,
+      "rating": 4.6,
+      "stock": 6,
+      "delivery": "2 business days",
+      "compatibility": "Windows/macOS",
+      "spec": "Encrypted",
+      "warranty": "3 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Silver",
+        "Black"
+      ]
+    },
+    {
+      "id": "NE481",
+      "sku": "RN-481N",
+      "name": "Summit Vista Network Device",
+      "category": "Network",
+      "price": 125,
+      "rating": 4.6,
+      "stock": 6,
+      "delivery": "2 business days",
+      "compatibility": "Ethernet",
+      "spec": "2.5GbE",
+      "warranty": "2 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "VI483",
+      "sku": "RN-483V",
+      "name": "Atlas Bridge Video Device",
+      "category": "Video",
+      "price": 131,
+      "rating": 4.6,
+      "stock": 6,
+      "delivery": "2 business days",
+      "compatibility": "HDMI",
+      "spec": "Low-light",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Silver",
+        "Black"
+      ]
+    },
+    {
+      "id": "PO482",
+      "sku": "RN-482P",
+      "name": "Pioneer Pro Power Adapter",
+      "category": "Power",
+      "price": 74,
+      "rating": 4.6,
+      "stock": 9,
+      "delivery": "2 business days",
+      "compatibility": "Laptop 100W",
+      "spec": "65W GaN",
+      "warranty": "3 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "ST481",
+      "sku": "RN-481S",
+      "name": "Willow Travel Storage Device",
+      "category": "Storage",
+      "price": 126,
+      "rating": 4.6,
+      "stock": 6,
+      "delivery": "2 business days",
+      "compatibility": "Windows/macOS",
+      "spec": "1TB NVMe",
+      "warranty": "2 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Silver",
+        "Black"
+      ]
+    },
+    {
+      "id": "VI482",
+      "sku": "RN-482V",
+      "name": "Juniper North Video Device",
+      "category": "Video",
+      "price": 131,
+      "rating": 4.6,
+      "stock": 6,
+      "delivery": "2 business days",
+      "compatibility": "USB-C",
+      "spec": "Native 1080p",
+      "warranty": "3 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Silver",
+        "Black"
+      ]
+    },
+    {
+      "id": "PO483",
+      "sku": "RN-483P",
+      "name": "Quartz North Power Adapter",
+      "category": "Power",
+      "price": 74,
+      "rating": 4.6,
+      "stock": 9,
+      "delivery": "2 business days",
+      "compatibility": "USB-C devices",
+      "spec": "100W PD",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "NE482",
+      "sku": "RN-482N",
+      "name": "Vega Wave Network Device",
+      "category": "Network",
+      "price": 125,
+      "rating": 4.6,
+      "stock": 6,
+      "delivery": "2 business days",
+      "compatibility": "Ethernet",
+      "spec": "Wi-Fi 6",
+      "warranty": "3 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "ST480",
+      "sku": "RN-480S",
+      "name": "Nimbus Flex Storage Device",
+      "category": "Storage",
+      "price": 126,
+      "rating": 4.6,
+      "stock": 6,
+      "delivery": "2 business days",
+      "compatibility": "USB-C",
+      "spec": "Encrypted",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Silver",
+        "Black"
+      ]
+    },
+    {
+      "id": "VI481",
+      "sku": "RN-481V",
+      "name": "Harbor Pro Video Device",
+      "category": "Video",
+      "price": 138,
+      "rating": 4.7,
+      "stock": 7,
+      "delivery": "1 business day",
+      "compatibility": "HDMI",
+      "spec": "Native 1080p",
+      "warranty": "2 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Silver",
+        "Black"
+      ]
+    },
+    {
+      "id": "ST483",
+      "sku": "RN-483S",
+      "name": "Maple Trail Storage Device",
+      "category": "Storage",
+      "price": 133,
+      "rating": 4.7,
+      "stock": 7,
+      "delivery": "1 business day",
+      "compatibility": "Windows/macOS",
+      "spec": "Encrypted",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Silver",
+        "Black"
+      ]
+    },
+    {
+      "id": "PO480",
+      "sku": "RN-480P",
+      "name": "Flint Secure Power Adapter",
+      "category": "Power",
+      "price": 74,
+      "rating": 4.6,
+      "stock": 9,
+      "delivery": "2 business days",
+      "compatibility": "USB-C devices",
+      "spec": "65W GaN",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "PO481",
+      "sku": "RN-481P",
+      "name": "Aurora Studio Power Adapter",
+      "category": "Power",
+      "price": 81,
+      "rating": 4.7,
+      "stock": 10,
+      "delivery": "1 business day",
+      "compatibility": "USB-C devices",
+      "spec": "65W GaN",
+      "warranty": "2 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "NE483",
+      "sku": "RN-483N",
+      "name": "Aspen Quiet Network Device",
+      "category": "Network",
+      "price": 132,
+      "rating": 4.7,
+      "stock": 7,
+      "delivery": "1 business day",
+      "compatibility": "Ethernet",
+      "spec": "Wi-Fi 6",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "VI480",
+      "sku": "RN-480V",
+      "name": "Cedar Studio Video Device",
+      "category": "Video",
+      "price": 131,
+      "rating": 4.6,
+      "stock": 6,
+      "delivery": "2 business days",
+      "compatibility": "HDMI",
+      "spec": "Native 1080p",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Silver",
+        "Black"
+      ]
+    },
+    {
+      "id": "NE480",
+      "sku": "RN-480N",
+      "name": "River Peak Network Device",
+      "category": "Network",
+      "price": 125,
+      "rating": 4.6,
+      "stock": 6,
+      "delivery": "2 business days",
+      "compatibility": "Fiber modem",
+      "spec": "Wi-Fi 6",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    }
+  ],
+  "initial_state": {
+    "favorites": [
+      "VI483"
+    ],
+    "cart": {
+      "ST482": 1,
+      "NE481": 1
+    },
+    "variants": {},
+    "page": "home",
+    "filters": {},
+    "sort": "featured",
+    "search": "",
+    "search_history": [],
+    "checkout_started": false,
+    "events": []
+  }
+}

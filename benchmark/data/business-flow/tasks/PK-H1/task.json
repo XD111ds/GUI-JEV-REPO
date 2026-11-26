@@ -1,0 +1,5 @@
+{
+  "id": "PK-H1",
+  "instruction": "Follow the \"Release 3.4 checklist\" card: the features it lists as approved must each reach the Done list and carry the Approved label; the features it does not list must be moved to the Ready list and must not receive the Approved label. Each approved feature card names its blocker in its description and should only be completed after its blocker card is already in Done. Do not modify the checklist card itself.",
+  "difficulty": "hard"
+}

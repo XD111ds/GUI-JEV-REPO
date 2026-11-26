@@ -1,0 +1,155 @@
+{
+  "task_id": "zj_mail_hard_04",
+  "kind": "mail",
+  "folders": [
+    "Archive",
+    "Inbox",
+    "Receipts",
+    "Trash",
+    "Unsent Messages"
+  ],
+  "messages": [
+    {
+      "key": "message-001",
+      "asset": "assets/message-001.eml",
+      "subject": "Action - lost contract",
+      "initial_folder": "Trash",
+      "initial_read": true,
+      "initial_starred": false,
+      "initial_tags": [
+        "$label5"
+      ]
+    },
+    {
+      "key": "message-002",
+      "asset": "assets/message-002.eml",
+      "subject": "Action - lost permit",
+      "initial_folder": "Trash",
+      "initial_read": true,
+      "initial_starred": false,
+      "initial_tags": [
+        "$label5"
+      ]
+    },
+    {
+      "key": "message-003",
+      "asset": "assets/message-003.eml",
+      "subject": "Receipt - lost hotel",
+      "initial_folder": "Trash",
+      "initial_read": false,
+      "initial_starred": true,
+      "initial_tags": []
+    },
+    {
+      "key": "message-004",
+      "asset": "assets/message-004.eml",
+      "subject": "Action - archived too early",
+      "initial_folder": "Archive",
+      "initial_read": true,
+      "initial_starred": false,
+      "initial_tags": [
+        "$label2"
+      ]
+    },
+    {
+      "key": "message-005",
+      "asset": "assets/message-005.eml",
+      "subject": "Duplicate - old itinerary",
+      "initial_folder": "Inbox",
+      "initial_read": true,
+      "initial_starred": false,
+      "initial_tags": []
+    },
+    {
+      "key": "message-006",
+      "asset": "assets/message-006.eml",
+      "subject": "Done - registration",
+      "initial_folder": "Inbox",
+      "initial_read": false,
+      "initial_starred": true,
+      "initial_tags": [
+        "$label4"
+      ]
+    },
+    {
+      "key": "message-007",
+      "asset": "assets/message-007.eml",
+      "subject": "Keep - deleted junk",
+      "initial_folder": "Trash",
+      "initial_read": true,
+      "initial_starred": false,
+      "initial_tags": []
+    },
+    {
+      "key": "message-008",
+      "asset": "assets/message-008.eml",
+      "subject": "Keep - archive baseline",
+      "initial_folder": "Archive",
+      "initial_read": true,
+      "initial_starred": false,
+      "initial_tags": []
+    },
+    {
+      "key": "message-009",
+      "asset": "assets/message-009.eml",
+      "subject": "Keep - taxi receipt",
+      "initial_folder": "Receipts",
+      "initial_read": false,
+      "initial_starred": false,
+      "initial_tags": [
+        "$label2"
+      ]
+    },
+    {
+      "key": "message-010",
+      "asset": "assets/message-010.eml",
+      "subject": "Keep - pending request",
+      "initial_folder": "Inbox",
+      "initial_read": false,
+      "initial_starred": false,
+      "initial_tags": []
+    }
+  ],
+  "assets": {
+    "assets/message-001.eml": {
+      "sha256": "a323d88f65850fe3cae42c892c33306b86a389a05d76252ebd2960ecc4f656c9",
+      "bytes": 476
+    },
+    "assets/message-002.eml": {
+      "sha256": "d8b2175bf9126a4e9d6e5bdf67e61324799801e9323a43aa3fbac969822e3ac7",
+      "bytes": 472
+    },
+    "assets/message-003.eml": {
+      "sha256": "6cee072a3ec59bffbe34d6cb612df9accf02fe340d948b9ebbbc4d87492ae9d8",
+      "bytes": 472
+    },
+    "assets/message-004.eml": {
+      "sha256": "a562a3129e4396b505d678e42b4493b0504f426b12c5eb1a8425b9e7199837b9",
+      "bytes": 486
+    },
+    "assets/message-005.eml": {
+      "sha256": "f8f93b0a41041b820801be149b4bc5d01e52b16061914505c5aa31e6e5cd1b08",
+      "bytes": 482
+    },
+    "assets/message-006.eml": {
+      "sha256": "58f7be37e7c4751174b0915b1f100b53b9842a0dab19f09669e26dbbb8507161",
+      "bytes": 470
+    },
+    "assets/message-007.eml": {
+      "sha256": "5bc3b9fd6e0f9cc73bc03d2cdefcb5dbbc232ff1f98dd36c0bc9ca979baf0c2f",
+      "bytes": 470
+    },
+    "assets/message-008.eml": {
+      "sha256": "a488b136806b311bfb19a32573b3f1fb2eda528ae3dfebb01afa60823cbc2d25",
+      "bytes": 478
+    },
+    "assets/message-009.eml": {
+      "sha256": "67e9e371422746c3e1310e024675e548ee407bf77b9f8d6135aa2a58884cf4fb",
+      "bytes": 470
+    },
+    "assets/message-010.eml": {
+      "sha256": "f3ad9fd8ef6efcc9a427ef05980e5a8b121e70cc3745e77d761be17f09d9f631",
+      "bytes": 476
+    }
+  }
+}

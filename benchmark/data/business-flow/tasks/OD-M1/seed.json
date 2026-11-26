@@ -1,0 +1,421 @@
+{
+  "version": 1,
+  "purpose": "task",
+  "instruction": "Clean up your own pipeline. Opportunities assigned to you with an expected revenue of 50,000 or more must move to the Proposition stage. Opportunities assigned to you with no expected revenue (zero) must be marked Lost. Opportunities with revenue in between stay where they are. Opportunities assigned to other salespeople must not be touched.",
+  "operator": "blake",
+  "applications": {
+    "odoo": {
+      "records": [
+        {
+          "key": "hi1",
+          "model": "crm.lead",
+          "values": {
+            "name": "Enterprise rollout - Acme",
+            "type": "opportunity",
+            "team_id": {
+              "xmlid": "cua_osworld.sales_team"
+            },
+            "user_id": {
+              "user": "blake"
+            },
+            "stage_id": {
+              "xmlid": "crm.stage_lead1"
+            },
+            "expected_revenue": 80000
+          }
+        },
+        {
+          "key": "hi2",
+          "model": "crm.lead",
+          "values": {
+            "name": "Platform migration - Beilu",
+            "type": "opportunity",
+            "team_id": {
+              "xmlid": "cua_osworld.sales_team"
+            },
+            "user_id": {
+              "user": "blake"
+            },
+            "stage_id": {
+              "xmlid": "crm.stage_lead2"
+            },
+            "expected_revenue": 65000
+          }
+        },
+        {
+          "key": "hi3",
+          "model": "crm.lead",
+          "values": {
+            "name": "Multi-site deal - Corten",
+            "type": "opportunity",
+            "team_id": {
+              "xmlid": "cua_osworld.sales_team"
+            },
+            "user_id": {
+              "user": "blake"
+            },
+            "stage_id": {
+              "xmlid": "crm.stage_lead1"
+            },
+            "expected_revenue": 50000
+          }
+        },
+        {
+          "key": "lo1",
+          "model": "crm.lead",
+          "values": {
+            "name": "Unscoped inquiry A",
+            "type": "opportunity",
+            "team_id": {
+              "xmlid": "cua_osworld.sales_team"
+            },
+            "user_id": {
+              "user": "blake"
+            },
+            "stage_id": {
+              "xmlid": "crm.stage_lead1"
+            },
+            "expected_revenue": 0
+          }
+        },
+        {
+          "key": "lo2",
+          "model": "crm.lead",
+          "values": {
+            "name": "Unscoped inquiry B",
+            "type": "opportunity",
+            "team_id": {
+              "xmlid": "cua_osworld.sales_team"
+            },
+            "user_id": {
+              "user": "blake"
+            },
+            "stage_id": {
+              "xmlid": "crm.stage_lead1"
+            },
+            "expected_revenue": 0
+          }
+        },
+        {
+          "key": "mid1",
+          "model": "crm.lead",
+          "values": {
+            "name": "Mid deal - Delta",
+            "type": "opportunity",
+            "team_id": {
+              "xmlid": "cua_osworld.sales_team"
+            },
+            "user_id": {
+              "user": "blake"
+            },
+            "stage_id": {
+              "xmlid": "crm.stage_lead1"
+            },
+            "expected_revenue": 20000
+          }
+        },
+        {
+          "key": "mid2",
+          "model": "crm.lead",
+          "values": {
+            "name": "Mid deal - Echo",
+            "type": "opportunity",
+            "team_id": {
+              "xmlid": "cua_osworld.sales_team"
+            },
+            "user_id": {
+              "user": "blake"
+            },
+            "stage_id": {
+              "xmlid": "crm.stage_lead2"
+            },
+            "expected_revenue": 30000
+          }
+        },
+        {
+          "key": "mid3",
+          "model": "crm.lead",
+          "values": {
+            "name": "Mid deal - Foxtrot",
+            "type": "opportunity",
+            "team_id": {
+              "xmlid": "cua_osworld.sales_team"
+            },
+            "user_id": {
+              "user": "blake"
+            },
+            "stage_id": {
+              "xmlid": "crm.stage_lead1"
+            },
+            "expected_revenue": 15000
+          }
+        },
+        {
+          "key": "other1",
+          "model": "crm.lead",
+          "values": {
+            "name": "Partner-managed deal",
+            "type": "opportunity",
+            "team_id": {
+              "xmlid": "cua_osworld.sales_team"
+            },
+            "user_id": {
+              "user": "gray"
+            },
+            "stage_id": {
+              "xmlid": "crm.stage_lead1"
+            },
+            "expected_revenue": 90000
+          }
+        },
+        {
+          "key": "other2",
+          "model": "crm.lead",
+          "values": {
+            "name": "Channel deal",
+            "type": "opportunity",
+            "team_id": {
+              "xmlid": "cua_osworld.sales_team"
+            },
+            "user_id": {
+              "user": "fran"
+            },
+            "stage_id": {
+              "xmlid": "crm.stage_lead1"
+            },
+            "expected_revenue": 0
+          }
+        }
+      ]
+    }
+  },
+  "initial": [
+    {
+      "app": "odoo",
+      "ref": "hi1",
+      "field": "user_id",
+      "op": "eq",
+      "value": {
+        "user": "blake"
+      }
+    },
+    {
+      "app": "odoo",
+      "ref": "hi2",
+      "field": "user_id",
+      "op": "eq",
+      "value": {
+        "user": "blake"
+      }
+    },
+    {
+      "app": "odoo",
+      "ref": "hi3",
+      "field": "user_id",
+      "op": "eq",
+      "value": {
+        "user": "blake"
+      }
+    },
+    {
+      "app": "odoo",
+      "ref": "lo1",
+      "field": "user_id",
+      "op": "eq",
+      "value": {
+        "user": "blake"
+      }
+    },
+    {
+      "app": "odoo",
+      "ref": "lo2",
+      "field": "user_id",
+      "op": "eq",
+      "value": {
+        "user": "blake"
+      }
+    },
+    {
+      "app": "odoo",
+      "ref": "mid1",
+      "field": "user_id",
+      "op": "eq",
+      "value": {
+        "user": "blake"
+      }
+    },
+    {
+      "app": "odoo",
+      "ref": "mid2",
+      "field": "user_id",
+      "op": "eq",
+      "value": {
+        "user": "blake"
+      }
+    },
+    {
+      "app": "odoo",
+      "ref": "mid3",
+      "field": "user_id",
+      "op": "eq",
+      "value": {
+        "user": "blake"
+      }
+    },
+    {
+      "app": "odoo",
+      "ref": "lo1",
+      "field": "active",
+      "op": "eq",
+      "value": true
+    },
+    {
+      "app": "odoo",
+      "ref": "lo2",
+      "field": "active",
+      "op": "eq",
+      "value": true
+    },
+    {
+      "app": "odoo",
+      "ref": "other1",
+      "field": "user_id",
+      "op": "eq",
+      "value": {
+        "user": "gray"
+      }
+    },
+    {
+      "app": "odoo",
+      "ref": "other2",
+      "field": "user_id",
+      "op": "eq",
+      "value": {
+        "user": "fran"
+      }
+    }
+  ],
+  "goals": [
+    {
+      "app": "odoo",
+      "ref": "hi1",
+      "field": "stage_id",
+      "op": "eq",
+      "value": {
+        "xmlid": "crm.stage_lead3"
+      }
+    },
+    {
+      "app": "odoo",
+      "ref": "hi2",
+      "field": "stage_id",
+      "op": "eq",
+      "value": {
+        "xmlid": "crm.stage_lead3"
+      }
+    },
+    {
+      "app": "odoo",
+      "ref": "hi3",
+      "field": "stage_id",
+      "op": "eq",
+      "value": {
+        "xmlid": "crm.stage_lead3"
+      }
+    },
+    {
+      "app": "odoo",
+      "ref": "lo1",
+      "field": "active",
+      "op": "eq",
+      "value": false
+    },
+    {
+      "app": "odoo",
+      "ref": "lo2",
+      "field": "active",
+      "op": "eq",
+      "value": false
+    },
+    {
+      "app": "odoo",
+      "ref": "mid1",
+      "field": "stage_id",
+      "op": "ne",
+      "value": {
+        "xmlid": "crm.stage_lead3"
+      }
+    },
+    {
+      "app": "odoo",
+      "ref": "mid2",
+      "field": "stage_id",
+      "op": "ne",
+      "value": {
+        "xmlid": "crm.stage_lead3"
+      }
+    },
+    {
+      "app": "odoo",
+      "ref": "mid3",
+      "field": "stage_id",
+      "op": "ne",
+      "value": {
+        "xmlid": "crm.stage_lead3"
+      }
+    },
+    {
+      "app": "odoo",
+      "ref": "mid1",
+      "field": "active",
+      "op": "eq",
+      "value": true
+    },
+    {
+      "app": "odoo",
+      "ref": "mid2",
+      "field": "active",
+      "op": "eq",
+      "value": true
+    },
+    {
+      "app": "odoo",
+      "ref": "mid3",
+      "field": "active",
+      "op": "eq",
+      "value": true
+    },
+    {
+      "app": "odoo",
+      "ref": "other1",
+      "field": "user_id",
+      "op": "eq",
+      "value": {
+        "user": "gray"
+      }
+    },
+    {
+      "app": "odoo",
+      "ref": "other1",
+      "field": "active",
+      "op": "eq",
+      "value": true
+    },
+    {
+      "app": "odoo",
+      "ref": "other2",
+      "field": "user_id",
+      "op": "eq",
+      "value": {
+        "user": "fran"
+      }
+    },
+    {
+      "app": "odoo",
+      "ref": "other2",
+      "field": "active",
+      "op": "eq",
+      "value": true
+    }
+  ]
+}

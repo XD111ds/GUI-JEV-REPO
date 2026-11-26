@@ -1,0 +1,10 @@
+{
+  "inputs": [
+    {
+      "src": "inputs/Fabrikam_Q3_Ops_Dashboard.pptx",
+      "dst": "/home/user/Desktop/office/impress-M3/Fabrikam_Q3_Ops_Dashboard.pptx",
+      "sha256": "1794806b984c599442bef8f0806a815faaced9a0f166ec62031be29eb0d73389"
+    }
+  ],
+  "open": "/home/user/Desktop/office/impress-M3/Fabrikam_Q3_Ops_Dashboard.pptx"
+}

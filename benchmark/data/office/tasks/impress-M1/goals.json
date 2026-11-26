@@ -1,0 +1,173 @@
+{
+ "n_slides": 11,
+ "order": [
+  "Project Atlas: Steering Committee Update",
+  "Agenda",
+  "Programme Status (as of 30 September)",
+  "Scope Changes",
+  "Budget Status (as of 30 September)",
+  "Milestones (as of 30 September)",
+  "Resourcing",
+  "Key Risks (as of 30 September)",
+  "Decisions Needed",
+  "Next Steps",
+  "Thank You"
+ ],
+ "outdated": [
+  {
+   "title": "Budget Status (as of 30 June)",
+   "texts": [
+    "Budget Status (as of 30 June)",
+    "Spent 2.15 million GBP of 5.10 million GBP\nForecast at completion 5.25 million GBP\nContingency remaining 0.40 million GBP"
+   ],
+   "n_shapes": 2,
+   "layout": "Title and Content"
+  },
+  {
+   "title": "Milestones (as of 30 June)",
+   "texts": [
+    "Data migration rehearsal 1 planned for July\nGo-live readiness review planned for October\nProduction cut-over planned for 26 October",
+    "Milestones (as of 30 June)"
+   ],
+   "n_shapes": 2,
+   "layout": "Title and Content"
+  },
+  {
+   "title": "Key Risks (as of 15 July)",
+   "texts": [
+    "Key Risks (as of 15 July)",
+    "Vendor contract for the payment gateway not signed\nTesting team understaffed by three people\nStaff training not yet scheduled"
+   ],
+   "n_shapes": 2,
+   "layout": "Title and Content"
+  }
+ ],
+ "slides": [
+  {
+   "title": "Project Atlas: Steering Committee Update",
+   "texts": [
+    "Adatum Consulting for Woodgrove Bank\nSteering committee, 14 October 2026",
+    "Project Atlas: Steering Committee Update"
+   ],
+   "n_shapes": 2,
+   "layout": "Title Slide"
+  },
+  {
+   "title": "Agenda",
+   "texts": [
+    "Agenda",
+    "Programme Status\nScope Changes\nBudget Status\nMilestones\nResourcing\nKey Risks\nDecisions Needed\nNext Steps"
+   ],
+   "n_shapes": 2,
+   "layout": "Title and Content"
+  },
+  {
+   "title": "Programme Status (as of 30 September)",
+   "texts": [
+    "Overall status amber, trending green\nCore banking interface delivered on 22 September\nUser acceptance testing 64% complete",
+    "Programme Status (as of 30 September)"
+   ],
+   "n_shapes": 2,
+   "layout": "Two Content"
+  },
+  {
+   "title": "Scope Changes",
+   "texts": [
+    "Mobile onboarding moved to phase 2 (approved in August)\nTwo new regulatory reports added to phase 1\nNo further change requests pending",
+    "Scope Changes"
+   ],
+   "n_shapes": 2,
+   "layout": "Title and Content"
+  },
+  {
+   "title": "Budget Status (as of 30 September)",
+   "texts": [
+    "Budget Status (as of 30 September)",
+    "Spent 3.42 million GBP of 5.10 million GBP\nForecast at completion 5.04 million GBP\nContingency remaining 0.21 million GBP"
+   ],
+   "n_shapes": 2,
+   "layout": "Title and Content"
+  },
+  {
+   "title": "Milestones (as of 30 September)",
+   "texts": [
+    "Data migration rehearsal 2 passed on 18 September\nGo-live readiness review on 6 November\nProduction cut-over planned for 23 November",
+    "Milestones (as of 30 September)"
+   ],
+   "n_shapes": 2,
+   "layout": "Two Content"
+  },
+  {
+   "title": "Resourcing",
+   "texts": [
+    "Resourcing",
+    "Testing team increased from 9 to 12 people\nWoodgrove product owner available 3 days per week\nOne integration architect role still open"
+   ],
+   "n_shapes": 2,
+   "layout": "Two Content"
+  },
+  {
+   "title": "Key Risks (as of 30 September)",
+   "texts": [
+    "Cut-over window depends on the bank holiday freeze\nPayment gateway vendor patch due 20 October\nStaff training completion at 48%",
+    "Key Risks (as of 30 September)"
+   ],
+   "n_shapes": 2,
+   "layout": "Title and Content"
+  },
+  {
+   "title": "Decisions Needed",
+   "texts": [
+    "Approve the November cut-over date\nRelease 0.05 million GBP from contingency for extra testing\nConfirm the hypercare period of four weeks",
+    "Decisions Needed"
+   ],
+   "n_shapes": 2,
+   "layout": "Two Content"
+  },
+  {
+   "title": "Next Steps",
+   "texts": [
+    "Complete user acceptance testing by 31 October\nRun the final migration rehearsal on 2 November\nNext steering committee on 11 November",
+    "Next Steps"
+   ],
+   "n_shapes": 2,
+   "layout": "Title and Content"
+  },
+  {
+   "title": "Thank You",
+   "texts": [
+    "Questions and discussion\natlas.pmo@adatum.example",
+    "Thank You"
+   ],
+   "n_shapes": 2,
+   "layout": "Title Slide"
+  }
+ ],
+ "title_slide_layout": [
+  "Project Atlas: Steering Committee Update",
+  "Thank You"
+ ],
+ "fix_layout": [
+  "Programme Status (as of 30 September)",
+  "Milestones (as of 30 September)",
+  "Resourcing",
+  "Decisions Needed"
+ ],
+ "initial_order": [
+  "Project Atlas: Steering Committee Update",
+  "Agenda",
+  "Milestones (as of 30 September)",
+  "Budget Status (as of 30 June)",
+  "Next Steps",
+  "Programme Status (as of 30 September)",
+  "Key Risks (as of 15 July)",
+  "Key Risks (as of 30 September)",
+  "Budget Status (as of 30 September)",
+  "Scope Changes",
+  "Milestones (as of 30 June)",
+  "Decisions Needed",
+  "Resourcing",
+  "Thank You"
+ ],
+ "input_sha256": "90e3367c411697714c363922453a4efb92687645e4e5c660aa018000115722c9"
+}

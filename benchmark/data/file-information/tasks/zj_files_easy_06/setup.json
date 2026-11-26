@@ -1,0 +1,33 @@
+{
+  "task_id": "zj_files_easy_06",
+  "kind": "files",
+  "root_relative": "Documents/Workspace",
+  "initial_view": ".",
+  "directories": [
+    "Release"
+  ],
+  "files": [
+    {
+      "key": "file-001",
+      "asset": "assets/file-001.txt",
+      "initial": "Release/Release-Notes.txt",
+      "initial_trash": false
+    },
+    {
+      "key": "file-002",
+      "asset": "assets/file-002.txt",
+      "initial": "Release/Editable-Draft.txt",
+      "initial_trash": false
+    }
+  ],
+  "assets": {
+    "assets/file-001.txt": {
+      "sha256": "d42d08a90f84a3f8881fccf6b4daa8de0d28809b3636965ac11ab1d2284fd684",
+      "bytes": 104
+    },
+    "assets/file-002.txt": {
+      "sha256": "0669fc2a1ae30a1cab3179a1efac44fca59b14d806a9658f8376748552abe027",
+      "bytes": 105
+    }
+  }
+}

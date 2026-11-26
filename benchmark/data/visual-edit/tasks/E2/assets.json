@@ -1,0 +1,27 @@
+[
+  {
+    "path": "inputs/initial.mlt",
+    "destination": "/home/user/Desktop/visual-edit/E2/initial.mlt",
+    "sha256": "1f2754ff001655ef8e3cb7aaa713aa4d08637bb43e89c620745f6922c9bdc0c5"
+  },
+  {
+    "path": "inputs/reference.png",
+    "destination": "/home/user/Desktop/visual-edit/E2/reference.png",
+    "sha256": "c091d4247f3ba4ed2c868537fec07643f431eaf7955779fc2ea929aa6192b93d"
+  },
+  {
+    "path": "inputs/shot01.mp4",
+    "destination": "/home/user/Desktop/visual-edit/E2/shot01.mp4",
+    "sha256": "8c244327706b1d945aa2fcedf93f7f44638891313383573e330a43d2716c2d4b"
+  },
+  {
+    "path": "inputs/shot02.mp4",
+    "destination": "/home/user/Desktop/visual-edit/E2/shot02.mp4",
+    "sha256": "c87c92055bd5ffb2da9a594ce807f79effca02cca8ecc750902c8914459a579d"
+  },
+  {
+    "path": "inputs/shot03.mp4",
+    "destination": "/home/user/Desktop/visual-edit/E2/shot03.mp4",
+    "sha256": "818af0e070f3698953d69b5c5950d44406cbd5cef325a7fc2bfcebfb0db57beb"
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "verification_mode": "exact",
+  "expected": {
+    "favorites": [
+      "WO073"
+    ],
+    "cart": {},
+    "variants": {},
+    "page": "favorites",
+    "checkout_started": false,
+    "filters": {
+      "rating": 4.5,
+      "price": 100,
+      "stock": true
+    },
+    "sort": "price_asc",
+    "budget": 100,
+    "required_search_terms": [
+      "Workspace"
+    ]
+  },
+  "selection_rules": [
+    {
+      "category": "Workspace",
+      "min_rating": 4.5,
+      "min_stock": 1,
+      "max_delivery_days": 2,
+      "compatibility": "27-inch monitor",
+      "spec": "VESA",
+      "max_price": 100,
+      "preference": "lowest_price"
+    }
+  ]
+}

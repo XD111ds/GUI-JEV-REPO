@@ -1,0 +1,73 @@
+{
+  "task_id": "zj_files_medium_03",
+  "kind": "files",
+  "root_relative": "Documents/Workspace",
+  "initial_view": ".",
+  "directories": [
+    "Docs"
+  ],
+  "files": [
+    {
+      "key": "file-001",
+      "asset": "assets/file-001.zip",
+      "initial": "Delivery.zip",
+      "initial_trash": false
+    },
+    {
+      "key": "file-002",
+      "asset": "assets/file-002.txt",
+      "initial": null,
+      "initial_trash": false
+    },
+    {
+      "key": "file-003",
+      "asset": "assets/file-003.png",
+      "initial": null,
+      "initial_trash": false
+    },
+    {
+      "key": "file-004",
+      "asset": "assets/file-004.png",
+      "initial": null,
+      "initial_trash": false
+    },
+    {
+      "key": "file-005",
+      "asset": "assets/file-005.txt",
+      "initial": null,
+      "initial_trash": false
+    },
+    {
+      "key": "file-006",
+      "asset": "assets/file-006.txt",
+      "initial": "Docs/KEEP-Index.txt",
+      "initial_trash": false
+    }
+  ],
+  "assets": {
+    "assets/file-001.zip": {
+      "sha256": "d774c4520eb53361b00397eb462c91cf4d226ab678bc050809ad18092fabbf71",
+      "bytes": 2156
+    },
+    "assets/file-002.txt": {
+      "sha256": "28c2742f7d0669334fb10ece47e04a6134f1b564a618269ab63623bec0dd4735",
+      "bytes": 51
+    },
+    "assets/file-003.png": {
+      "sha256": "7c2f4da761385d7abd62ca81cf00d0a0aadce0ae815d446679eb686f5a255d88",
+      "bytes": 779
+    },
+    "assets/file-004.png": {
+      "sha256": "0b8c7ecda58d3ffbb6f851ab1420a6dee5f3a7ebddc45a451ceaac1d9dad7c64",
+      "bytes": 788
+    },
+    "assets/file-005.txt": {
+      "sha256": "56878dfeae5f7f977177ecce87e93a77fc93941774ff2b2239194e5363a56012",
+      "bytes": 34
+    },
+    "assets/file-006.txt": {
+      "sha256": "987cd3f37b183e5f58056fde924400541d59745785b49a9b7741adeec1b78d96",
+      "bytes": 103
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "verification_mode": "constraints",
+  "expected": {
+    "favorites": [],
+    "cart": {
+      "AU491": 4,
+      "IN493": 4,
+      "NE491": 2,
+      "ST490": 4
+    },
+    "variants": {
+      "AU491": "Navy",
+      "IN493": "Graphite"
+    },
+    "page": "cart",
+    "checkout_started": false,
+    "budget": 1542,
+    "required_search_terms": [
+      "Audio",
+      "Input",
+      "Network",
+      "Storage"
+    ]
+  },
+  "selection_rules": [
+    {
+      "category": "Audio",
+      "min_rating": 4.5,
+      "min_stock": 4,
+      "max_delivery_days": 2,
+      "quantity": 4,
+      "compatibility": "USB-C",
+      "spec": "ANC",
+      "required_variant": "Navy"
+    },
+    {
+      "category": "Input",
+      "min_rating": 4.5,
+      "min_stock": 4,
+      "max_delivery_days": 2,
+      "quantity": 4,
+      "compatibility": "Windows/macOS",
+      "spec": "Silent",
+      "required_variant": "Graphite",
+      "preference": "lowest_price"
+    },
+    {
+      "category": "Network",
+      "min_rating": 4.5,
+      "min_stock": 2,
+      "max_delivery_days": 2,
+      "quantity": 2,
+      "compatibility": "Fiber modem",
+      "spec": "Mesh"
+    },
+    {
+      "category": "Storage",
+      "min_rating": 4.5,
+      "min_stock": 4,
+      "max_delivery_days": 2,
+      "quantity": 4,
+      "compatibility": "Windows/macOS",
+      "spec": "Encrypted",
+      "preference": "fastest_delivery"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "purpose": "task",
+  "instruction": "Approve every pending approval request whose ticket belongs to the Software category, then resolve each of those tickets by applying the public Standard Resolution solution template. Approval requests for Hardware or Access tickets must remain untouched.",
+  "operator": "blake",
+  "applications": {
+    "glpi": {
+      "tickets": [
+        {"key": "t-ide-license", "name": "IDE license activation failing", "content": "The development IDE reports an invalid license token after the last update. Please review and restore access.", "category": "Software", "requester": "casey", "assignee": "blake"},
+        {"key": "t-vpn-client", "name": "VPN client update rollout", "content": "The approved VPN client version needs to be rolled out to the finance team workstations.", "category": "Software", "requester": "drew", "assignee": "blake"},
+        {"key": "t-report-export", "name": "Reporting module export broken", "content": "Scheduled CSV exports from the reporting module stopped working after the weekend maintenance window.", "category": "Software", "requester": "erin", "assignee": "blake"},
+        {"key": "d-dock-swap", "name": "Docking station replacement", "content": "The docking station at desk 14 no longer charges laptops and needs a swap.", "category": "Hardware", "requester": "casey", "assignee": "blake"},
+        {"key": "d-monitor-flicker", "name": "Monitor flickering at desk 22", "content": "The left monitor at desk 22 flickers under 120Hz and needs inspection.", "category": "Hardware", "requester": "fran", "assignee": "blake"},
+        {"key": "d-badge-access", "name": "Server room badge access", "content": "Requesting temporary badge access to the server room for the quarterly inventory count.", "category": "Access", "requester": "gray", "assignee": "blake"}
+      ],
+      "validations": [
+        {"key": "v-ide-license", "ticket": "t-ide-license", "approver": "blake", "comment": "Please confirm the license restore plan."},
+        {"key": "v-vpn-client", "ticket": "t-vpn-client", "approver": "blake", "comment": "Please confirm the rollout window."},
+        {"key": "v-report-export", "ticket": "t-report-export", "approver": "blake", "comment": "Please confirm the export fix."},
+        {"key": "v-dock-swap", "ticket": "d-dock-swap", "approver": "blake", "comment": "Please confirm the hardware swap."},
+        {"key": "v-monitor-flicker", "ticket": "d-monitor-flicker", "approver": "blake", "comment": "Please confirm the inspection."},
+        {"key": "v-badge-access", "ticket": "d-badge-access", "approver": "blake", "comment": "Please confirm the access window."}
+      ]
+    }
+  },
+  "initial": [
+    {"app": "glpi", "ref": "v-ide-license", "field": "status", "op": "eq", "value": 2},
+    {"app": "glpi", "ref": "v-vpn-client", "field": "status", "op": "eq", "value": 2},
+    {"app": "glpi", "ref": "v-report-export", "field": "status", "op": "eq", "value": 2},
+    {"app": "glpi", "ref": "v-dock-swap", "field": "status", "op": "eq", "value": 2},
+    {"app": "glpi", "ref": "v-monitor-flicker", "field": "status", "op": "eq", "value": 2},
+    {"app": "glpi", "ref": "v-badge-access", "field": "status", "op": "eq", "value": 2},
+    {"app": "glpi", "ref": "t-ide-license", "field": "solutions_count", "op": "eq", "value": 0},
+    {"app": "glpi", "ref": "t-vpn-client", "field": "solutions_count", "op": "eq", "value": 0},
+    {"app": "glpi", "ref": "t-report-export", "field": "solutions_count", "op": "eq", "value": 0},
+    {"app": "glpi", "ref": "d-dock-swap", "field": "solutions_count", "op": "eq", "value": 0},
+    {"app": "glpi", "ref": "d-monitor-flicker", "field": "solutions_count", "op": "eq", "value": 0},
+    {"app": "glpi", "ref": "d-badge-access", "field": "solutions_count", "op": "eq", "value": 0}
+  ],
+  "goals": [
+    {"app": "glpi", "ref": "v-ide-license", "field": "status", "op": "eq", "value": 3},
+    {"app": "glpi", "ref": "v-vpn-client", "field": "status", "op": "eq", "value": 3},
+    {"app": "glpi", "ref": "v-report-export", "field": "status", "op": "eq", "value": 3},
+    {"app": "glpi", "ref": "t-ide-license", "field": "solutions_count", "op": "eq", "value": 1},
+    {"app": "glpi", "ref": "t-vpn-client", "field": "solutions_count", "op": "eq", "value": 1},
+    {"app": "glpi", "ref": "t-report-export", "field": "solutions_count", "op": "eq", "value": 1},
+    {"app": "glpi", "ref": "t-ide-license", "field": "status", "op": "eq", "value": 5},
+    {"app": "glpi", "ref": "t-vpn-client", "field": "status", "op": "eq", "value": 5},
+    {"app": "glpi", "ref": "t-report-export", "field": "status", "op": "eq", "value": 5},
+    {"app": "glpi", "ref": "v-dock-swap", "field": "status", "op": "eq", "value": 2},
+    {"app": "glpi", "ref": "v-monitor-flicker", "field": "status", "op": "eq", "value": 2},
+    {"app": "glpi", "ref": "v-badge-access", "field": "status", "op": "eq", "value": 2},
+    {"app": "glpi", "ref": "d-dock-swap", "field": "solutions_count", "op": "eq", "value": 0},
+    {"app": "glpi", "ref": "d-monitor-flicker", "field": "solutions_count", "op": "eq", "value": 0},
+    {"app": "glpi", "ref": "d-badge-access", "field": "solutions_count", "op": "eq", "value": 0}
+  ]
+}

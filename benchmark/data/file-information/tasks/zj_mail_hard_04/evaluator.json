@@ -1,0 +1,95 @@
+{
+  "messages": {
+    "message-001": {
+      "final_folders": [
+        "Inbox"
+      ],
+      "final_read": false,
+      "final_starred": true,
+      "final_tags": [
+        "$label4"
+      ]
+    },
+    "message-002": {
+      "final_folders": [
+        "Inbox"
+      ],
+      "final_read": false,
+      "final_starred": true,
+      "final_tags": [
+        "$label4"
+      ]
+    },
+    "message-003": {
+      "final_folders": [
+        "Receipts"
+      ],
+      "final_read": true,
+      "final_starred": false,
+      "final_tags": [
+        "$label2"
+      ]
+    },
+    "message-004": {
+      "final_folders": [
+        "Inbox"
+      ],
+      "final_read": false,
+      "final_starred": true,
+      "final_tags": [
+        "$label1",
+        "$label4"
+      ]
+    },
+    "message-005": {
+      "final_folders": [
+        "Trash"
+      ],
+      "final_read": true,
+      "final_starred": false,
+      "final_tags": []
+    },
+    "message-006": {
+      "final_folders": [
+        "Archive"
+      ],
+      "final_read": true,
+      "final_starred": false,
+      "final_tags": []
+    },
+    "message-007": {
+      "final_folders": [
+        "Trash"
+      ],
+      "final_read": true,
+      "final_starred": false,
+      "final_tags": []
+    },
+    "message-008": {
+      "final_folders": [
+        "Archive"
+      ],
+      "final_read": true,
+      "final_starred": false,
+      "final_tags": []
+    },
+    "message-009": {
+      "final_folders": [
+        "Receipts"
+      ],
+      "final_read": false,
+      "final_starred": false,
+      "final_tags": [
+        "$label2"
+      ]
+    },
+    "message-010": {
+      "final_folders": [
+        "Inbox"
+      ],
+      "final_read": false,
+      "final_starred": false,
+      "final_tags": []
+    }
+  }
+}

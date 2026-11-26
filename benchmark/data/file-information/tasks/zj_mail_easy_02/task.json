@@ -1,0 +1,5 @@
+{
+  "id": "zj_mail_easy_02",
+  "instruction": "Star Reminder - renew badge and Reminder - book room. Remove the star from Resolved - room booked. Keep Reference - office hours unstarred, and preserve every message's read status. Work only in Thunderbird's Local Folders using GUI controls, without entering text. All destination folders and standard tags already exist. Preserve every message's sender, subject, date and body, and do not send email. Unless explicitly requested, leave each message's folder, read status, star and tags unchanged. Automatic marking-as-read on selection is disabled.",
+  "difficulty": "easy"
+}

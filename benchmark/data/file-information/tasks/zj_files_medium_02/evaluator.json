@@ -1,0 +1,50 @@
+{
+  "final_directories": [
+    "Delivery",
+    "Delivery/Team-A",
+    "Delivery/Team-B",
+    "Drafts",
+    "Reference",
+    "Working"
+  ],
+  "files": {
+    "file-001": {
+      "final": [
+        "Reference/Policy.pdf",
+        "Delivery/Team-A/Policy.pdf",
+        "Delivery/Team-B/Policy.pdf"
+      ],
+      "trash": false
+    },
+    "file-002": {
+      "final": [
+        "Working/Runbook.txt"
+      ],
+      "trash": false
+    },
+    "file-003": {
+      "final": [
+        "Working/Roster.txt"
+      ],
+      "trash": false
+    },
+    "file-004": {
+      "final": [
+        "Reference/Internal-Notes.txt"
+      ],
+      "trash": false
+    },
+    "file-005": {
+      "final": [
+        "Delivery/Team-A/KEEP-Contact.txt"
+      ],
+      "trash": false
+    },
+    "file-006": {
+      "final": [
+        "Working/KEEP-Queue.txt"
+      ],
+      "trash": false
+    }
+  }
+}

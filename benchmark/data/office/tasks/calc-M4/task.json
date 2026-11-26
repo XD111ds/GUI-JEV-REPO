@@ -1,0 +1,5 @@
+{
+  "id": "calc-M4",
+  "instruction": "Regional_Sales_Oct2026.xlsx is open. Bring the three regional sheets into the house format before the pack goes to management. The East sheet already follows it: Revenue and Cost (columns E and F) use the number format #,##0.00 (thousands separator, two decimals) and the header row is frozen. Make the North and West sheets match East in both respects, without changing any values or formatting any other columns. Then arrange the sheets in the order Index, North, East, West, and set the sheet tab colors from LibreOffice's standard palette as listed on the Index sheet: North Blue, East Green, West Orange. Do not rename, add or delete sheets, and leave the Index sheet unchanged. Save the file in place, keeping its current format.",
+  "difficulty": "medium"
+}

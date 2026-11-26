@@ -1,0 +1,5 @@
+{
+  "id": "zj_files_easy_02",
+  "instruction": "In Documents/Workspace, copy Guide.pdf and Quickstart.txt from Originals into Handoff. Keep both original files, do not copy Logo.png, and preserve the existing Handoff/KEEP-Contact.txt. Use only the graphical file manager without entering text. Keep all file contents intact. Leave every unmentioned item in place and leave no extra copies. All named destinations already exist unless they are created by extracting an archive.",
+  "difficulty": "easy"
+}

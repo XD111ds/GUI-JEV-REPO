@@ -1,0 +1,5 @@
+{
+  "output": "/home/user/Desktop/office/writer-E2/Minutes_Steering_Committee.docx",
+  "module": "evaluator.py",
+  "expected": "goals.json"
+}

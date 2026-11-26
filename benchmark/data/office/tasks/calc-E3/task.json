@@ -1,0 +1,5 @@
+{
+  "id": "calc-E3",
+  "instruction": "Budget_Variance_Q3_2026.xlsx is open. The Q3 budget variance sheet is about to be circulated to department heads. On the Variance sheet, hide every cost-centre row whose Variance is N/A (no actuals posted yet), and hide the two helper columns, \"GL Mapping (helper)\" and \"Check (helper)\". All other rows and columns must stay visible. Do not delete, reorder or edit anything, and leave the Notes sheet unchanged. Save the file in place, keeping its current format.",
+  "difficulty": "easy"
+}

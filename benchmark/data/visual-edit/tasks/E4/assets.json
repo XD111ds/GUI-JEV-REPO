@@ -1,0 +1,22 @@
+[
+  {
+    "path": "inputs/badge.png",
+    "destination": "/home/user/Desktop/visual-edit/E4/badge.png",
+    "sha256": "2bec35010718d9c3ceb6280a402e1a3810ccadba71a42d5454fdd6e3a963deec"
+  },
+  {
+    "path": "inputs/initial.mlt",
+    "destination": "/home/user/Desktop/visual-edit/E4/initial.mlt",
+    "sha256": "eb55d27db9a6a7012182d72ac6c9480529098dd058f47f0b9caebf76ea50a46d"
+  },
+  {
+    "path": "inputs/reference.png",
+    "destination": "/home/user/Desktop/visual-edit/E4/reference.png",
+    "sha256": "dfbb0648c54813877241b2a88f2e9b7599da37576c5d2080be45822b2f7685e8"
+  },
+  {
+    "path": "inputs/shot01.mp4",
+    "destination": "/home/user/Desktop/visual-edit/E4/shot01.mp4",
+    "sha256": "acf1b5a5d45a1c897934578e65197d93dae24d3a449fbf1d24561e77297b4eea"
+  }
+]

@@ -1,0 +1,5 @@
+{
+  "id": "PK-E2",
+  "instruction": "The card named \"Quarterly audit checklist\" has passed review. On that card remove the Review label, add the Approved label, add Harper as a member, then move the card to the In Progress list. Do not change any other card.",
+  "difficulty": "easy"
+}

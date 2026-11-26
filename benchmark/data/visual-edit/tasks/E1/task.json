@@ -1,0 +1,5 @@
+{
+  "id": "E1",
+  "instruction": "The open Shotcut project is a short Blender showcase. Arrange the four valid clips in the order shown in reference.png: shot01, shot02, shot03, shot04. Remove reject.mp4 and all black gaps. Preserve every frame of each valid clip and the existing three-second ending.png card. Save the existing initial.mlt project, then export the complete 15-second, 1280x720, 30 fps video as initial.mp4 in the Videos folder using GUI controls. Do not type text, numbers, filenames, paths, URLs or code.",
+  "difficulty": "easy"
+}

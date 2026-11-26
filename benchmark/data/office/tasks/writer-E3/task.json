@@ -1,0 +1,5 @@
+{
+  "id": "writer-E3",
+  "instruction": "Lab_Report_Carbonate.docx is open. Before this lab report is handed in, format every chemical formula in it correctly: the digits that are part of a chemical formula (for example the 2 in H2O) must be subscript. Do not subscript or superscript anything else (a coefficient in front of a formula, such as the 2 in 2HCl, stays normal, and so do all other numbers), and do not change any wording. Save the file in place, keeping its current format.",
+  "difficulty": "hard"
+}

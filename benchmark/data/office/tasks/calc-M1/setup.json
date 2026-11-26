@@ -1,0 +1,10 @@
+{
+  "inputs": [
+    {
+      "src": "inputs/Inventory_Restock_Nov2026.xlsx",
+      "dst": "/home/user/Desktop/office/calc-M1/Inventory_Restock_Nov2026.xlsx",
+      "sha256": "d274ce8d8f091e7303effd7b48de66bafbfb033bc25c9fca4d235b79ea9c96f8"
+    }
+  ],
+  "open": "/home/user/Desktop/office/calc-M1/Inventory_Restock_Nov2026.xlsx"
+}

@@ -1,0 +1,5 @@
+{
+  "id": "JEV-CS-CHR-M03",
+  "instruction": "配送工作台的 maps.lab.test 需要定位但不要通知；dispatch.lab.test 需要通知但不要定位；news.lab.test 两项都禁止。默认定位保留询问，默认通知禁止请求。 所有设置原位生效；仅使用可见界面的控件和非文本快捷键，不键入新文字；可以复制粘贴已有元素或内容。meet.lab.test 摄像头/麦克风允许规则、书签和其他站点配置不变。",
+  "difficulty": "medium"
+}

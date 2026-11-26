@@ -1,0 +1,68 @@
+{
+  "related_apps": [
+    "chrome"
+  ],
+  "setup_payload": {
+    "apps": [
+      "chrome"
+    ],
+    "initial_native": {
+      "chrome": {
+        "default:notifications": 2,
+        "default:media_stream_camera": 3,
+        "default:media_stream_mic": 3,
+        "default:geolocation": 3,
+        "default:popups": 2,
+        "default:automatic_downloads": 3,
+        "default:sound": 1,
+        "pref:download.default_directory": "/home/user/Downloads",
+        "pref:download.prompt_for_download": true,
+        "pref:plugins.always_open_pdf_externally": false,
+        "exception:notifications:https://alerts.lab.test:443,*": 1,
+        "exception:media_stream_camera:https://alerts.lab.test:443,*": 2,
+        "exception:media_stream_mic:https://alerts.lab.test:443,*": 3,
+        "exception:geolocation:https://alerts.lab.test:443,*": 3,
+        "exception:popups:https://alerts.lab.test:443,*": 2,
+        "exception:automatic_downloads:https://alerts.lab.test:443,*": 3,
+        "exception:sound:https://alerts.lab.test:443,*": 1,
+        "exception:notifications:https://billing.lab.test:443,*": 3,
+        "exception:media_stream_camera:https://billing.lab.test:443,*": 3,
+        "exception:media_stream_mic:https://billing.lab.test:443,*": 3,
+        "exception:geolocation:https://billing.lab.test:443,*": 3,
+        "exception:popups:https://billing.lab.test:443,*": 1,
+        "exception:automatic_downloads:https://billing.lab.test:443,*": 3,
+        "exception:sound:https://billing.lab.test:443,*": 1,
+        "exception:notifications:https://maps.lab.test:443,*": 1,
+        "exception:media_stream_camera:https://maps.lab.test:443,*": 1,
+        "exception:media_stream_mic:https://maps.lab.test:443,*": 1,
+        "exception:geolocation:https://maps.lab.test:443,*": 2,
+        "exception:popups:https://maps.lab.test:443,*": 2,
+        "exception:automatic_downloads:https://maps.lab.test:443,*": 3,
+        "exception:sound:https://maps.lab.test:443,*": 1,
+        "exception:notifications:https://meet.lab.test:443,*": 2,
+        "exception:media_stream_camera:https://meet.lab.test:443,*": 2,
+        "exception:media_stream_mic:https://meet.lab.test:443,*": 2,
+        "exception:geolocation:https://meet.lab.test:443,*": 1,
+        "exception:popups:https://meet.lab.test:443,*": 2,
+        "exception:automatic_downloads:https://meet.lab.test:443,*": 3,
+        "exception:sound:https://meet.lab.test:443,*": 1,
+        "exception:media_stream_camera:https://listen.lab.test:443,*": 1,
+        "exception:media_stream_mic:https://listen.lab.test:443,*": 2,
+        "exception:geolocation:https://listen.lab.test:443,*": 1,
+        "exception:notifications:https://listen.lab.test:443,*": 1,
+        "exception:media_stream_camera:https://dispatch.lab.test:443,*": 1,
+        "exception:media_stream_mic:https://dispatch.lab.test:443,*": 1,
+        "exception:geolocation:https://dispatch.lab.test:443,*": 1,
+        "exception:notifications:https://dispatch.lab.test:443,*": 2,
+        "exception:media_stream_camera:https://news.lab.test:443,*": 1,
+        "exception:media_stream_mic:https://news.lab.test:443,*": 1,
+        "exception:geolocation:https://news.lab.test:443,*": 1,
+        "exception:notifications:https://news.lab.test:443,*": 1,
+        "exception:media_stream_camera:https://training.lab.test:443,*": 1,
+        "exception:media_stream_mic:https://training.lab.test:443,*": 1,
+        "exception:geolocation:https://training.lab.test:443,*": 1,
+        "exception:notifications:https://training.lab.test:443,*": 1
+      }
+    }
+  }
+}

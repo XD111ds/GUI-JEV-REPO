@@ -1,0 +1,5 @@
+{
+  "id": "OD-E2",
+  "instruction": "Confirm both draft quotations that belong to the customer \"Meridian Logistics\". Quotations belonging to any other customer must stay as drafts.",
+  "difficulty": "easy"
+}

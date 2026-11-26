@@ -1,0 +1,4 @@
+{
+  "seed": "seed.json",
+  "clock": {"after": "2026-10-20", "before": "2026-12-20", "reference": "2026-10-30"}
+}

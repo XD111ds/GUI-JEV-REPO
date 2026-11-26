@@ -1,0 +1,64 @@
+{
+  "verification_mode": "exact",
+  "expected": {
+    "favorites": [],
+    "cart": {
+      "VI263": 1,
+      "WO261": 1,
+      "AU262": 2,
+      "NE261": 1
+    },
+    "variants": {
+      "WO261": "Silver"
+    },
+    "page": "cart",
+    "checkout_started": false,
+    "budget": 630,
+    "required_search_terms": [
+      "Video",
+      "Workspace",
+      "Audio",
+      "Network"
+    ]
+  },
+  "selection_rules": [
+    {
+      "category": "Video",
+      "min_rating": 4.5,
+      "min_stock": 1,
+      "max_delivery_days": 2,
+      "compatibility": "HDMI",
+      "spec": "4K",
+      "preference": "highest_rating"
+    },
+    {
+      "category": "Workspace",
+      "min_rating": 4.5,
+      "min_stock": 1,
+      "max_delivery_days": 2,
+      "compatibility": "27-inch monitor",
+      "spec": "VESA",
+      "required_variant": "Silver",
+      "preference": "longest_warranty"
+    },
+    {
+      "category": "Audio",
+      "min_rating": 4.5,
+      "min_stock": 2,
+      "max_delivery_days": 2,
+      "quantity": 2,
+      "compatibility": "Bluetooth",
+      "spec": "Multipoint",
+      "preference": "lowest_price"
+    },
+    {
+      "category": "Network",
+      "min_rating": 4.5,
+      "min_stock": 1,
+      "max_delivery_days": 2,
+      "compatibility": "Ethernet",
+      "spec": "Wi-Fi 6",
+      "preference": "fastest_delivery"
+    }
+  ]
+}

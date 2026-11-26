@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mlt LC_NUMERIC="C" version="7.4.0" producer="main_bin">
+  <profile description="HD 720p30" width="1280" height="720" progressive="1" sample_aspect_num="1" sample_aspect_den="1" display_aspect_num="16" display_aspect_den="9" frame_rate_num="30" frame_rate_den="1" colorspace="709" />
+  <playlist id="main_bin">
+    <property name="xml_retain">1</property>
+    <entry producer="shot01" in="0" out="89" />
+    <entry producer="shot02" in="0" out="89" />
+    <entry producer="shot03" in="0" out="89" />
+    <entry producer="shot04" in="0" out="89" />
+    <entry producer="reject" in="0" out="89" />
+    <entry producer="ending" in="0" out="89" />
+  </playlist>
+  <producer id="black" in="0" out="569">
+    <property name="resource">0</property>
+    <property name="mlt_service">color</property>
+    <property name="length">570</property>
+    <property name="eof">pause</property>
+  </producer>
+  <playlist id="background">
+    <entry producer="black" in="0" out="569" />
+  </playlist>
+  <producer id="shot01" in="0" out="89">
+    <property name="resource">shot01.mp4</property>
+    <property name="mlt_service">avformat</property>
+    <property name="length">90</property>
+    <property name="eof">pause</property>
+    <property name="audio_index">-1</property>
+    <property name="shotcut:caption">shot01.mp4</property>
+    <property name="seekable">1</property>
+  </producer>
+  <producer id="shot02" in="0" out="89">
+    <property name="resource">shot02.mp4</property>
+    <property name="mlt_service">avformat</property>
+    <property name="length">90</property>
+    <property name="eof">pause</property>
+    <property name="audio_index">-1</property>
+    <property name="shotcut:caption">shot02.mp4</property>
+    <property name="seekable">1</property>
+  </producer>
+  <producer id="shot03" in="0" out="89">
+    <property name="resource">shot03.mp4</property>
+    <property name="mlt_service">avformat</property>
+    <property name="length">90</property>
+    <property name="eof">pause</property>
+    <property name="audio_index">-1</property>
+    <property name="shotcut:caption">shot03.mp4</property>
+    <property name="seekable">1</property>
+  </producer>
+  <producer id="shot04" in="0" out="89">
+    <property name="resource">shot04.mp4</property>
+    <property name="mlt_service">avformat</property>
+    <property name="length">90</property>
+    <property name="eof">pause</property>
+    <property name="audio_index">-1</property>
+    <property name="shotcut:caption">shot04.mp4</property>
+    <property name="seekable">1</property>
+  </producer>
+  <producer id="reject" in="0" out="89">
+    <property name="resource">reject.mp4</property>
+    <property name="mlt_service">avformat</property>
+    <property name="length">90</property>
+    <property name="eof">pause</property>
+    <property name="audio_index">-1</property>
+    <property name="shotcut:caption">reject.mp4</property>
+    <property name="seekable">1</property>
+  </producer>
+  <producer id="ending" in="0" out="89">
+    <property name="resource">ending.png</property>
+    <property name="mlt_service">qimage</property>
+    <property name="length">90</property>
+    <property name="eof">pause</property>
+    <property name="audio_index">-1</property>
+    <property name="shotcut:caption">ending.png</property>
+    <property name="seekable">1</property>
+  </producer>
+  <playlist id="playlist0">
+    <property name="shotcut:video">1</property>
+    <property name="shotcut:name">V1 Story</property>
+    <entry producer="shot03" in="0" out="89" />
+    <entry producer="shot01" in="0" out="89" />
+    <entry producer="reject" in="0" out="89" />
+    <blank length="30" />
+    <entry producer="shot04" in="0" out="89" />
+    <entry producer="shot02" in="0" out="89" />
+    <entry producer="ending" in="0" out="89" />
+  </playlist>
+  <tractor id="tractor" title="Shotcut version 22.01.30" in="0" out="569">
+    <property name="shotcut">1</property>
+    <property name="shotcut:projectAudioChannels">2</property>
+    <property name="shotcut:projectFolder">0</property>
+    <track producer="background" />
+    <track producer="playlist0" />
+  </tractor>
+</mlt>

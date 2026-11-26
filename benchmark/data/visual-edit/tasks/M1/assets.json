@@ -1,0 +1,22 @@
+[
+  {
+    "path": "inputs/background.png",
+    "destination": "/home/user/Desktop/visual-edit/M1/background.png",
+    "sha256": "924a6e4e09924a098b10ec5bda49b19d0e7813b57b5ba92c401ac93cd58cab7a"
+  },
+  {
+    "path": "inputs/initial.mlt",
+    "destination": "/home/user/Desktop/visual-edit/M1/initial.mlt",
+    "sha256": "60da8bcde0ed96221ff63c2305753aeffb4d4c4da867291d1f5a09fefd92cbcb"
+  },
+  {
+    "path": "inputs/reference.png",
+    "destination": "/home/user/Desktop/visual-edit/M1/reference.png",
+    "sha256": "75b31c9c16afdc683964c059ba43a64b041ce6f21aa9095de942b857ccc2f096"
+  },
+  {
+    "path": "inputs/shot01.mp4",
+    "destination": "/home/user/Desktop/visual-edit/M1/shot01.mp4",
+    "sha256": "009b2068ef25fd695cbccd7fdbdc699dcefe79a461caea0db6ac78bdfc703ee8"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "path": "inputs/badge_plate.png",
+    "destination": "/home/user/Desktop/visual-edit/E6/badge_plate.png",
+    "sha256": "0432189f61b100963882f0d06aba77a9246e3a09f01d412da0b53adf40363eb7"
+  },
+  {
+    "path": "inputs/badge_text.png",
+    "destination": "/home/user/Desktop/visual-edit/E6/badge_text.png",
+    "sha256": "e05eb83c338cb59aa1284f064aa92f0387a74a92448c7a5390c76ec22aa8d31e"
+  },
+  {
+    "path": "inputs/initial.png",
+    "destination": "/home/user/Desktop/visual-edit/E6/initial.png",
+    "sha256": "81b543591a0fdce4e1908c28073455e7f6d28554c6f71b0532360843ebbe25fe"
+  },
+  {
+    "path": "inputs/initial.xcf",
+    "destination": "/home/user/Desktop/visual-edit/E6/initial.xcf",
+    "sha256": "a433dac9584e310a1c604d4dc18b635d5178679ec6bd23faad02d4d253a866ad"
+  },
+  {
+    "path": "inputs/reference.png",
+    "destination": "/home/user/Desktop/visual-edit/E6/reference.png",
+    "sha256": "31b17654bc200c00f422c4bb1b5f86e45e4f04ee0818ccbe4438e0b1d5441ef8"
+  }
+]

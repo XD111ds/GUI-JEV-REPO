@@ -1,0 +1,49 @@
+{
+  "verification_mode": "exact",
+  "expected": {
+    "favorites": [],
+    "cart": {
+      "IN211": 1,
+      "AU213": 1,
+      "PO211": 1
+    },
+    "variants": {
+      "IN211": "Graphite"
+    },
+    "page": "cart",
+    "checkout_started": false,
+    "budget": 360,
+    "required_search_terms": [
+      "Input",
+      "Audio",
+      "Power"
+    ]
+  },
+  "selection_rules": [
+    {
+      "category": "Input",
+      "min_rating": 4.5,
+      "min_stock": 1,
+      "max_delivery_days": 2,
+      "compatibility": "Windows/macOS",
+      "spec": "Bluetooth",
+      "required_variant": "Graphite"
+    },
+    {
+      "category": "Audio",
+      "min_rating": 4.5,
+      "min_stock": 1,
+      "max_delivery_days": 2,
+      "compatibility": "Bluetooth",
+      "spec": "ANC"
+    },
+    {
+      "category": "Power",
+      "min_rating": 4.5,
+      "min_stock": 1,
+      "max_delivery_days": 2,
+      "compatibility": "Dual monitors",
+      "spec": "USB-C dock"
+    }
+  ]
+}

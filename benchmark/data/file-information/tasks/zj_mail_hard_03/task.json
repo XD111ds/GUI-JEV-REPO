@@ -1,0 +1,5 @@
+{
+  "id": "zj_mail_hard_03",
+  "instruction": "Keep Approval - venue and Approval - budget in Inbox and copy each into both Audit and Records/2026. Give all six approval messages exactly Important and Work, mark them read and leave them unstarred. Keep Contract - signed in Inbox and copy it only to Records/2026; both contract copies must be read, starred and tagged exactly Work. Move Pending - countersign from Inbox to Action and leave it unread, starred and tagged To Do. Do not copy or change any Keep message. Work only in Thunderbird's Local Folders using GUI controls, without entering text. All destination folders and standard tags already exist. Preserve every message's sender, subject, date and body, and do not send email. Unless explicitly requested, leave each message's folder, read status, star and tags unchanged. Automatic marking-as-read on selection is disabled.",
+  "difficulty": "hard"
+}

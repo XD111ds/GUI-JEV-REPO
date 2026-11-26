@@ -1,0 +1,79 @@
+{
+  "final_directories": [
+    "Delivery",
+    "Delivery/Client",
+    "Delivery/Operations",
+    "Source",
+    "Source/Current",
+    "Source/Legacy"
+  ],
+  "files": {
+    "file-001": {
+      "final": [
+        "Source/Current/Guide.pdf",
+        "Delivery/Client/Guide.pdf"
+      ],
+      "trash": false
+    },
+    "file-002": {
+      "final": [
+        "Source/Current/Checklist.txt",
+        "Delivery/Client/Checklist.txt",
+        "Delivery/Operations/Checklist.txt"
+      ],
+      "trash": false
+    },
+    "file-003": {
+      "final": [
+        "Source/Current/Front.png",
+        "Delivery/Client/Front.png"
+      ],
+      "trash": false
+    },
+    "file-004": {
+      "final": [
+        "Source/Current/Side.png",
+        "Delivery/Client/Side.png"
+      ],
+      "trash": false
+    },
+    "file-005": {
+      "final": [
+        "Source/Current/Roster.txt",
+        "Delivery/Operations/Roster.txt"
+      ],
+      "trash": false
+    },
+    "file-006": {
+      "final": [
+        "Source/Current/Timeline.txt",
+        "Delivery/Operations/Timeline.txt"
+      ],
+      "trash": false
+    },
+    "file-007": {
+      "final": [
+        "Source/Legacy/Checklist.txt"
+      ],
+      "trash": false
+    },
+    "file-008": {
+      "final": [
+        "Source/Current/Internal.txt"
+      ],
+      "trash": false
+    },
+    "file-009": {
+      "final": [
+        "Delivery/Client/KEEP-Contact.txt"
+      ],
+      "trash": false
+    },
+    "file-010": {
+      "final": [
+        "Delivery/Operations/KEEP-Queue.txt"
+      ],
+      "trash": false
+    }
+  }
+}

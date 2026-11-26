@@ -1,0 +1,286 @@
+{
+ "version": 1,
+ "purpose": "task",
+ "instruction": "Confirm only the draft quotations whose product is fully available in stock (check the on-hand quantity in Inventory against the quantity ordered). For any quotation that cannot be fully fulfilled from stock, do not confirm it; instead reassign it to Gray as the salesperson for follow-up. Opportunities already assigned to others are out of scope.",
+ "operator": "blake",
+ "applications": {
+  "odoo": {
+   "records": [
+    {
+     "key": "p-c1",
+     "model": "res.partner",
+     "values": {
+      "name": "Harbor Components",
+      "is_company": true
+     }
+    },
+    {
+     "key": "p-c2",
+     "model": "res.partner",
+     "values": {
+      "name": "Delta Instruments",
+      "is_company": true
+     }
+    },
+    {
+     "key": "pp-a",
+     "model": "product.product",
+     "values": {
+      "name": "Sensor module A",
+      "type": "product",
+      "list_price": 300.0
+     }
+    },
+    {
+     "key": "pp-b",
+     "model": "product.product",
+     "values": {
+      "name": "Controller board B",
+      "type": "product",
+      "list_price": 450.0
+     }
+    },
+    {
+     "key": "q-a",
+     "model": "stock.quant",
+     "values": {
+      "product_id": {
+       "ref": "pp-a"
+      },
+      "location_id": {
+       "xmlid": "stock.stock_location_stock"
+      },
+      "inventory_quantity": 100
+     }
+    },
+    {
+     "key": "q-b",
+     "model": "stock.quant",
+     "values": {
+      "product_id": {
+       "ref": "pp-b"
+      },
+      "location_id": {
+       "xmlid": "stock.stock_location_stock"
+      },
+      "inventory_quantity": 1
+     }
+    },
+    {
+     "key": "so-ok1",
+     "model": "sale.order",
+     "values": {
+      "partner_id": {
+       "ref": "p-c1"
+      },
+      "user_id": {
+       "user": "blake"
+      }
+     }
+    },
+    {
+     "key": "sol-ok1",
+     "model": "sale.order.line",
+     "values": {
+      "order_id": {
+       "ref": "so-ok1"
+      },
+      "product_id": {
+       "ref": "pp-a"
+      },
+      "product_uom_qty": 10
+     }
+    },
+    {
+     "key": "so-ok2",
+     "model": "sale.order",
+     "values": {
+      "partner_id": {
+       "ref": "p-c2"
+      },
+      "user_id": {
+       "user": "blake"
+      }
+     }
+    },
+    {
+     "key": "sol-ok2",
+     "model": "sale.order.line",
+     "values": {
+      "order_id": {
+       "ref": "so-ok2"
+      },
+      "product_id": {
+       "ref": "pp-a"
+      },
+      "product_uom_qty": 5
+     }
+    },
+    {
+     "key": "so-short1",
+     "model": "sale.order",
+     "values": {
+      "partner_id": {
+       "ref": "p-c1"
+      },
+      "user_id": {
+       "user": "blake"
+      }
+     }
+    },
+    {
+     "key": "sol-short1",
+     "model": "sale.order.line",
+     "values": {
+      "order_id": {
+       "ref": "so-short1"
+      },
+      "product_id": {
+       "ref": "pp-b"
+      },
+      "product_uom_qty": 20
+     }
+    },
+    {
+     "key": "so-short2",
+     "model": "sale.order",
+     "values": {
+      "partner_id": {
+       "ref": "p-c2"
+      },
+      "user_id": {
+       "user": "blake"
+      }
+     }
+    },
+    {
+     "key": "sol-short2",
+     "model": "sale.order.line",
+     "values": {
+      "order_id": {
+       "ref": "so-short2"
+      },
+      "product_id": {
+       "ref": "pp-b"
+      },
+      "product_uom_qty": 15
+     }
+    }
+   ]
+  }
+ },
+ "initial": [
+  {
+   "app": "odoo",
+   "ref": "so-ok1",
+   "field": "state",
+   "op": "eq",
+   "value": "draft"
+  },
+  {
+   "app": "odoo",
+   "ref": "so-ok2",
+   "field": "state",
+   "op": "eq",
+   "value": "draft"
+  },
+  {
+   "app": "odoo",
+   "ref": "so-short1",
+   "field": "state",
+   "op": "eq",
+   "value": "draft"
+  },
+  {
+   "app": "odoo",
+   "ref": "so-short2",
+   "field": "state",
+   "op": "eq",
+   "value": "draft"
+  },
+  {
+   "app": "odoo",
+   "ref": "so-ok1",
+   "field": "user_id",
+   "op": "eq",
+   "value": {
+    "user": "blake"
+   }
+  },
+  {
+   "app": "odoo",
+   "ref": "so-ok2",
+   "field": "user_id",
+   "op": "eq",
+   "value": {
+    "user": "blake"
+   }
+  },
+  {
+   "app": "odoo",
+   "ref": "so-short1",
+   "field": "user_id",
+   "op": "eq",
+   "value": {
+    "user": "blake"
+   }
+  },
+  {
+   "app": "odoo",
+   "ref": "so-short2",
+   "field": "user_id",
+   "op": "eq",
+   "value": {
+    "user": "blake"
+   }
+  }
+ ],
+ "goals": [
+  {
+   "app": "odoo",
+   "ref": "so-ok1",
+   "field": "state",
+   "op": "eq",
+   "value": "sale"
+  },
+  {
+   "app": "odoo",
+   "ref": "so-ok2",
+   "field": "state",
+   "op": "eq",
+   "value": "sale"
+  },
+  {
+   "app": "odoo",
+   "ref": "so-short1",
+   "field": "state",
+   "op": "eq",
+   "value": "draft"
+  },
+  {
+   "app": "odoo",
+   "ref": "so-short2",
+   "field": "state",
+   "op": "eq",
+   "value": "draft"
+  },
+  {
+   "app": "odoo",
+   "ref": "so-short1",
+   "field": "user_id",
+   "op": "eq",
+   "value": {
+    "user": "gray"
+   }
+  },
+  {
+   "app": "odoo",
+   "ref": "so-short2",
+   "field": "user_id",
+   "op": "eq",
+   "value": {
+    "user": "gray"
+   }
+  }
+ ]
+}

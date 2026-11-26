@@ -1,0 +1,5 @@
+{
+  "id": "E3",
+  "instruction": "Trim the open Shotcut clip by removing its one-second black opening and the extra one-second unrelated scene at the end. reference.png shows the exact first and last frames to retain. Keep every frame between them, with no inserted gaps, overlays or other visual changes. The result must be 10 seconds, 1280x720, 30 fps. Save initial.mlt and export the complete video as Videos/initial.mp4 through the GUI. Do not type text, numbers, filenames, paths or code.",
+  "difficulty": "easy"
+}

@@ -1,0 +1,5 @@
+{
+  "id": "M02",
+  "instruction": "You are upgrading your parents' video-call setup so it remains simple to use in their dim room. Use the prepared Shopping List document: for each listed department, copy its existing search term through the GUI and paste it into Product search. Follow these needs: Video: exactly 1 unit, rated at least 4.5 stars, stock of at least 1, arriving within 2 business days, compatible with USB-C, offering Low-light; Audio: exactly 1 unit, rated at least 4.5 stars, stock of at least 1, arriving within 2 business days, compatible with Bluetooth, offering Conference speaker; Workspace: exactly 1 unit, rated at least 4.5 stars, stock of at least 1, arriving within 2 business days, compatible with Standard desk, offering Flicker-free. Compare the product details in all 3 departments, add one valid product from each department in the stated quantity, set any required option, keep the total at or below $285, open the cart, and stop before checkout. Add no extra products and do not type or create any new text.",
+  "difficulty": "medium"
+}

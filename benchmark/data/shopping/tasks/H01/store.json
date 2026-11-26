@@ -1,0 +1,370 @@
+{
+  "id": "H01",
+  "categories": [
+    "Input",
+    "Power",
+    "Workspace",
+    "Storage",
+    "Network"
+  ],
+  "price_filters": [
+    60,
+    100,
+    160
+  ],
+  "products": [
+    {
+      "id": "ST411",
+      "sku": "RN-411S",
+      "name": "Willow Desk Storage Device",
+      "category": "Storage",
+      "price": 121,
+      "rating": 4.6,
+      "stock": 5,
+      "delivery": "2 business days",
+      "compatibility": "USB-C",
+      "spec": "Encrypted",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Silver",
+        "Black"
+      ]
+    },
+    {
+      "id": "PO410",
+      "sku": "RN-410P",
+      "name": "Ember Link Power Adapter",
+      "category": "Power",
+      "price": 149,
+      "rating": 4.7,
+      "stock": 6,
+      "delivery": "1 business day",
+      "compatibility": "Dual monitors",
+      "spec": "USB-C dock",
+      "warranty": "3 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "ST410",
+      "sku": "RN-410S",
+      "name": "Nimbus Guard Storage Device",
+      "category": "Storage",
+      "price": 128,
+      "rating": 4.7,
+      "stock": 6,
+      "delivery": "1 business day",
+      "compatibility": "Windows/macOS",
+      "spec": "Encrypted",
+      "warranty": "3 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Silver",
+        "Black"
+      ]
+    },
+    {
+      "id": "WO413",
+      "sku": "RN-413W",
+      "name": "Aspen Travel Workspace Accessory",
+      "category": "Workspace",
+      "price": 88,
+      "rating": 4.6,
+      "stock": 5,
+      "delivery": "2 business days",
+      "compatibility": "27-inch monitor",
+      "spec": "Flicker-free",
+      "warranty": "2 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Silver",
+        "Black"
+      ]
+    },
+    {
+      "id": "IN410",
+      "sku": "RN-410I",
+      "name": "River Flow Input Device",
+      "category": "Input",
+      "price": 82,
+      "rating": 4.6,
+      "stock": 5,
+      "delivery": "2 business days",
+      "compatibility": "Universal USB-C",
+      "spec": "Ergonomic",
+      "warranty": "3 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "White",
+        "Graphite"
+      ]
+    },
+    {
+      "id": "WO412",
+      "sku": "RN-412W",
+      "name": "Vega Flex Workspace Accessory",
+      "category": "Workspace",
+      "price": 95,
+      "rating": 4.7,
+      "stock": 6,
+      "delivery": "1 business day",
+      "compatibility": "27-inch monitor",
+      "spec": "VESA",
+      "warranty": "3 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Silver",
+        "Black"
+      ]
+    },
+    {
+      "id": "NE411",
+      "sku": "RN-411N",
+      "name": "Harbor Home Network Device",
+      "category": "Network",
+      "price": 138,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "2 business days",
+      "compatibility": "Fiber modem",
+      "spec": "Mesh",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "ST412",
+      "sku": "RN-412S",
+      "name": "Cobalt Secure Storage Device",
+      "category": "Storage",
+      "price": 121,
+      "rating": 4.6,
+      "stock": 5,
+      "delivery": "2 business days",
+      "compatibility": "Windows/macOS",
+      "spec": "1TB NVMe",
+      "warranty": "2 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Silver",
+        "Black"
+      ]
+    },
+    {
+      "id": "NE413",
+      "sku": "RN-413N",
+      "name": "Atlas Flow Network Device",
+      "category": "Network",
+      "price": 138,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "2 business days",
+      "compatibility": "Fiber modem",
+      "spec": "Wi-Fi 6",
+      "warranty": "3 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "NE412",
+      "sku": "RN-412N",
+      "name": "Juniper Core Network Device",
+      "category": "Network",
+      "price": 145,
+      "rating": 4.7,
+      "stock": 5,
+      "delivery": "1 business day",
+      "compatibility": "Fiber modem",
+      "spec": "Mesh",
+      "warranty": "2 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "NE410",
+      "sku": "RN-410N",
+      "name": "Cedar Field Network Device",
+      "category": "Network",
+      "price": 138,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "2 business days",
+      "compatibility": "Cable modem",
+      "spec": "Mesh",
+      "warranty": "3 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "ST413",
+      "sku": "RN-413S",
+      "name": "Maple Studio Storage Device",
+      "category": "Storage",
+      "price": 121,
+      "rating": 4.6,
+      "stock": 5,
+      "delivery": "2 business days",
+      "compatibility": "Windows/macOS",
+      "spec": "Encrypted",
+      "warranty": "3 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Silver",
+        "Black"
+      ]
+    },
+    {
+      "id": "WO411",
+      "sku": "RN-411W",
+      "name": "Summit Bridge Workspace Accessory",
+      "category": "Workspace",
+      "price": 88,
+      "rating": 4.6,
+      "stock": 5,
+      "delivery": "2 business days",
+      "compatibility": "27-inch monitor",
+      "spec": "VESA",
+      "warranty": "2 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Silver",
+        "Black"
+      ]
+    },
+    {
+      "id": "PO413",
+      "sku": "RN-413P",
+      "name": "Sierra Wave Power Adapter",
+      "category": "Power",
+      "price": 142,
+      "rating": 4.6,
+      "stock": 5,
+      "delivery": "2 business days",
+      "compatibility": "Dual monitors",
+      "spec": "USB-C dock",
+      "warranty": "3 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "WO410",
+      "sku": "RN-410W",
+      "name": "River North Workspace Accessory",
+      "category": "Workspace",
+      "price": 88,
+      "rating": 4.6,
+      "stock": 5,
+      "delivery": "2 business days",
+      "compatibility": "VESA 100x100",
+      "spec": "VESA",
+      "warranty": "2 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Silver",
+        "Black"
+      ]
+    },
+    {
+      "id": "IN412",
+      "sku": "RN-412I",
+      "name": "Vega Desk Input Device",
+      "category": "Input",
+      "price": 89,
+      "rating": 4.7,
+      "stock": 6,
+      "delivery": "1 business day",
+      "compatibility": "Windows/macOS",
+      "spec": "Ergonomic",
+      "warranty": "2 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "White",
+        "Graphite"
+      ]
+    },
+    {
+      "id": "IN413",
+      "sku": "RN-413I",
+      "name": "Aspen Secure Input Device",
+      "category": "Input",
+      "price": 82,
+      "rating": 4.6,
+      "stock": 5,
+      "delivery": "2 business days",
+      "compatibility": "Windows/macOS",
+      "spec": "Bluetooth",
+      "warranty": "3 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "White",
+        "Graphite"
+      ]
+    },
+    {
+      "id": "PO412",
+      "sku": "RN-412P",
+      "name": "Lumen Vista Power Adapter",
+      "category": "Power",
+      "price": 142,
+      "rating": 4.6,
+      "stock": 5,
+      "delivery": "2 business days",
+      "compatibility": "Dual monitors",
+      "spec": "65W GaN",
+      "warranty": "2 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "PO411",
+      "sku": "RN-411P",
+      "name": "Orion Peak Power Adapter",
+      "category": "Power",
+      "price": 142,
+      "rating": 4.6,
+      "stock": 5,
+      "delivery": "2 business days",
+      "compatibility": "USB-C devices",
+      "spec": "USB-C dock",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "IN411",
+      "sku": "RN-411I",
+      "name": "Summit Guard Input Device",
+      "category": "Input",
+      "price": 82,
+      "rating": 4.6,
+      "stock": 5,
+      "delivery": "2 business days",
+      "compatibility": "Windows/macOS",
+      "spec": "Ergonomic",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "White",
+        "Graphite"
+      ]
+    }
+  ],
+  "initial_state": {
+    "favorites": [
+      "WO413"
+    ],
+    "cart": {
+      "ST411": 1,
+      "PO410": 1
+    },
+    "variants": {},
+    "page": "home",
+    "filters": {},
+    "sort": "featured",
+    "search": "",
+    "search_history": [],
+    "checkout_started": false,
+    "events": []
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "task_id": "zj_files_easy_04",
+  "kind": "files",
+  "root_relative": "Documents/Workspace",
+  "initial_view": ".",
+  "directories": [
+    "Drafts",
+    "Receipts"
+  ],
+  "files": [
+    {
+      "key": "file-001",
+      "asset": "assets/file-001.pdf",
+      "initial": "Receipts/Taxi.pdf",
+      "initial_trash": true
+    },
+    {
+      "key": "file-002",
+      "asset": "assets/file-002.pdf",
+      "initial": "Drafts/Old-Receipt.pdf",
+      "initial_trash": true
+    },
+    {
+      "key": "file-003",
+      "asset": "assets/file-003.pdf",
+      "initial": "Receipts/Hotel.pdf",
+      "initial_trash": false
+    }
+  ],
+  "assets": {
+    "assets/file-001.pdf": {
+      "sha256": "e9b70f0d76dacc3785b84b014284a619e9083dc88674ca8cf570b1d1605b4306",
+      "bytes": 719
+    },
+    "assets/file-002.pdf": {
+      "sha256": "8b4880460dfff8e8e0237fc6bb4360374f179393ad2e3723ba503b42fa7062c6",
+      "bytes": 726
+    },
+    "assets/file-003.pdf": {
+      "sha256": "b5ce759eb0e52d1f45bfb0476103cfcf433f818cd47267811b9eef0ae2ea3f24",
+      "bytes": 720
+    }
+  }
+}

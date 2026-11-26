@@ -1,0 +1,10 @@
+{
+  "inputs": [
+    {
+      "src": "inputs/Duty_Roster_Dec2026.xlsx",
+      "dst": "/home/user/Desktop/office/calc-E4/Duty_Roster_Dec2026.xlsx",
+      "sha256": "2e427b44652c30b0455465f09f94d8f196ee6fecaa3e6e9d10932f94379f0cc0"
+    }
+  ],
+  "open": "/home/user/Desktop/office/calc-E4/Duty_Roster_Dec2026.xlsx"
+}

@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools==80.10.2"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gui-jev-pointer-vllm"
+version = "2.0"
+description = "GUI-JEV structured action and visual grounding plugin for vLLM"
+readme = "README.md"
+requires-python = "==3.12.*"
+dependencies = [
+    "vllm==0.19.1",
+    "torch==2.10.0+cu128",
+    "transformers==5.15.1",
+    "triton==3.6.0",
+    "safetensors==0.8.0",
+    "pillow==12.3.0",
+    "fastapi==0.141.1",
+    "uvicorn==0.52.4",
+]
+license-files = ["licenses/*.txt", "THIRD_PARTY_NOTICES.md"]
+
+[project.entry-points."vllm.general_plugins"]
+gui_jev_pointer = "gui_jev_pointer.plugin:register"
+
+[project.scripts]
+gui-jev-check = "gui_jev_pointer.check:main"
+gui-jev-serve = "gui_jev_pointer.serve:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["gui_jev_pointer*"]

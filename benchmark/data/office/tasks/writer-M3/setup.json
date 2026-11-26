@@ -1,0 +1,10 @@
+{
+  "inputs": [
+    {
+      "src": "inputs/Ops_Review_Appendix_B.docx",
+      "dst": "/home/user/Desktop/office/writer-M3/Ops_Review_Appendix_B.docx",
+      "sha256": "db80acb9f6ab9111915d0e7bf76133f9ce8c71a8900068f622a2bba48ee819d5"
+    }
+  ],
+  "open": "/home/user/Desktop/office/writer-M3/Ops_Review_Appendix_B.docx"
+}

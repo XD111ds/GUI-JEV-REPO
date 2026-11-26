@@ -1,0 +1,5 @@
+{
+  "id": "JEV-CS-CHR-H04",
+  "instruction": "评审期间 meet 与 alerts 需要通知和声音；news、chat、billing、training 都不得通知或发声。六站弹窗仅 billing 允许。meet 需要摄像头和麦克风，training 两者禁止；所有域名均为 .lab.test。 所有设置原位生效；仅使用可见界面的控件和非文本快捷键，不键入新文字；可以复制粘贴已有元素或内容。保留全部默认策略、maps 定位例外、其余站点权限及下载设置。",
+  "difficulty": "hard"
+}

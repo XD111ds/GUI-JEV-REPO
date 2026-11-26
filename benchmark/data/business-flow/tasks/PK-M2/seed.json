@@ -1,0 +1,290 @@
+{
+  "version": 1,
+  "purpose": "task",
+  "instruction": "Every card in the Ready list whose due date is already in the past must be moved back to the Inbox, be given the Priority label, and have its due date cleared. Cards that are due in the future, or that have no due date, stay in the Ready list exactly as they are.",
+  "operator": "blake",
+  "applications": {
+    "planka": {
+      "cards": [
+        {
+          "key": "o1",
+          "name": "Finalize vendor SOW",
+          "list": "Ready",
+          "members": [],
+          "labels": [],
+          "due_date": "2026-10-20T12:00:00.000Z"
+        },
+        {
+          "key": "o2",
+          "name": "Ship pricing update",
+          "list": "Ready",
+          "members": [],
+          "labels": [],
+          "due_date": "2026-10-20T12:00:00.000Z"
+        },
+        {
+          "key": "o3",
+          "name": "Close audit findings",
+          "list": "Ready",
+          "members": [],
+          "labels": [],
+          "due_date": "2026-10-20T12:00:00.000Z"
+        },
+        {
+          "key": "o4",
+          "name": "Submit compliance report",
+          "list": "Ready",
+          "members": [],
+          "labels": [],
+          "due_date": "2026-10-20T12:00:00.000Z"
+        },
+        {
+          "key": "f1",
+          "name": "Prepare Q1 roadmap",
+          "list": "Ready",
+          "members": [],
+          "labels": [],
+          "due_date": "2026-12-20T12:00:00.000Z"
+        },
+        {
+          "key": "f2",
+          "name": "Plan team offsite",
+          "list": "Ready",
+          "members": [],
+          "labels": [],
+          "due_date": "2026-12-20T12:00:00.000Z"
+        },
+        {
+          "key": "f3",
+          "name": "Renew certifications",
+          "list": "Ready",
+          "members": [],
+          "labels": [],
+          "due_date": "2026-12-20T12:00:00.000Z"
+        },
+        {
+          "key": "f4",
+          "name": "Draft budget proposal",
+          "list": "Ready",
+          "members": [],
+          "labels": [],
+          "due_date": "2026-12-20T12:00:00.000Z"
+        },
+        {
+          "key": "n1",
+          "name": "Backlog cleanup",
+          "list": "Ready",
+          "members": [],
+          "labels": []
+        }
+      ]
+    }
+  },
+  "initial": [
+    {
+      "app": "planka",
+      "ref": "o1",
+      "field": "list",
+      "op": "eq",
+      "value": "Ready"
+    },
+    {
+      "app": "planka",
+      "ref": "o2",
+      "field": "list",
+      "op": "eq",
+      "value": "Ready"
+    },
+    {
+      "app": "planka",
+      "ref": "o3",
+      "field": "list",
+      "op": "eq",
+      "value": "Ready"
+    },
+    {
+      "app": "planka",
+      "ref": "o4",
+      "field": "list",
+      "op": "eq",
+      "value": "Ready"
+    },
+    {
+      "app": "planka",
+      "ref": "f1",
+      "field": "due_date",
+      "op": "eq",
+      "value": "2026-12-20T12:00:00.000Z"
+    },
+    {
+      "app": "planka",
+      "ref": "f2",
+      "field": "due_date",
+      "op": "eq",
+      "value": "2026-12-20T12:00:00.000Z"
+    },
+    {
+      "app": "planka",
+      "ref": "f3",
+      "field": "due_date",
+      "op": "eq",
+      "value": "2026-12-20T12:00:00.000Z"
+    },
+    {
+      "app": "planka",
+      "ref": "f4",
+      "field": "due_date",
+      "op": "eq",
+      "value": "2026-12-20T12:00:00.000Z"
+    }
+  ],
+  "goals": [
+    {
+      "app": "planka",
+      "ref": "o1",
+      "field": "list",
+      "op": "eq",
+      "value": "Inbox"
+    },
+    {
+      "app": "planka",
+      "ref": "o1",
+      "field": "labels",
+      "op": "contains",
+      "value": "Priority"
+    },
+    {
+      "app": "planka",
+      "ref": "o1",
+      "field": "due_date",
+      "op": "eq",
+      "value": null
+    },
+    {
+      "app": "planka",
+      "ref": "o2",
+      "field": "list",
+      "op": "eq",
+      "value": "Inbox"
+    },
+    {
+      "app": "planka",
+      "ref": "o2",
+      "field": "labels",
+      "op": "contains",
+      "value": "Priority"
+    },
+    {
+      "app": "planka",
+      "ref": "o2",
+      "field": "due_date",
+      "op": "eq",
+      "value": null
+    },
+    {
+      "app": "planka",
+      "ref": "o3",
+      "field": "list",
+      "op": "eq",
+      "value": "Inbox"
+    },
+    {
+      "app": "planka",
+      "ref": "o3",
+      "field": "labels",
+      "op": "contains",
+      "value": "Priority"
+    },
+    {
+      "app": "planka",
+      "ref": "o3",
+      "field": "due_date",
+      "op": "eq",
+      "value": null
+    },
+    {
+      "app": "planka",
+      "ref": "o4",
+      "field": "list",
+      "op": "eq",
+      "value": "Inbox"
+    },
+    {
+      "app": "planka",
+      "ref": "o4",
+      "field": "labels",
+      "op": "contains",
+      "value": "Priority"
+    },
+    {
+      "app": "planka",
+      "ref": "o4",
+      "field": "due_date",
+      "op": "eq",
+      "value": null
+    },
+    {
+      "app": "planka",
+      "ref": "f1",
+      "field": "list",
+      "op": "eq",
+      "value": "Ready"
+    },
+    {
+      "app": "planka",
+      "ref": "f1",
+      "field": "due_date",
+      "op": "eq",
+      "value": "2026-12-20T12:00:00.000Z"
+    },
+    {
+      "app": "planka",
+      "ref": "f2",
+      "field": "list",
+      "op": "eq",
+      "value": "Ready"
+    },
+    {
+      "app": "planka",
+      "ref": "f2",
+      "field": "due_date",
+      "op": "eq",
+      "value": "2026-12-20T12:00:00.000Z"
+    },
+    {
+      "app": "planka",
+      "ref": "f3",
+      "field": "list",
+      "op": "eq",
+      "value": "Ready"
+    },
+    {
+      "app": "planka",
+      "ref": "f3",
+      "field": "due_date",
+      "op": "eq",
+      "value": "2026-12-20T12:00:00.000Z"
+    },
+    {
+      "app": "planka",
+      "ref": "f4",
+      "field": "list",
+      "op": "eq",
+      "value": "Ready"
+    },
+    {
+      "app": "planka",
+      "ref": "f4",
+      "field": "due_date",
+      "op": "eq",
+      "value": "2026-12-20T12:00:00.000Z"
+    },
+    {
+      "app": "planka",
+      "ref": "n1",
+      "field": "list",
+      "op": "eq",
+      "value": "Ready"
+    }
+  ]
+}

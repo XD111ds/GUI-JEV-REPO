@@ -1,0 +1,10 @@
+{
+  "inputs": [
+    {
+      "src": "inputs/Q3_Sales_Review.xlsx",
+      "dst": "/home/user/Desktop/office/calc-H1/Q3_Sales_Review.xlsx",
+      "sha256": "e625299805059e0511e4ebcde31050a44b652c6fd80d421af7251e6a96f0014d"
+    }
+  ],
+  "open": "/home/user/Desktop/office/calc-H1/Q3_Sales_Review.xlsx"
+}

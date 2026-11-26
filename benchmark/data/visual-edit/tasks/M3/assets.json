@@ -1,0 +1,27 @@
+[
+  {
+    "path": "inputs/end-reference.png",
+    "destination": "/home/user/Desktop/visual-edit/M3/end-reference.png",
+    "sha256": "d72cffe72f9c17fc5d28776d1e6c421f96a7d56b9ce39a20c07e1d9459d3504c"
+  },
+  {
+    "path": "inputs/initial.mlt",
+    "destination": "/home/user/Desktop/visual-edit/M3/initial.mlt",
+    "sha256": "2dbf0ae00c0ab19561b936fab7382ca45bb9eed705135e1385d277aa81952303"
+  },
+  {
+    "path": "inputs/landscape.png",
+    "destination": "/home/user/Desktop/visual-edit/M3/landscape.png",
+    "sha256": "910daa401ac2445e78d60b23779242f7e7ef231837454b155a7bc72356b2ade9"
+  },
+  {
+    "path": "inputs/reference.png",
+    "destination": "/home/user/Desktop/visual-edit/M3/reference.png",
+    "sha256": "56a5dc350cca6e3b07421fa02e1a05c8cd4d9ea7008175209996d40e988721f2"
+  },
+  {
+    "path": "inputs/start-reference.png",
+    "destination": "/home/user/Desktop/visual-edit/M3/start-reference.png",
+    "sha256": "1eec188fc7faa371ced268da70450514c6c47be323651102ba08ab88b0073f3a"
+  }
+]

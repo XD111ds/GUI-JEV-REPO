@@ -1,0 +1,5 @@
+{
+  "id": "JEV-CS-CHR-H02",
+  "instruction": "legacy-a、legacy-b、legacy-c、legacy-d、legacy-e 五个 .lab.test 供应商已退场，请删除其摄像头、麦克风、位置、通知、弹窗的全部已有允许例外。恢复 meet 的摄像头/麦克风允许与 billing 的弹窗允许，其余权限默认策略不变。 所有设置原位生效；仅使用可见界面的控件和非文本快捷键，不键入新文字；可以复制粘贴已有元素或内容。保留 alerts.lab.test 的通知 allow、其余在用规则、站点数据及全部默认策略；不能按站点清空所有数据。",
+  "difficulty": "hard"
+}

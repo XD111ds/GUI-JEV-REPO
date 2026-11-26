@@ -1,0 +1,5 @@
+{
+  "id": "impress-E4",
+  "instruction": "Fabrikam_Capabilities_Contoso.pptx is open. This deck is about to be sent to Contoso, so make it fit for external use: delete every red \"INTERNAL DRAFT\" stamp, and delete every text box that gives an individual employee's name with their direct contact details (mobile number, personal email or extension). Everything else stays exactly as it is, including the source and pricing footnotes, the logos and the general sales contact on the last slide; do not edit any remaining text and do not add, delete or reorder slides. Save the file in place, keeping its current format.",
+  "difficulty": "easy"
+}

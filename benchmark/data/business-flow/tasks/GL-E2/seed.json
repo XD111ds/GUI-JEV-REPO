@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "purpose": "task",
+  "instruction": "Resolve the ticket titled \"Printer driver reinstall request\" by applying the public Standard Resolution solution template. Do not change the other printer tickets.",
+  "operator": "blake",
+  "applications": {
+    "glpi": {
+      "tickets": [
+        {
+          "key": "t-target",
+          "name": "Printer driver reinstall request",
+          "content": "The shared printer driver needs reinstalling after the update.",
+          "category": "Software",
+          "requester": "casey",
+          "assignee": "blake"
+        },
+        {
+          "key": "t-d1",
+          "name": "Printer toner replacement",
+          "content": "The printer toner is low and needs replacement.",
+          "category": "Hardware",
+          "requester": "drew",
+          "assignee": "blake"
+        },
+        {
+          "key": "t-d2",
+          "name": "Printer queue stuck",
+          "content": "A print job is stuck in the queue.",
+          "category": "Software",
+          "requester": "erin",
+          "assignee": "blake"
+        }
+      ]
+    }
+  },
+  "initial": [
+    {
+      "app": "glpi",
+      "ref": "t-target",
+      "field": "solutions_count",
+      "op": "eq",
+      "value": 0
+    },
+    {
+      "app": "glpi",
+      "ref": "t-d1",
+      "field": "solutions_count",
+      "op": "eq",
+      "value": 0
+    },
+    {
+      "app": "glpi",
+      "ref": "t-d2",
+      "field": "solutions_count",
+      "op": "eq",
+      "value": 0
+    }
+  ],
+  "goals": [
+    {
+      "app": "glpi",
+      "ref": "t-target",
+      "field": "solutions_count",
+      "op": "eq",
+      "value": 1
+    },
+    {
+      "app": "glpi",
+      "ref": "t-target",
+      "field": "status",
+      "op": "eq",
+      "value": 5
+    },
+    {
+      "app": "glpi",
+      "ref": "t-d1",
+      "field": "solutions_count",
+      "op": "eq",
+      "value": 0
+    },
+    {
+      "app": "glpi",
+      "ref": "t-d2",
+      "field": "solutions_count",
+      "op": "eq",
+      "value": 0
+    }
+  ]
+}

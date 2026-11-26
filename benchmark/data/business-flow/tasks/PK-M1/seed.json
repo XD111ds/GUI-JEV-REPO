@@ -1,0 +1,294 @@
+{
+  "version": 1,
+  "purpose": "task",
+  "instruction": "Process the Inbox by two rules. Every card that has Drew as a member AND carries the Priority label must move to In Progress and also have Erin added as a member. Every card that carries the Review label (and is not in the first group) must move to the Ready list. Cards matching neither rule stay in the Inbox untouched.",
+  "operator": "blake",
+  "applications": {
+    "planka": {
+      "cards": [
+        {
+          "key": "a1",
+          "name": "Migrate billing service",
+          "list": "Inbox",
+          "members": [
+            "drew"
+          ],
+          "labels": [
+            "Priority"
+          ]
+        },
+        {
+          "key": "a2",
+          "name": "Patch auth gateway",
+          "list": "Inbox",
+          "members": [
+            "drew"
+          ],
+          "labels": [
+            "Priority"
+          ]
+        },
+        {
+          "key": "a3",
+          "name": "Upgrade search cluster",
+          "list": "Inbox",
+          "members": [
+            "drew"
+          ],
+          "labels": [
+            "Priority"
+          ]
+        },
+        {
+          "key": "b1",
+          "name": "Refresh onboarding docs",
+          "list": "Inbox",
+          "members": [],
+          "labels": [
+            "Review"
+          ]
+        },
+        {
+          "key": "b2",
+          "name": "Review Q3 retro notes",
+          "list": "Inbox",
+          "members": [],
+          "labels": [
+            "Review"
+          ]
+        },
+        {
+          "key": "b3",
+          "name": "Review support macros",
+          "list": "Inbox",
+          "members": [],
+          "labels": [
+            "Review"
+          ]
+        },
+        {
+          "key": "x1",
+          "name": "Triage flaky tests",
+          "list": "Inbox",
+          "members": [
+            "drew"
+          ],
+          "labels": []
+        },
+        {
+          "key": "x2",
+          "name": "Plan capacity buffer",
+          "list": "Inbox",
+          "members": [
+            "drew"
+          ],
+          "labels": []
+        },
+        {
+          "key": "y1",
+          "name": "Draft release notes",
+          "list": "Inbox",
+          "members": [],
+          "labels": [
+            "Priority"
+          ]
+        },
+        {
+          "key": "y2",
+          "name": "Audit feature flags",
+          "list": "Inbox",
+          "members": [],
+          "labels": [
+            "Priority"
+          ]
+        }
+      ]
+    }
+  },
+  "initial": [
+    {
+      "app": "planka",
+      "ref": "a1",
+      "field": "list",
+      "op": "eq",
+      "value": "Inbox"
+    },
+    {
+      "app": "planka",
+      "ref": "a2",
+      "field": "list",
+      "op": "eq",
+      "value": "Inbox"
+    },
+    {
+      "app": "planka",
+      "ref": "a3",
+      "field": "list",
+      "op": "eq",
+      "value": "Inbox"
+    },
+    {
+      "app": "planka",
+      "ref": "b1",
+      "field": "list",
+      "op": "eq",
+      "value": "Inbox"
+    },
+    {
+      "app": "planka",
+      "ref": "b2",
+      "field": "list",
+      "op": "eq",
+      "value": "Inbox"
+    },
+    {
+      "app": "planka",
+      "ref": "b3",
+      "field": "list",
+      "op": "eq",
+      "value": "Inbox"
+    },
+    {
+      "app": "planka",
+      "ref": "x1",
+      "field": "list",
+      "op": "eq",
+      "value": "Inbox"
+    },
+    {
+      "app": "planka",
+      "ref": "x2",
+      "field": "list",
+      "op": "eq",
+      "value": "Inbox"
+    },
+    {
+      "app": "planka",
+      "ref": "y1",
+      "field": "list",
+      "op": "eq",
+      "value": "Inbox"
+    },
+    {
+      "app": "planka",
+      "ref": "y2",
+      "field": "list",
+      "op": "eq",
+      "value": "Inbox"
+    }
+  ],
+  "goals": [
+    {
+      "app": "planka",
+      "ref": "a1",
+      "field": "list",
+      "op": "eq",
+      "value": "In Progress"
+    },
+    {
+      "app": "planka",
+      "ref": "a1",
+      "field": "members",
+      "op": "contains",
+      "value": "erin"
+    },
+    {
+      "app": "planka",
+      "ref": "a1",
+      "field": "members",
+      "op": "contains",
+      "value": "drew"
+    },
+    {
+      "app": "planka",
+      "ref": "a2",
+      "field": "list",
+      "op": "eq",
+      "value": "In Progress"
+    },
+    {
+      "app": "planka",
+      "ref": "a2",
+      "field": "members",
+      "op": "contains",
+      "value": "erin"
+    },
+    {
+      "app": "planka",
+      "ref": "a2",
+      "field": "members",
+      "op": "contains",
+      "value": "drew"
+    },
+    {
+      "app": "planka",
+      "ref": "a3",
+      "field": "list",
+      "op": "eq",
+      "value": "In Progress"
+    },
+    {
+      "app": "planka",
+      "ref": "a3",
+      "field": "members",
+      "op": "contains",
+      "value": "erin"
+    },
+    {
+      "app": "planka",
+      "ref": "a3",
+      "field": "members",
+      "op": "contains",
+      "value": "drew"
+    },
+    {
+      "app": "planka",
+      "ref": "b1",
+      "field": "list",
+      "op": "eq",
+      "value": "Ready"
+    },
+    {
+      "app": "planka",
+      "ref": "b2",
+      "field": "list",
+      "op": "eq",
+      "value": "Ready"
+    },
+    {
+      "app": "planka",
+      "ref": "b3",
+      "field": "list",
+      "op": "eq",
+      "value": "Ready"
+    },
+    {
+      "app": "planka",
+      "ref": "x1",
+      "field": "list",
+      "op": "eq",
+      "value": "Inbox"
+    },
+    {
+      "app": "planka",
+      "ref": "x2",
+      "field": "list",
+      "op": "eq",
+      "value": "Inbox"
+    },
+    {
+      "app": "planka",
+      "ref": "y1",
+      "field": "list",
+      "op": "eq",
+      "value": "Inbox"
+    },
+    {
+      "app": "planka",
+      "ref": "y2",
+      "field": "list",
+      "op": "eq",
+      "value": "Inbox"
+    }
+  ]
+}

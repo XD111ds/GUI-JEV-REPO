@@ -1,0 +1,5 @@
+{
+  "id": "OD-M1",
+  "instruction": "Clean up your own pipeline. Opportunities assigned to you with an expected revenue of 50,000 or more must move to the Proposition stage. Opportunities assigned to you with no expected revenue (zero) must be marked Lost. Opportunities with revenue in between stay where they are. Opportunities assigned to other salespeople must not be touched.",
+  "difficulty": "medium"
+}

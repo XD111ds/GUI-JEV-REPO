@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "purpose": "task",
+  "instruction": "Two of your pending approval requests were raised by Casey. Approve both of Casey's requests without adding any comment. Approval requests raised by anyone else must be left pending and untouched.",
+  "operator": "blake",
+  "applications": {
+    "glpi": {
+      "tickets": [
+        {
+          "key": "t-c1",
+          "name": "New repository access for Casey",
+          "content": "Casey requests access to the analytics repository.",
+          "category": "Access",
+          "requester": "casey",
+          "assignee": "blake"
+        },
+        {
+          "key": "t-c2",
+          "name": "Dashboard access for Casey",
+          "content": "Casey requests the finance dashboard role.",
+          "category": "Access",
+          "requester": "casey",
+          "assignee": "blake"
+        },
+        {
+          "key": "t-d1",
+          "name": "VPN profile for Drew",
+          "content": "Drew requests a VPN profile.",
+          "category": "Access",
+          "requester": "drew",
+          "assignee": "blake"
+        },
+        {
+          "key": "t-e1",
+          "name": "Mailbox delegation for Erin",
+          "content": "Erin requests mailbox delegation.",
+          "category": "Access",
+          "requester": "erin",
+          "assignee": "blake"
+        }
+      ],
+      "validations": [
+        {
+          "key": "v-c1",
+          "ticket": "t-c1",
+          "approver": "blake",
+          "comment": "Please review this request."
+        },
+        {
+          "key": "v-c2",
+          "ticket": "t-c2",
+          "approver": "blake",
+          "comment": "Please review this request."
+        },
+        {
+          "key": "v-d1",
+          "ticket": "t-d1",
+          "approver": "blake",
+          "comment": "Please review this request."
+        },
+        {
+          "key": "v-e1",
+          "ticket": "t-e1",
+          "approver": "blake",
+          "comment": "Please review this request."
+        }
+      ]
+    }
+  },
+  "initial": [
+    {
+      "app": "glpi",
+      "ref": "v-c1",
+      "field": "status",
+      "op": "eq",
+      "value": 2
+    },
+    {
+      "app": "glpi",
+      "ref": "v-c2",
+      "field": "status",
+      "op": "eq",
+      "value": 2
+    },
+    {
+      "app": "glpi",
+      "ref": "v-d1",
+      "field": "status",
+      "op": "eq",
+      "value": 2
+    },
+    {
+      "app": "glpi",
+      "ref": "v-e1",
+      "field": "status",
+      "op": "eq",
+      "value": 2
+    }
+  ],
+  "goals": [
+    {
+      "app": "glpi",
+      "ref": "v-c1",
+      "field": "status",
+      "op": "eq",
+      "value": 3
+    },
+    {
+      "app": "glpi",
+      "ref": "v-c2",
+      "field": "status",
+      "op": "eq",
+      "value": 3
+    },
+    {
+      "app": "glpi",
+      "ref": "v-c1",
+      "field": "comment_empty",
+      "op": "eq",
+      "value": true
+    },
+    {
+      "app": "glpi",
+      "ref": "v-c2",
+      "field": "comment_empty",
+      "op": "eq",
+      "value": true
+    },
+    {
+      "app": "glpi",
+      "ref": "v-d1",
+      "field": "status",
+      "op": "eq",
+      "value": 2
+    },
+    {
+      "app": "glpi",
+      "ref": "v-e1",
+      "field": "status",
+      "op": "eq",
+      "value": 2
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "frames": 450,
+  "story": [
+    [
+      "shot01",
+      0,
+      89
+    ],
+    [
+      "shot02",
+      0,
+      89
+    ],
+    [
+      "shot03",
+      0,
+      89
+    ],
+    [
+      "shot04",
+      0,
+      89
+    ],
+    [
+      "ending",
+      0,
+      89
+    ]
+  ],
+  "transition": false,
+  "badge": null
+}

@@ -1,0 +1,19 @@
+{
+  "size": [
+    400,
+    160
+  ],
+  "radius_range": [
+    18,
+    22
+  ],
+  "layers": [
+    "Title",
+    "Plate"
+  ],
+  "plate_rgb": [
+    24,
+    62,
+    105
+  ]
+}

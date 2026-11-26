@@ -1,0 +1,147 @@
+{
+ "sections": [
+  "2026 in Review",
+  "Market Trends",
+  "Product Roadmap",
+  "Launch Plan",
+  "Budget Request",
+  "Risks and Mitigations"
+ ],
+ "appendix": [
+  "Appendix A: Competitor Pricing",
+  "Appendix B: Survey Method",
+  "Appendix C: Supplier Quotes"
+ ],
+ "removed": [
+  "Agenda"
+ ],
+ "order": [
+  "2027 Product Roadmap",
+  null,
+  "2026 in Review",
+  "Market Trends",
+  "Product Roadmap",
+  "Launch Plan",
+  "Budget Request",
+  "Risks and Mitigations",
+  "Thank You",
+  "Appendix A: Competitor Pricing",
+  "Appendix B: Survey Method",
+  "Appendix C: Supplier Quotes"
+ ],
+ "slides": [
+  {
+   "title": "2027 Product Roadmap",
+   "texts": [
+    "2027 Product Roadmap",
+    "Tailspin Toys product team\nPortfolio review, 4 November 2026"
+   ],
+   "n_shapes": 2
+  },
+  {
+   "title": "2026 in Review",
+   "texts": [
+    "2026 in Review",
+    "Revenue 212 million USD, up 6%\nThree new product lines launched\nReturns down to 2.1% of units"
+   ],
+   "n_shapes": 2
+  },
+  {
+   "title": "Appendix B: Survey Method",
+   "texts": [
+    "1,200 parents surveyed in August\nFour markets: US, UK, Germany, France\nMargin of error 2.8 points",
+    "Appendix B: Survey Method"
+   ],
+   "n_shapes": 2
+  },
+  {
+   "title": "Market Trends",
+   "texts": [
+    "Market Trends",
+    "STEM kits growing 14% a year\nLicensed toys flat in Europe\nOnline share now 46% of sales"
+   ],
+   "n_shapes": 2
+  },
+  {
+   "title": "Product Roadmap",
+   "texts": [
+    "Product Roadmap",
+    "Q1: modular train set refresh\nQ2: coding robot for ages 8+\nQ3: eco range in recycled plastic"
+   ],
+   "n_shapes": 2
+  },
+  {
+   "title": "Appendix A: Competitor Pricing",
+   "texts": [
+    "Appendix A: Competitor Pricing",
+    "Coding robots: 79 to 149 USD\nTrain sets: 59 to 199 USD\nEco ranges: 15% price premium"
+   ],
+   "n_shapes": 2
+  },
+  {
+   "title": "Launch Plan",
+   "texts": [
+    "Launch Plan",
+    "Retail preview in February\nInfluencer programme from March\nHoliday catalogue placement in July"
+   ],
+   "n_shapes": 2
+  },
+  {
+   "title": "Budget Request",
+   "texts": [
+    "Budget Request",
+    "Development 18.4 million USD\nMarketing 11.2 million USD\nTooling 4.6 million USD"
+   ],
+   "n_shapes": 2
+  },
+  {
+   "title": "Appendix C: Supplier Quotes",
+   "texts": [
+    "Appendix C: Supplier Quotes",
+    "Resin: 1.42 USD per kg (Q4 quote)\nRobot chip: 3.10 USD per unit\nPackaging: 0.36 USD per box"
+   ],
+   "n_shapes": 2
+  },
+  {
+   "title": "Risks and Mitigations",
+   "texts": [
+    "Resin price volatility: hedge 60% of volume\nRobot chip supply: second supplier qualified\nSafety certification: start testing in Q4",
+    "Risks and Mitigations"
+   ],
+   "n_shapes": 2
+  },
+  {
+   "title": "Thank You",
+   "texts": [
+    "Questions and discussion\nproduct.office@tailspintoys.example",
+    "Thank You"
+   ],
+   "n_shapes": 2
+  }
+ ],
+ "agenda": [
+  {
+   "title": "Agenda",
+   "texts": [
+    "Agenda",
+    "Market Trends\n2026 Recap\nRoadmap Options\nBudget"
+   ],
+   "n_shapes": 2
+  }
+ ],
+ "initial_order": [
+  "2027 Product Roadmap",
+  "Agenda",
+  "2026 in Review",
+  "Appendix B: Survey Method",
+  "Market Trends",
+  "Product Roadmap",
+  "Appendix A: Competitor Pricing",
+  "Launch Plan",
+  "Budget Request",
+  "Appendix C: Supplier Quotes",
+  "Risks and Mitigations",
+  "Thank You"
+ ],
+ "input_sha256": "3c63bea0a7264a78da451273c31442ae763464c412da9db816f37b24533547a2"
+}

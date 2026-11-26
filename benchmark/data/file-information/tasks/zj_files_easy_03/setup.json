@@ -1,0 +1,68 @@
+{
+  "task_id": "zj_files_easy_03",
+  "kind": "files",
+  "root_relative": "Documents/Workspace",
+  "initial_view": ".",
+  "directories": [
+    "Projects",
+    "Projects/Atlas",
+    "Staging",
+    "Staging/Orchid",
+    "Staging/Orchid/Docs",
+    "Staging/Orchid/Images"
+  ],
+  "files": [
+    {
+      "key": "file-001",
+      "asset": "assets/file-001.pdf",
+      "initial": "Staging/Orchid/Docs/Brief.pdf",
+      "initial_trash": false
+    },
+    {
+      "key": "file-002",
+      "asset": "assets/file-002.png",
+      "initial": "Staging/Orchid/Images/Front.png",
+      "initial_trash": false
+    },
+    {
+      "key": "file-003",
+      "asset": "assets/file-003.txt",
+      "initial": "Staging/Orchid/Notes.txt",
+      "initial_trash": false
+    },
+    {
+      "key": "file-004",
+      "asset": "assets/file-004.txt",
+      "initial": "Staging/KEEP-Queue.txt",
+      "initial_trash": false
+    },
+    {
+      "key": "file-005",
+      "asset": "assets/file-005.txt",
+      "initial": "Projects/Atlas/KEEP-Plan.txt",
+      "initial_trash": false
+    }
+  ],
+  "assets": {
+    "assets/file-001.pdf": {
+      "sha256": "92f72331d893839dd92ee2f60018a434cce7c2ba66b2ff21a97a9b80e0e2ca72",
+      "bytes": 711
+    },
+    "assets/file-002.png": {
+      "sha256": "7c2f4da761385d7abd62ca81cf00d0a0aadce0ae815d446679eb686f5a255d88",
+      "bytes": 779
+    },
+    "assets/file-003.txt": {
+      "sha256": "083c5f812ab654a14974ce965d5d099118236d78374af4d7b209af4102039cfc",
+      "bytes": 94
+    },
+    "assets/file-004.txt": {
+      "sha256": "ebed7b0b4cd8ca50031c0406ec0b5bbf0eba8b81ffa1de2c082e094e62e606c6",
+      "bytes": 99
+    },
+    "assets/file-005.txt": {
+      "sha256": "2a0b7b26f542e959d8bbe9b2c804b93dd6dbec38c3d2ebb1c59841b12eaea34f",
+      "bytes": 98
+    }
+  }
+}

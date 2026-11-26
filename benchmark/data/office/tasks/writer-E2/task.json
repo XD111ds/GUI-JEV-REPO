@@ -1,0 +1,5 @@
+{
+  "id": "writer-E2",
+  "instruction": "Minutes_Steering_Committee.docx is open. Please tidy these meeting minutes before they are sent out: delete the two paragraphs marked [DRAFT] completely (they were never agreed), and apply the Heading 2 paragraph style to the four section headings (Attendance, Review of the Q3 Roadmap, Budget for 2027, Action Items). Do not change any other text, the action-items table, or the styles of the other paragraphs. Save the file in place, keeping its current format.",
+  "difficulty": "medium"
+}

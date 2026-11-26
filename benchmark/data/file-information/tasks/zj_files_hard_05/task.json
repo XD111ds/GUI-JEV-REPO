@@ -1,0 +1,5 @@
+{
+  "id": "zj_files_hard_05",
+  "instruction": "Move the existing Published/Handbook.pdf and Policy.pdf into Archive/v1. Move their replacement files from Inbox/v2 into Published, then copy the two new PDFs into Handoff. Make both the Published and Handoff copies read-only for everyone with no execute permission; leave the archived v1 files owner-writable. Send Inbox/Obsolete-Draft.txt to Trash. Preserve all KEEP files, and leave Inbox/v2 empty but present. Use only the graphical file manager without entering text. Keep all file contents intact. Leave every unmentioned item in place and leave no extra copies. All named destinations already exist unless they are created by extracting an archive.",
+  "difficulty": "hard"
+}

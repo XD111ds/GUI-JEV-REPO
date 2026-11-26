@@ -1,0 +1,5 @@
+{
+  "id": "zj_mail_medium_02",
+  "instruction": "Give Action - contract exactly the Work and To Do tags and a star, removing its Later tag. Give Action - itinerary exactly Personal and To Do, removing Important. Give Done - catering exactly Work, removing To Do and its star. Preserve Keep - escalation with Important and its existing star. Work only in Thunderbird's Local Folders using GUI controls, without entering text. All destination folders and standard tags already exist. Preserve every message's sender, subject, date and body, and do not send email. Unless explicitly requested, leave each message's folder, read status, star and tags unchanged. Automatic marking-as-read on selection is disabled.",
+  "difficulty": "medium"
+}

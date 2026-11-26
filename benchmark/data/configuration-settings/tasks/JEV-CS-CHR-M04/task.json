@@ -1,0 +1,5 @@
+{
+  "id": "JEV-CS-CHR-M04",
+  "instruction": "撤销 old-vendor.lab.test、trial.lab.test 与 retired.lab.test 已有的摄像头、麦克风、通知、弹窗允许规则。摄像头和麦克风默认询问，通知及弹窗默认阻止；现用 meet 和 billing 的许可不变。 所有设置原位生效；仅使用可见界面的控件和非文本快捷键，不键入新文字；可以复制粘贴已有元素或内容。保留 meet.lab.test 的摄像头/麦克风允许、billing.lab.test 的弹窗允许及四项默认值；保留所有登录数据。",
+  "difficulty": "medium"
+}

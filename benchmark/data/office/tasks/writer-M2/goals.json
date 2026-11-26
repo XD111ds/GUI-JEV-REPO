@@ -1,0 +1,245 @@
+{
+ "authors": {
+  "legal": "Anna Weber",
+  "sales": "Tom Fischer",
+  "finance": "Kevin Osei"
+ },
+ "header": "Draft for review - confidential",
+ "paragraphs": [
+  {
+   "visible": "Master Services Agreement",
+   "deleted": ""
+  },
+  {
+   "visible": "This Master Services Agreement is made between Northwind Analytics Ltd (the Supplier) and Harbourside Logistics Ltd (the Client), each a Party.",
+   "deleted": ""
+  },
+  {
+   "visible": "1. Term",
+   "deleted": ""
+  },
+  {
+   "visible": "This Agreement starts on 1 January 2027 and continues for three years unless it is terminated earlier under clause 6.",
+   "deleted": ""
+  },
+  {
+   "visible": "2. Services",
+   "deleted": ""
+  },
+  {
+   "visible": "The Supplier will provide the data analytics services described in Schedule 1, to the service levels set out in Schedule 2.",
+   "deleted": ""
+  },
+  {
+   "visible": "3. Fees and Payment",
+   "deleted": ""
+  },
+  {
+   "visible": "The Client will pay the fees set out in Schedule 3 within 30 days of the invoice date. All fees are exclusive of VAT.",
+   "deleted": ""
+  },
+  {
+   "visible": "Late payments carry interest at 4 percent a year above the Bank of England base rate. Interest is calculated daily.",
+   "deleted": ""
+  },
+  {
+   "visible": "Invoices are issued monthly in pounds sterling.",
+   "deleted": "euros"
+  },
+  {
+   "visible": "4. Confidentiality",
+   "deleted": ""
+  },
+  {
+   "visible": "Each Party will keep the confidential information of the other Party secret during the term and for five years after it ends.",
+   "deleted": ""
+  },
+  {
+   "visible": "5. Liability",
+   "deleted": ""
+  },
+  {
+   "visible": "The total liability of the Supplier under this Agreement is limited to the fees paid in the twelve months before the claim. The Supplier is not liable for indirect or consequential loss.",
+   "deleted": ""
+  },
+  {
+   "visible": "6. Termination",
+   "deleted": ""
+  },
+  {
+   "visible": "Either Party may terminate this Agreement by giving 90 days of written notice. If the Client terminates within the first year, it pays an early termination fee equal to three months of fees.",
+   "deleted": ""
+  },
+  {
+   "visible": "7. Governing Law",
+   "deleted": ""
+  },
+  {
+   "visible": "This Agreement is governed by the laws of England and Wales.",
+   "deleted": ""
+  },
+  {
+   "visible": "Signed for and on behalf of Northwind Analytics Ltd and Harbourside Logistics Ltd.",
+   "deleted": ""
+  }
+ ],
+ "revisions": [
+  {
+   "para": 1,
+   "type": "ins",
+   "author": "Anna Weber",
+   "text": ", each a Party"
+  },
+  {
+   "para": 3,
+   "type": "del",
+   "author": "Tom Fischer",
+   "text": "three"
+  },
+  {
+   "para": 3,
+   "type": "ins",
+   "author": "Tom Fischer",
+   "text": "five"
+  },
+  {
+   "para": 5,
+   "type": "ins",
+   "author": "Anna Weber",
+   "text": ", to the service levels set out in Schedule 2"
+  },
+  {
+   "para": 5,
+   "type": "ins",
+   "author": "Tom Fischer",
+   "text": " The Supplier will also provide unlimited additional reports at no extra charge."
+  },
+  {
+   "para": 7,
+   "type": "del",
+   "author": "Tom Fischer",
+   "text": "30"
+  },
+  {
+   "para": 7,
+   "type": "ins",
+   "author": "Tom Fischer",
+   "text": "60"
+  },
+  {
+   "para": 7,
+   "type": "ins",
+   "author": "Kevin Osei",
+   "text": " All fees are exclusive of VAT."
+  },
+  {
+   "para": 8,
+   "type": "del",
+   "author": "Anna Weber",
+   "text": "2"
+  },
+  {
+   "para": 8,
+   "type": "ins",
+   "author": "Anna Weber",
+   "text": "4"
+  },
+  {
+   "para": 8,
+   "type": "ins",
+   "author": "Kevin Osei",
+   "text": " Interest is calculated daily."
+  },
+  {
+   "para": 9,
+   "type": "del",
+   "author": "Kevin Osei",
+   "text": "euros"
+  },
+  {
+   "para": 9,
+   "type": "ins",
+   "author": "Kevin Osei",
+   "text": "pounds sterling"
+  },
+  {
+   "para": 11,
+   "type": "ins",
+   "author": "Anna Weber",
+   "text": " during the term and for five years after it ends"
+  },
+  {
+   "para": 11,
+   "type": "ins",
+   "author": "Tom Fischer",
+   "text": " Either Party may share confidential information with its sales partners."
+  },
+  {
+   "para": 13,
+   "type": "del",
+   "author": "Anna Weber",
+   "text": "the fees paid in the previous month"
+  },
+  {
+   "para": 13,
+   "type": "ins",
+   "author": "Anna Weber",
+   "text": "the fees paid in the twelve months before the claim"
+  },
+  {
+   "para": 13,
+   "type": "del",
+   "author": "Tom Fischer",
+   "text": " The Supplier is not liable for indirect or consequential loss."
+  },
+  {
+   "para": 15,
+   "type": "del",
+   "author": "Anna Weber",
+   "text": "30"
+  },
+  {
+   "para": 15,
+   "type": "ins",
+   "author": "Anna Weber",
+   "text": "90"
+  },
+  {
+   "para": 15,
+   "type": "del",
+   "author": "Tom Fischer",
+   "text": " If the Client terminates within the first year, it pays an early termination fee equal to three months of fees."
+  },
+  {
+   "para": 17,
+   "type": "del",
+   "author": "Anna Weber",
+   "text": "the country of the Supplier"
+  },
+  {
+   "para": 17,
+   "type": "ins",
+   "author": "Anna Weber",
+   "text": "England and Wales"
+  }
+ ],
+ "finance_pending": [
+  {
+   "type": "ins",
+   "text": " All fees are exclusive of VAT."
+  },
+  {
+   "type": "ins",
+   "text": " Interest is calculated daily."
+  },
+  {
+   "type": "del",
+   "text": "euros"
+  },
+  {
+   "type": "ins",
+   "text": "pounds sterling"
+  }
+ ],
+ "input_sha256": "64165bb42f42887c9264dae03bd21e989258483eb19b6288efe2ae059efde545"
+}

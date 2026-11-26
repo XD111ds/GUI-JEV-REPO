@@ -1,0 +1,36 @@
+{
+  "messages": {
+    "message-001": {
+      "final_folders": [
+        "Inbox"
+      ],
+      "final_read": false,
+      "final_starred": true,
+      "final_tags": []
+    },
+    "message-002": {
+      "final_folders": [
+        "Inbox"
+      ],
+      "final_read": true,
+      "final_starred": true,
+      "final_tags": []
+    },
+    "message-003": {
+      "final_folders": [
+        "Inbox"
+      ],
+      "final_read": false,
+      "final_starred": false,
+      "final_tags": []
+    },
+    "message-004": {
+      "final_folders": [
+        "Inbox"
+      ],
+      "final_read": true,
+      "final_starred": false,
+      "final_tags": []
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "final_directories": [
+    "Delivery",
+    "Delivery/Media",
+    "Docs"
+  ],
+  "files": {
+    "file-001": {
+      "final": [
+        "Delivery.zip"
+      ],
+      "trash": false
+    },
+    "file-002": {
+      "final": [
+        "Docs/Guide.txt"
+      ],
+      "trash": false
+    },
+    "file-003": {
+      "final": [
+        "Delivery/Media/Front.png"
+      ],
+      "trash": false
+    },
+    "file-004": {
+      "final": [
+        "Delivery/Media/Side.png"
+      ],
+      "trash": false
+    },
+    "file-005": {
+      "final": [
+        "Delivery/KEEP-Readme.txt"
+      ],
+      "trash": false
+    },
+    "file-006": {
+      "final": [
+        "Docs/KEEP-Index.txt"
+      ],
+      "trash": false
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "inputs": [
+    {
+      "src": "inputs/Lab_Report_Carbonate.docx",
+      "dst": "/home/user/Desktop/office/writer-E3/Lab_Report_Carbonate.docx",
+      "sha256": "7456e2eb1dab723477521c872d64eb84e380f278048e36e440cdec269b297a36"
+    }
+  ],
+  "open": "/home/user/Desktop/office/writer-E3/Lab_Report_Carbonate.docx"
+}

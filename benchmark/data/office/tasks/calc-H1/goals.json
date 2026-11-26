@@ -1,0 +1,882 @@
+{
+ "sheets": [
+  "Sales",
+  "Targets",
+  "Notes"
+ ],
+ "values": {
+  "Sales": [
+   [
+    "Order ID",
+    "Order Date",
+    "Quarter",
+    "Region",
+    "Product",
+    "Channel",
+    "Units",
+    "Revenue"
+   ],
+   [
+    "SO-3101",
+    "2026-01-02T00:00:00",
+    "Q1",
+    "East",
+    "Cobalt Lamp",
+    "Wholesale",
+    21,
+    1161.25
+   ],
+   [
+    "SO-3102",
+    "2026-01-05T00:00:00",
+    "Q1",
+    "East",
+    "Ember Cabinet",
+    "Retail",
+    11,
+    2914.91
+   ],
+   [
+    "SO-3103",
+    "2026-01-09T00:00:00",
+    "Q1",
+    "Central",
+    "Delta Shelf",
+    "Wholesale",
+    14,
+    1756.83
+   ],
+   [
+    "SO-3104",
+    "2026-01-11T00:00:00",
+    "Q1",
+    "Central",
+    "Delta Shelf",
+    "Online",
+    24,
+    3326.76
+   ],
+   [
+    "SO-3105",
+    "2026-01-15T00:00:00",
+    "Q1",
+    "North",
+    "Cobalt Lamp",
+    "Wholesale",
+    15,
+    849.52
+   ],
+   [
+    "SO-3106",
+    "2026-01-24T00:00:00",
+    "Q1",
+    "East",
+    "Cobalt Lamp",
+    "Wholesale",
+    23,
+    1401.47
+   ],
+   [
+    "SO-3107",
+    "2026-02-03T00:00:00",
+    "Q1",
+    "North",
+    "Delta Shelf",
+    "Wholesale",
+    12,
+    1458.65
+   ],
+   [
+    "SO-3108",
+    "2026-02-10T00:00:00",
+    "Q1",
+    "Central",
+    "Fjord Sofa",
+    "Retail",
+    17,
+    13994.63
+   ],
+   [
+    "SO-3109",
+    "2026-02-12T00:00:00",
+    "Q1",
+    "Central",
+    "Delta Shelf",
+    "Online",
+    31,
+    3792.4
+   ],
+   [
+    "SO-3110",
+    "2026-02-13T00:00:00",
+    "Q1",
+    "West",
+    "Fjord Sofa",
+    "Online",
+    35,
+    26558.23
+   ],
+   [
+    "SO-3111",
+    "2026-02-14T00:00:00",
+    "Q1",
+    "Central",
+    "Aurora Desk",
+    "Online",
+    6,
+    2340.95
+   ],
+   [
+    "SO-3112",
+    "2026-02-17T00:00:00",
+    "Q1",
+    "South",
+    "Aurora Desk",
+    "Online",
+    40,
+    14630.39
+   ],
+   [
+    "SO-3113",
+    "2026-02-20T00:00:00",
+    "Q1",
+    "East",
+    "Fjord Sofa",
+    "Wholesale",
+    29,
+    23910.97
+   ],
+   [
+    "SO-3114",
+    "2026-02-23T00:00:00",
+    "Q1",
+    "East",
+    "Fjord Sofa",
+    "Online",
+    29,
+    25460.32
+   ],
+   [
+    "SO-3115",
+    "2026-02-23T00:00:00",
+    "Q1",
+    "North",
+    "Ember Cabinet",
+    "Retail",
+    10,
+    3059.07
+   ],
+   [
+    "SO-3116",
+    "2026-03-11T00:00:00",
+    "Q1",
+    "North",
+    "Delta Shelf",
+    "Wholesale",
+    5,
+    659.86
+   ],
+   [
+    "SO-3117",
+    "2026-03-13T00:00:00",
+    "Q1",
+    "East",
+    "Aurora Desk",
+    "Retail",
+    25,
+    10304.99
+   ],
+   [
+    "SO-3118",
+    "2026-03-15T00:00:00",
+    "Q1",
+    "South",
+    "Delta Shelf",
+    "Online",
+    12,
+    1593.67
+   ],
+   [
+    "SO-3119",
+    "2026-03-17T00:00:00",
+    "Q1",
+    "West",
+    "Cobalt Lamp",
+    "Online",
+    31,
+    1834.56
+   ],
+   [
+    "SO-3120",
+    "2026-03-19T00:00:00",
+    "Q1",
+    "South",
+    "Fjord Sofa",
+    "Online",
+    23,
+    19956.35
+   ],
+   [
+    "SO-3121",
+    "2026-03-25T00:00:00",
+    "Q1",
+    "West",
+    "Fjord Sofa",
+    "Online",
+    24,
+    19254.52
+   ],
+   [
+    "SO-3122",
+    "2026-03-25T00:00:00",
+    "Q1",
+    "West",
+    "Breeze Chair",
+    "Wholesale",
+    14,
+    2350.05
+   ],
+   [
+    "SO-3123",
+    "2026-03-27T00:00:00",
+    "Q1",
+    "Central",
+    "Breeze Chair",
+    "Wholesale",
+    34,
+    5566.53
+   ],
+   [
+    "SO-3124",
+    "2026-04-01T00:00:00",
+    "Q2",
+    "West",
+    "Cobalt Lamp",
+    "Retail",
+    13,
+    727.21
+   ],
+   [
+    "SO-3125",
+    "2026-04-04T00:00:00",
+    "Q2",
+    "East",
+    "Aurora Desk",
+    "Wholesale",
+    2,
+    797.3
+   ],
+   [
+    "SO-3126",
+    "2026-04-06T00:00:00",
+    "Q2",
+    "West",
+    "Fjord Sofa",
+    "Wholesale",
+    37,
+    30003.19
+   ],
+   [
+    "SO-3127",
+    "2026-04-09T00:00:00",
+    "Q2",
+    "North",
+    "Aurora Desk",
+    "Retail",
+    4,
+    1526.39
+   ],
+   [
+    "SO-3128",
+    "2026-04-09T00:00:00",
+    "Q2",
+    "South",
+    "Breeze Chair",
+    "Online",
+    24,
+    4411.41
+   ],
+   [
+    "SO-3129",
+    "2026-04-14T00:00:00",
+    "Q2",
+    "South",
+    "Delta Shelf",
+    "Wholesale",
+    35,
+    4618.43
+   ],
+   [
+    "SO-3130",
+    "2026-04-17T00:00:00",
+    "Q2",
+    "Central",
+    "Breeze Chair",
+    "Retail",
+    39,
+    6878.33
+   ],
+   [
+    "SO-3131",
+    "2026-04-24T00:00:00",
+    "Q2",
+    "East",
+    "Delta Shelf",
+    "Wholesale",
+    38,
+    5068.17
+   ],
+   [
+    "SO-3132",
+    "2026-04-26T00:00:00",
+    "Q2",
+    "North",
+    "Aurora Desk",
+    "Wholesale",
+    7,
+    2885.88
+   ],
+   [
+    "SO-3133",
+    "2026-04-26T00:00:00",
+    "Q2",
+    "East",
+    "Cobalt Lamp",
+    "Retail",
+    37,
+    2329.2
+   ],
+   [
+    "SO-3134",
+    "2026-04-28T00:00:00",
+    "Q2",
+    "West",
+    "Breeze Chair",
+    "Retail",
+    28,
+    4655.46
+   ],
+   [
+    "SO-3135",
+    "2026-05-01T00:00:00",
+    "Q2",
+    "East",
+    "Fjord Sofa",
+    "Wholesale",
+    34,
+    28958.81
+   ],
+   [
+    "SO-3136",
+    "2026-05-08T00:00:00",
+    "Q2",
+    "West",
+    "Delta Shelf",
+    "Retail",
+    34,
+    4596.53
+   ],
+   [
+    "SO-3137",
+    "2026-05-18T00:00:00",
+    "Q2",
+    "East",
+    "Delta Shelf",
+    "Retail",
+    34,
+    4194.41
+   ],
+   [
+    "SO-3138",
+    "2026-05-19T00:00:00",
+    "Q2",
+    "North",
+    "Cobalt Lamp",
+    "Retail",
+    9,
+    530.96
+   ],
+   [
+    "SO-3139",
+    "2026-05-24T00:00:00",
+    "Q2",
+    "Central",
+    "Breeze Chair",
+    "Retail",
+    38,
+    6572.96
+   ],
+   [
+    "SO-3140",
+    "2026-05-25T00:00:00",
+    "Q2",
+    "South",
+    "Breeze Chair",
+    "Wholesale",
+    34,
+    5496.05
+   ],
+   [
+    "SO-3141",
+    "2026-05-27T00:00:00",
+    "Q2",
+    "North",
+    "Ember Cabinet",
+    "Wholesale",
+    15,
+    4168.97
+   ],
+   [
+    "SO-3142",
+    "2026-06-13T00:00:00",
+    "Q2",
+    "West",
+    "Ember Cabinet",
+    "Retail",
+    24,
+    6969.37
+   ],
+   [
+    "SO-3143",
+    "2026-06-15T00:00:00",
+    "Q2",
+    "Central",
+    "Breeze Chair",
+    "Online",
+    36,
+    6331.79
+   ],
+   [
+    "SO-3144",
+    "2026-06-16T00:00:00",
+    "Q2",
+    "East",
+    "Cobalt Lamp",
+    "Retail",
+    30,
+    1673.63
+   ],
+   [
+    "SO-3145",
+    "2026-06-18T00:00:00",
+    "Q2",
+    "South",
+    "Fjord Sofa",
+    "Wholesale",
+    17,
+    15129.45
+   ],
+   [
+    "SO-3146",
+    "2026-06-23T00:00:00",
+    "Q2",
+    "South",
+    "Delta Shelf",
+    "Online",
+    34,
+    4724.79
+   ],
+   [
+    "SO-3147",
+    "2026-06-25T00:00:00",
+    "Q2",
+    "North",
+    "Breeze Chair",
+    "Wholesale",
+    26,
+    4792.99
+   ],
+   [
+    "SO-3148",
+    "2026-07-06T00:00:00",
+    "Q3",
+    "Central",
+    "Delta Shelf",
+    "Retail",
+    23,
+    3182.2
+   ],
+   [
+    "SO-3149",
+    "2026-07-08T00:00:00",
+    "Q3",
+    "West",
+    "Aurora Desk",
+    "Wholesale",
+    17,
+    6071.42
+   ],
+   [
+    "SO-3150",
+    "2026-07-11T00:00:00",
+    "Q3",
+    "North",
+    "Fjord Sofa",
+    "Retail",
+    21,
+    16733.04
+   ],
+   [
+    "SO-3151",
+    "2026-07-12T00:00:00",
+    "Q3",
+    "Central",
+    "Delta Shelf",
+    "Online",
+    2,
+    244.46
+   ],
+   [
+    "SO-3152",
+    "2026-07-15T00:00:00",
+    "Q3",
+    "West",
+    "Aurora Desk",
+    "Wholesale",
+    26,
+    10822.98
+   ],
+   [
+    "SO-3153",
+    "2026-07-23T00:00:00",
+    "Q3",
+    "Central",
+    "Delta Shelf",
+    "Online",
+    14,
+    1763.93
+   ],
+   [
+    "SO-3154",
+    "2026-07-24T00:00:00",
+    "Q3",
+    "South",
+    "Cobalt Lamp",
+    "Retail",
+    36,
+    2255.84
+   ],
+   [
+    "SO-3155",
+    "2026-07-27T00:00:00",
+    "Q3",
+    "East",
+    "Aurora Desk",
+    "Retail",
+    16,
+    6157.42
+   ],
+   [
+    "SO-3156",
+    "2026-07-27T00:00:00",
+    "Q3",
+    "South",
+    "Fjord Sofa",
+    "Retail",
+    30,
+    26429.8
+   ],
+   [
+    "SO-3157",
+    "2026-08-01T00:00:00",
+    "Q3",
+    "West",
+    "Ember Cabinet",
+    "Retail",
+    20,
+    5707.41
+   ],
+   [
+    "SO-3158",
+    "2026-08-08T00:00:00",
+    "Q3",
+    "Central",
+    "Breeze Chair",
+    "Retail",
+    13,
+    2057.47
+   ],
+   [
+    "SO-3159",
+    "2026-08-09T00:00:00",
+    "Q3",
+    "South",
+    "Fjord Sofa",
+    "Wholesale",
+    40,
+    35461.03
+   ],
+   [
+    "SO-3160",
+    "2026-08-10T00:00:00",
+    "Q3",
+    "North",
+    "Ember Cabinet",
+    "Wholesale",
+    33,
+    9368.09
+   ],
+   [
+    "SO-3161",
+    "2026-08-12T00:00:00",
+    "Q3",
+    "Central",
+    "Ember Cabinet",
+    "Wholesale",
+    37,
+    11007.99
+   ],
+   [
+    "SO-3162",
+    "2026-08-16T00:00:00",
+    "Q3",
+    "West",
+    "Ember Cabinet",
+    "Retail",
+    15,
+    4231.09
+   ],
+   [
+    "SO-3163",
+    "2026-08-18T00:00:00",
+    "Q3",
+    "West",
+    "Ember Cabinet",
+    "Online",
+    33,
+    8892.47
+   ],
+   [
+    "SO-3164",
+    "2026-08-28T00:00:00",
+    "Q3",
+    "East",
+    "Breeze Chair",
+    "Online",
+    5,
+    917.63
+   ],
+   [
+    "SO-3165",
+    "2026-08-31T00:00:00",
+    "Q3",
+    "North",
+    "Fjord Sofa",
+    "Online",
+    26,
+    21656.53
+   ],
+   [
+    "SO-3166",
+    "2026-09-06T00:00:00",
+    "Q3",
+    "West",
+    "Fjord Sofa",
+    "Wholesale",
+    4,
+    3072.66
+   ],
+   [
+    "SO-3167",
+    "2026-09-10T00:00:00",
+    "Q3",
+    "North",
+    "Delta Shelf",
+    "Wholesale",
+    4,
+    481.99
+   ],
+   [
+    "SO-3168",
+    "2026-09-14T00:00:00",
+    "Q3",
+    "North",
+    "Fjord Sofa",
+    "Wholesale",
+    21,
+    16065.27
+   ],
+   [
+    "SO-3169",
+    "2026-09-15T00:00:00",
+    "Q3",
+    "Central",
+    "Ember Cabinet",
+    "Wholesale",
+    8,
+    2217.32
+   ],
+   [
+    "SO-3170",
+    "2026-09-16T00:00:00",
+    "Q3",
+    "North",
+    "Aurora Desk",
+    "Online",
+    18,
+    7532.33
+   ],
+   [
+    "SO-3171",
+    "2026-09-21T00:00:00",
+    "Q3",
+    "West",
+    "Delta Shelf",
+    "Retail",
+    32,
+    4157.29
+   ],
+   [
+    "SO-3172",
+    "2026-09-30T00:00:00",
+    "Q3",
+    "Central",
+    "Delta Shelf",
+    "Online",
+    9,
+    1125.13
+   ]
+  ],
+  "Targets": [
+   [
+    "Region",
+    "Annual Target"
+   ],
+   [
+    "North",
+    150000
+   ],
+   [
+    "South",
+    140000
+   ],
+   [
+    "East",
+    160000
+   ],
+   [
+    "West",
+    130000
+   ],
+   [
+    "Central",
+    120000
+   ]
+  ],
+  "Notes": [
+   [
+    "FY2026 sales review - source data"
+   ],
+   [
+    "Sales sheet: one row per order, exported from the ERP on 2 Nov 2026."
+   ],
+   [
+    "Revenue is net of discounts, in USD."
+   ],
+   [
+    "Targets sheet: annual revenue targets agreed in January."
+   ],
+   [
+    "Cobalt Lamp was discontinued in June 2026 and is excluded from product reviews."
+   ],
+   [
+    "Do not edit the Sales, Targets or Notes sheets."
+   ]
+  ]
+ },
+ "source_sheet": "Sales",
+ "source_ref": "A1:H73",
+ "header": [
+  "Order ID",
+  "Order Date",
+  "Quarter",
+  "Region",
+  "Product",
+  "Channel",
+  "Units",
+  "Revenue"
+ ],
+ "pivot_a": {
+  "row": "Product",
+  "col": "Channel",
+  "page": "Quarter",
+  "data": "Revenue",
+  "visible": {
+   "Product": [
+    "Aurora Desk",
+    "Breeze Chair",
+    "Delta Shelf",
+    "Ember Cabinet",
+    "Fjord Sofa"
+   ],
+   "Channel": [
+    "Online",
+    "Retail",
+    "Wholesale"
+   ],
+   "Quarter": [
+    "Q3"
+   ]
+  },
+  "cells": {
+   "Delta Shelf|Retail": 7339.49,
+   "Aurora Desk|Wholesale": 16894.4,
+   "Fjord Sofa|Retail": 43162.84,
+   "Delta Shelf|Online": 3133.52,
+   "Aurora Desk|Retail": 6157.42,
+   "Ember Cabinet|Retail": 9938.5,
+   "Breeze Chair|Retail": 2057.47,
+   "Fjord Sofa|Wholesale": 54598.96,
+   "Ember Cabinet|Wholesale": 22593.4,
+   "Ember Cabinet|Online": 8892.47,
+   "Breeze Chair|Online": 917.63,
+   "Fjord Sofa|Online": 21656.53,
+   "Delta Shelf|Wholesale": 481.99,
+   "Aurora Desk|Online": 7532.33
+  },
+  "grand_total": 205356.95
+ },
+ "pivot_b": {
+  "row": "Region",
+  "col": "Quarter",
+  "page": "Channel",
+  "data": "Revenue",
+  "visible": {
+   "Region": [
+    "Central",
+    "East",
+    "North",
+    "South",
+    "West"
+   ],
+   "Quarter": [
+    "Q1",
+    "Q2",
+    "Q3"
+   ],
+   "Channel": [
+    "Online",
+    "Retail"
+   ]
+  },
+  "cells": {
+   "East|Q1": 38680.22,
+   "Central|Q1": 23454.74,
+   "West|Q1": 47647.31,
+   "South|Q1": 36180.41,
+   "North|Q1": 3059.07,
+   "West|Q2": 16948.57,
+   "North|Q2": 2057.35,
+   "South|Q2": 9136.2,
+   "Central|Q2": 19783.08,
+   "East|Q2": 8197.24,
+   "Central|Q3": 8373.19,
+   "North|Q3": 45921.9,
+   "South|Q3": 28685.64,
+   "East|Q3": 7075.05,
+   "West|Q3": 22988.26
+  },
+  "grand_total": 318188.23
+ },
+ "input_sha256": "e625299805059e0511e4ebcde31050a44b652c6fd80d421af7251e6a96f0014d"
+}

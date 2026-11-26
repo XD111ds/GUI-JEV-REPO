@@ -1,0 +1,5 @@
+{
+  "id": "zj_files_medium_02",
+  "instruction": "Copy Reference/Policy.pdf into both Delivery/Team-A and Delivery/Team-B, retaining the Reference original. Move Drafts/Runbook.txt and Drafts/Roster.txt into Working. Do not distribute Reference/Internal-Notes.txt or move any KEEP file. Use only the graphical file manager without entering text. Keep all file contents intact. Leave every unmentioned item in place and leave no extra copies. All named destinations already exist unless they are created by extracting an archive.",
+  "difficulty": "medium"
+}

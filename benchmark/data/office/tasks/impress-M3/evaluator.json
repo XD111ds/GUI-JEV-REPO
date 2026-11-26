@@ -1,0 +1,5 @@
+{
+  "output": "/home/user/Desktop/office/impress-M3/Fabrikam_Q3_Ops_Dashboard.pptx",
+  "module": "evaluator.py",
+  "expected": "goals.json"
+}

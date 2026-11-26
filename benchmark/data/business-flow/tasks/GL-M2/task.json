@@ -1,0 +1,5 @@
+{
+  "id": "GL-M2",
+  "instruction": "Tickets whose time-to-resolve deadline is already in the past need escalation: on each overdue ticket add Gray as an assigned technician, and approve that ticket's pending approval request. Tickets still within their deadline must not be modified.",
+  "difficulty": "medium"
+}

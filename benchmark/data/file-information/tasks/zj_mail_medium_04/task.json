@@ -1,0 +1,5 @@
+{
+  "id": "zj_mail_medium_04",
+  "instruction": "Copy Approval - venue and Approval - budget from Inbox into Audit without removing the originals. Mark all four resulting messages read and give them the Important tag, with no stars. Do not copy Pending - signature or alter Audit's existing Keep - prior approval. Work only in Thunderbird's Local Folders using GUI controls, without entering text. All destination folders and standard tags already exist. Preserve every message's sender, subject, date and body, and do not send email. Unless explicitly requested, leave each message's folder, read status, star and tags unchanged. Automatic marking-as-read on selection is disabled.",
+  "difficulty": "medium"
+}

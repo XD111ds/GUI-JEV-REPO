@@ -1,0 +1,10 @@
+{
+  "inputs": [
+    {
+      "src": "inputs/Fabrikam_Capabilities_Contoso.pptx",
+      "dst": "/home/user/Desktop/office/impress-E4/Fabrikam_Capabilities_Contoso.pptx",
+      "sha256": "91495436c37074e7710db0ffb366c239bca17614dcb0757fc45b95895e0db645"
+    }
+  ],
+  "open": "/home/user/Desktop/office/impress-E4/Fabrikam_Capabilities_Contoso.pptx"
+}

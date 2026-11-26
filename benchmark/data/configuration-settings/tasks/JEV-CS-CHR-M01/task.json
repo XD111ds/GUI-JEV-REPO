@@ -1,0 +1,5 @@
+{
+  "id": "JEV-CS-CHR-M01",
+  "instruction": "线上评审需要两个已有会场：meet.lab.test 可使用摄像头和麦克风但不能定位；listen.lab.test 只允许麦克风，不允许摄像头或定位。已结束的 training.lab.test 三项都要阻止。 所有设置原位生效；仅使用可见界面的控件和非文本快捷键，不键入新文字；可以复制粘贴已有元素或内容。alerts.lab.test 全部权限及浏览器的权限默认值不变；不使用重置全部权限。",
+  "difficulty": "medium"
+}

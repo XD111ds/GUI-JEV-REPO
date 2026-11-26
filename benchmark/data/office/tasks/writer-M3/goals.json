@@ -1,0 +1,99 @@
+{
+ "header": "Annual Operations Review 2026",
+ "sequence": [
+  "Appendix B: Data Tables",
+  "This appendix gives the detailed figures behind the shipment and returns sections of the review. All figures cover the twelve months to 31 October 2026 and were exported from the warehouse management system without adjustment.",
+  "Table B1: Shipments by region",
+  "<table>",
+  "Source: WMS shipment export, 31 October 2026.",
+  "Table B2: Returns by product category",
+  "<table>",
+  "Source: WMS returns export, 31 October 2026.",
+  "Return rates above 2.5 percent are reviewed with the supplier at the quarterly quality meeting."
+ ],
+ "tables": [
+  [
+   [
+    "Region",
+    "Orders",
+    "Shipped on time (%)",
+    "Average delay (days)"
+   ],
+   [
+    "North",
+    "48210",
+    "96.4",
+    "0.6"
+   ],
+   [
+    "South",
+    "39875",
+    "94.1",
+    "0.9"
+   ],
+   [
+    "East",
+    "27340",
+    "97.2",
+    "0.4"
+   ],
+   [
+    "West",
+    "31560",
+    "92.8",
+    "1.3"
+   ],
+   [
+    "Central",
+    "22105",
+    "95.5",
+    "0.7"
+   ],
+   [
+    "Export",
+    "8940",
+    "89.6",
+    "2.1"
+   ]
+  ],
+  [
+   [
+    "Product category",
+    "Units sold",
+    "Units returned",
+    "Return rate (%)"
+   ],
+   [
+    "Shelving",
+    "15420",
+    "231",
+    "1.5"
+   ],
+   [
+    "Pallet racking",
+    "6210",
+    "68",
+    "1.1"
+   ],
+   [
+    "Storage bins",
+    "48900",
+    "1510",
+    "3.1"
+   ],
+   [
+    "Ladders",
+    "3875",
+    "93",
+    "2.4"
+   ],
+   [
+    "Workbenches",
+    "2140",
+    "19",
+    "0.9"
+   ]
+  ]
+ ],
+ "input_sha256": "db80acb9f6ab9111915d0e7bf76133f9ce8c71a8900068f622a2bba48ee819d5"
+}

@@ -1,0 +1,5 @@
+{
+  "id": "writer-M1",
+  "instruction": "Closeout_Report_WMS.docx is open. Prepare this project report for the archive: apply the Heading 1 paragraph style to the five numbered section headings (1 to 5) and the Heading 2 paragraph style to the five numbered subsection headings (2.1, 2.2, 3.1, 3.2 and 3.3); no other paragraph should use a heading style. Then insert a table of contents (LibreOffice's standard Table of Contents built from these headings) below the subtitle line, and make section 1 start on a new page, so that page 1 holds only the title, the subtitle line and the table of contents, and the table of contents lists all ten headings. Do not change any wording or the milestone table. Save the file in place, keeping its current format.",
+  "difficulty": "medium"
+}

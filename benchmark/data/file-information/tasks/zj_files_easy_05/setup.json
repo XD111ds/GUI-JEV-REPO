@@ -1,0 +1,44 @@
+{
+  "task_id": "zj_files_easy_05",
+  "kind": "files",
+  "root_relative": "Documents/Workspace",
+  "initial_view": ".",
+  "directories": [
+    ".intake",
+    "Review"
+  ],
+  "files": [
+    {
+      "key": "file-001",
+      "asset": "assets/file-001.txt",
+      "initial": ".intake/Release-Checklist.txt",
+      "initial_trash": false
+    },
+    {
+      "key": "file-002",
+      "asset": "assets/file-002.txt",
+      "initial": ".intake/KEEP-Reference.txt",
+      "initial_trash": false
+    },
+    {
+      "key": "file-003",
+      "asset": "assets/file-003.txt",
+      "initial": "README.txt",
+      "initial_trash": false
+    }
+  ],
+  "assets": {
+    "assets/file-001.txt": {
+      "sha256": "8b9fa32e34de9d150266578c93d8d8045e7a2edb62032979115cd86ecd83031c",
+      "bytes": 105
+    },
+    "assets/file-002.txt": {
+      "sha256": "ddd0f646e1f69f346cb15145671388f05602038550801459b36608a69a657b73",
+      "bytes": 102
+    },
+    "assets/file-003.txt": {
+      "sha256": "281a00cde8633aa610ec28c5c11457894dd3e518a1ffd6ee6c72588693b3c20d",
+      "bytes": 94
+    }
+  }
+}

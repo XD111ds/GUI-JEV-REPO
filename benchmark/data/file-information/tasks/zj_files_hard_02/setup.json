@@ -1,0 +1,118 @@
+{
+  "task_id": "zj_files_hard_02",
+  "kind": "files",
+  "root_relative": "Documents/Workspace",
+  "initial_view": ".",
+  "directories": [
+    "Delivery",
+    "Delivery/Guides",
+    "Media",
+    "Media/Approved",
+    "Records",
+    "Records/Receipts"
+  ],
+  "files": [
+    {
+      "key": "file-001",
+      "asset": "assets/file-001.zip",
+      "initial": "Compliance.zip",
+      "initial_trash": false
+    },
+    {
+      "key": "file-002",
+      "asset": "assets/file-002.pdf",
+      "initial": null,
+      "initial_trash": false
+    },
+    {
+      "key": "file-003",
+      "asset": "assets/file-003.pdf",
+      "initial": null,
+      "initial_trash": false
+    },
+    {
+      "key": "file-004",
+      "asset": "assets/file-004.png",
+      "initial": null,
+      "initial_trash": false
+    },
+    {
+      "key": "file-005",
+      "asset": "assets/file-005.png",
+      "initial": null,
+      "initial_trash": false
+    },
+    {
+      "key": "file-006",
+      "asset": "assets/file-006.txt",
+      "initial": null,
+      "initial_trash": false
+    },
+    {
+      "key": "file-007",
+      "asset": "assets/file-007.txt",
+      "initial": null,
+      "initial_trash": false
+    },
+    {
+      "key": "file-008",
+      "asset": "assets/file-008.pdf",
+      "initial": "Records/Receipts/KEEP-Opening.pdf",
+      "initial_trash": false
+    },
+    {
+      "key": "file-009",
+      "asset": "assets/file-009.png",
+      "initial": "Media/Approved/KEEP-Cover.png",
+      "initial_trash": false
+    },
+    {
+      "key": "file-010",
+      "asset": "assets/file-010.txt",
+      "initial": "Delivery/Guides/KEEP-Index.txt",
+      "initial_trash": false
+    }
+  ],
+  "assets": {
+    "assets/file-001.zip": {
+      "sha256": "3466782da70c9722ce623097b5faa1d7b1647ae2a97b5bcd5e014bdf0890692c",
+      "bytes": 3838
+    },
+    "assets/file-002.pdf": {
+      "sha256": "19d5d51094dae1f381c25c0cabe026e92a466c5031c288ed7c078a26930e94e1",
+      "bytes": 680
+    },
+    "assets/file-003.pdf": {
+      "sha256": "85a9ab76eab9e2c394ef5b2453d4ea36d5d974496792b81979782f4ed9075112",
+      "bytes": 676
+    },
+    "assets/file-004.png": {
+      "sha256": "7c2f4da761385d7abd62ca81cf00d0a0aadce0ae815d446679eb686f5a255d88",
+      "bytes": 779
+    },
+    "assets/file-005.png": {
+      "sha256": "0b8c7ecda58d3ffbb6f851ab1420a6dee5f3a7ebddc45a451ceaac1d9dad7c64",
+      "bytes": 788
+    },
+    "assets/file-006.txt": {
+      "sha256": "9b62c41f75dbced64ecae3d5224b8e9aa9ee5bb9b084afe0bbbbd61ce80dfde2",
+      "bytes": 30
+    },
+    "assets/file-007.txt": {
+      "sha256": "f206f735e09b83d07d61e2ac227704d35314fc64a874006623297d64ef760cd6",
+      "bytes": 53
+    },
+    "assets/file-008.pdf": {
+      "sha256": "2f70f3e223ce4cb84189d2477016472ae214e5e0f7402c0e77895af1bcc7f7f8",
+      "bytes": 723
+    },
+    "assets/file-009.png": {
+      "sha256": "7c2f4da761385d7abd62ca81cf00d0a0aadce0ae815d446679eb686f5a255d88",
+      "bytes": 779
+    },
+    "assets/file-010.txt": {
+      "sha256": "56fa52367cc418b7103c9389181c15288670699bf2d6d5dddaa234d2c076001d",
+      "bytes": 104
+    }
+  }
+}

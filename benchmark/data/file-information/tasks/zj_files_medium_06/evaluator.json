@@ -1,0 +1,37 @@
+{
+  "final_directories": [
+    "Draft",
+    "Draft/Approved",
+    "Library"
+  ],
+  "files": {
+    "file-001": {
+      "final": [
+        "Library/Policy.pdf"
+      ],
+      "trash": false,
+      "final_mode": 292
+    },
+    "file-002": {
+      "final": [
+        "Library/Terms.pdf"
+      ],
+      "trash": false,
+      "final_mode": 292
+    },
+    "file-003": {
+      "final": [
+        "Draft/Working-Draft.txt"
+      ],
+      "trash": false,
+      "final_mode": 420
+    },
+    "file-004": {
+      "final": [
+        "Library/KEEP-Index.txt"
+      ],
+      "trash": false,
+      "final_mode": 420
+    }
+  }
+}

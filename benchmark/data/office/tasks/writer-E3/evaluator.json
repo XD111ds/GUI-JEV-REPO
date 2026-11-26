@@ -1,0 +1,5 @@
+{
+  "output": "/home/user/Desktop/office/writer-E3/Lab_Report_Carbonate.docx",
+  "module": "evaluator.py",
+  "expected": "goals.json"
+}

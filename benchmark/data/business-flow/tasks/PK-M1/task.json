@@ -1,0 +1,5 @@
+{
+  "id": "PK-M1",
+  "instruction": "Process the Inbox by two rules. Every card that has Drew as a member AND carries the Priority label must move to In Progress and also have Erin added as a member. Every card that carries the Review label (and is not in the first group) must move to the Ready list. Cards matching neither rule stay in the Inbox untouched.",
+  "difficulty": "medium"
+}

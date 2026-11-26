@@ -1,0 +1,5 @@
+{
+  "id": "calc-E1",
+  "instruction": "AR_Aging_Oct2026.xlsx is open. For the month-end receivables review, finance wants every Overdue invoice to stand out: apply the existing \"Bad\" cell style to each invoice row whose Status is Overdue (the whole table row, columns A to G). Leave all other rows, the header and the Notes sheet unchanged. Do not hide, delete or reorder any rows. If you use AutoFilter, turn AutoFilter off completely when you are done (clearing the filter criteria is not enough). Save the file in place, keeping its current format.",
+  "difficulty": "medium"
+}

@@ -1,0 +1,5 @@
+{
+  "id": "JEV-CS-TBD-M03",
+  "instruction": "Project 与 Finance 的已发送副本、草稿、模板、归档都应保存在各自已有的 Sent、Drafts、Templates、Archives 文件夹，并开启已发送副本和归档。Project 按月归档，Finance 按年归档，两者保留原文件夹层级。 所有设置原位生效；仅使用可见界面的控件和非文本快捷键，不键入新文字；可以复制粘贴已有元素或内容。所有文件夹和邮件内容、其他账户配置、两个账户的服务器地址不变；不执行实际归档或保存草稿。",
+  "difficulty": "medium"
+}

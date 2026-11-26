@@ -1,0 +1,5 @@
+{
+  "id": "JEV-CS-TBD-E02",
+  "instruction": "禁止邮件自动加载远程内容，删除 tracking.lab.test 和 ads.lab.test 已有远程内容允许例外；保留 assets.lab.test 的内部资源许可。 所有设置原位生效；仅使用可见界面的控件和非文本快捷键，不键入新文字；可以复制粘贴已有元素或内容。assets.lab.test 远程内容许可、所有邮件内容和其他例外保持不变；不要清空整个权限列表。",
+  "difficulty": "easy"
+}

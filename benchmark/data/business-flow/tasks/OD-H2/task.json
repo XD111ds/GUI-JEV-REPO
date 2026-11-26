@@ -1,0 +1,5 @@
+{
+  "id": "OD-H2",
+  "instruction": "Confirm only the draft quotations whose product is fully available in stock (check the on-hand quantity in Inventory against the quantity ordered). For any quotation that cannot be fully fulfilled from stock, do not confirm it; instead reassign it to Gray as the salesperson for follow-up. Opportunities already assigned to others are out of scope.",
+  "difficulty": "hard"
+}

@@ -1,0 +1,5 @@
+{
+  "id": "zj_mail_hard_04",
+  "instruction": "Recover Action - lost contract and Action - lost permit from Trash into Inbox, make them unread and starred with exactly To Do. Recover Receipt - lost hotel from Trash into Receipts, make it read and unstarred with exactly Work. Move Action - archived too early from Archive to Inbox, make it unread and starred with exactly Important and To Do. Move Duplicate - old itinerary from Inbox to Trash, preserving its existing flags. Move Done - registration from Inbox to Archive, make it read and unstarred and remove its tags. Preserve Keep - deleted junk in Trash and all other Keep messages. Work only in Thunderbird's Local Folders using GUI controls, without entering text. All destination folders and standard tags already exist. Preserve every message's sender, subject, date and body, and do not send email. Unless explicitly requested, leave each message's folder, read status, star and tags unchanged. Automatic marking-as-read on selection is disabled.",
+  "difficulty": "hard"
+}

@@ -1,0 +1,10 @@
+{
+  "inputs": [
+    {
+      "src": "inputs/Sales_Report_Oct2026.xlsx",
+      "dst": "/home/user/Desktop/office/calc-E2/Sales_Report_Oct2026.xlsx",
+      "sha256": "8414c99669c958d054b65bdb1231b1256791a949ff18f935cb34c1b1bafb76a1"
+    }
+  ],
+  "open": "/home/user/Desktop/office/calc-E2/Sales_Report_Oct2026.xlsx"
+}

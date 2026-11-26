@@ -1,0 +1,62 @@
+[
+  {
+    "path": "inputs/ending.png",
+    "destination": "/home/user/Desktop/visual-edit/E1/ending.png",
+    "sha256": "9399c1544d3cc48228af9b7a79b4264150acf8d303af30992a654ab43fcdbe94"
+  },
+  {
+    "path": "inputs/initial.mlt",
+    "destination": "/home/user/Desktop/visual-edit/E1/initial.mlt",
+    "sha256": "93b2d59ba314c58398babcba49cd7752e3d7fd2356ea0218cff484f4176dad61"
+  },
+  {
+    "path": "inputs/reference.png",
+    "destination": "/home/user/Desktop/visual-edit/E1/reference.png",
+    "sha256": "6853bd86a6c479a094aca9f20e31d5dc592b1263224d63a59f677b033286a77e"
+  },
+  {
+    "path": "inputs/reject.mp4",
+    "destination": "/home/user/Desktop/visual-edit/E1/reject.mp4",
+    "sha256": "4def03ba539cddbd7264bee52e3b3414e2d272c75afd853faa5b763c56f42f9c"
+  },
+  {
+    "path": "inputs/shot01.mp4",
+    "destination": "/home/user/Desktop/visual-edit/E1/shot01.mp4",
+    "sha256": "c9098ac1074e63e5265d25c085e55b1cf0730a366ca86719f85bc2f776131286"
+  },
+  {
+    "path": "inputs/shot01.png",
+    "destination": "/home/user/Desktop/visual-edit/E1/shot01.png",
+    "sha256": "0b1656a085089c2d03dc8c0456d2ed25f2a491383e8929be3c861a9438e85d06"
+  },
+  {
+    "path": "inputs/shot02.mp4",
+    "destination": "/home/user/Desktop/visual-edit/E1/shot02.mp4",
+    "sha256": "704e5dee1753290e09551676db9073da04a7e5cc0ebba2204db0fc61ab9777d9"
+  },
+  {
+    "path": "inputs/shot02.png",
+    "destination": "/home/user/Desktop/visual-edit/E1/shot02.png",
+    "sha256": "ac6dee0ca45342bdaeab4cda782dc6f48b2f7f843e00120fd407858e578d1358"
+  },
+  {
+    "path": "inputs/shot03.mp4",
+    "destination": "/home/user/Desktop/visual-edit/E1/shot03.mp4",
+    "sha256": "7fbaf8f1466a6163912525ff2c9cfed3f62a4c83b23eca1b8617a3140e553065"
+  },
+  {
+    "path": "inputs/shot03.png",
+    "destination": "/home/user/Desktop/visual-edit/E1/shot03.png",
+    "sha256": "0e36fb4ebea183b3c24855fda8c9698211de425fa5aee4d954467fc71325d342"
+  },
+  {
+    "path": "inputs/shot04.mp4",
+    "destination": "/home/user/Desktop/visual-edit/E1/shot04.mp4",
+    "sha256": "bf83a146ed94e527a1dd84ec5044eba681ab31534174840ec26c428720ce6101"
+  },
+  {
+    "path": "inputs/shot04.png",
+    "destination": "/home/user/Desktop/visual-edit/E1/shot04.png",
+    "sha256": "910daa401ac2445e78d60b23779242f7e7ef231837454b155a7bc72356b2ade9"
+  }
+]

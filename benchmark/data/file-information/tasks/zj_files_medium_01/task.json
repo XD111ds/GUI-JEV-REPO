@@ -1,0 +1,5 @@
+{
+  "id": "zj_files_medium_01",
+  "instruction": "Move Drop/Client-A/Invoice.pdf and Drop/Client-B/Receipt.pdf into Finance/2026; move Drop/Client-A/Front.png and Drop/Client-B/Side.png into Design/Approved; move Drop/Client-A/Roster.txt and Drop/Client-B/Agenda.txt into Operations/Handover. Preserve every KEEP file. Use only the graphical file manager without entering text. Keep all file contents intact. Leave every unmentioned item in place and leave no extra copies. All named destinations already exist unless they are created by extracting an archive.",
+  "difficulty": "medium"
+}

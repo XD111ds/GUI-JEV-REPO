@@ -1,0 +1,5 @@
+{
+  "id": "zj_files_hard_02",
+  "instruction": "Extract Compliance.zip in Workspace. Move its Compliance/Finance/April-Invoice.pdf and May-Invoice.pdf into Records/Receipts, its Compliance/Design/Front.png and Side.png into Media/Approved, and Compliance/Guide.txt into Delivery/Guides. Keep Compliance/Internal/KEEP-Audit.txt in the extracted tree, keep the emptied extracted directories, and retain the ZIP and all pre-existing KEEP files. Use only the graphical file manager without entering text. Keep all file contents intact. Leave every unmentioned item in place and leave no extra copies. All named destinations already exist unless they are created by extracting an archive.",
+  "difficulty": "hard"
+}

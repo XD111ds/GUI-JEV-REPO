@@ -1,0 +1,5 @@
+{
+  "id": "PK-M2",
+  "instruction": "Every card in the Ready list whose due date is already in the past must be moved back to the Inbox, be given the Priority label, and have its due date cleared. Cards that are due in the future, or that have no due date, stay in the Ready list exactly as they are.",
+  "difficulty": "medium"
+}

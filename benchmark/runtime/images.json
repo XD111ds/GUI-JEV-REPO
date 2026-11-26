@@ -1,0 +1,24 @@
+{
+  "desktop": "ghcr.io/xd111ds/osworld-jev-desktop@sha256:94de2337eeb659a83e23b3e3be19c77155885affe6eb3d41a8f4d0c8977c4c26",
+  "glpi": "ghcr.io/xd111ds/osworld-jev-desktop@sha256:eae35d364b902597a645a26283951c7560eee1d3c43e06bbb4e1fa970ca737df",
+  "planka": {
+    "ref": "ghcr.io/plankanban/planka@sha256:42c5e7a546d1cf082080fee06a922d1839157f479941a8a7c98e9d6a75c6d373",
+    "id": "sha256:ce9a46e1359f61fb3aa0fae618ec111d5b5e534fdb285bf6056fa17a94bcd004"
+  },
+  "odoo": {
+    "ref": "docker.io/library/odoo@sha256:94afce4bda54095b67f1040e3e12847776d22ad8591d977f480dabb7dc9a4a04",
+    "id": "sha256:7c936d910d54cb8d2af09db31d9b387b2ec83569d58a7b8ef65254d521a3fc69"
+  },
+  "postgres": {
+    "ref": "docker.io/library/postgres@sha256:f5aa7cac1dc299a77761ada5a5cf9c6ef4064bc85c89fed49c587dd2381d6f05",
+    "id": "sha256:89ec47deeeddac28eb60b5672a456c54213ff4528f8752fda7f7c2a0e4ead36a"
+  },
+  "mariadb": {
+    "ref": "docker.io/library/mariadb@sha256:04503cf4f1473a9001410ac5b3cedf7d8afd61815720d566b5741f80109d5797",
+    "id": "sha256:ba7defb864a8f2bba6824a7991b8569abc8cc053938493e0d559d539103ec6bd"
+  },
+  "php": {
+    "ref": "docker.io/library/php@sha256:b8e2428830bdad239d1ad01c746902589a51a13f8d0556775faa49ed227072be",
+    "id": "sha256:aad7dfe5059c1ef38bb753fce4913635f6aa551ca68c8f72634e0108b96be4e3"
+  }
+}

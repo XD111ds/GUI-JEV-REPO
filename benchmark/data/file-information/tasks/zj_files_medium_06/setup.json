@@ -1,0 +1,55 @@
+{
+  "task_id": "zj_files_medium_06",
+  "kind": "files",
+  "root_relative": "Documents/Workspace",
+  "initial_view": ".",
+  "directories": [
+    "Draft",
+    "Draft/Approved",
+    "Library"
+  ],
+  "files": [
+    {
+      "key": "file-001",
+      "asset": "assets/file-001.pdf",
+      "initial": "Draft/Approved/Policy.pdf",
+      "initial_trash": false
+    },
+    {
+      "key": "file-002",
+      "asset": "assets/file-002.pdf",
+      "initial": "Draft/Approved/Terms.pdf",
+      "initial_trash": false
+    },
+    {
+      "key": "file-003",
+      "asset": "assets/file-003.txt",
+      "initial": "Draft/Working-Draft.txt",
+      "initial_trash": false
+    },
+    {
+      "key": "file-004",
+      "asset": "assets/file-004.txt",
+      "initial": "Library/KEEP-Index.txt",
+      "initial_trash": false
+    }
+  ],
+  "assets": {
+    "assets/file-001.pdf": {
+      "sha256": "dbf3a4439816d843a6e4f9adf92cc388e2ba72695dfd48d784ac3dca650f2461",
+      "bytes": 710
+    },
+    "assets/file-002.pdf": {
+      "sha256": "6b6847a364e0dff0010eb9688a54e4f99afb94ab030c4ca8cd9b4f47a5c5df9e",
+      "bytes": 709
+    },
+    "assets/file-003.txt": {
+      "sha256": "a0ad93012153f79e415313ced5bcfd05117003f42b2fe7208a2c36a17adceec0",
+      "bytes": 100
+    },
+    "assets/file-004.txt": {
+      "sha256": "53976d2953ce5e4b6e27c5038871a41607ede2a2bd136fc088fdcaad51b3c16a",
+      "bytes": 97
+    }
+  }
+}

@@ -1,0 +1,362 @@
+{
+ "sheet": "Invoices",
+ "sheets": [
+  "Invoices",
+  "Vendors",
+  "Notes"
+ ],
+ "ncols": 6,
+ "color": "FFFF00",
+ "counts": {
+  "AO-4308": 1,
+  "BL-4102": 3,
+  "BL-4128": 1,
+  "BL-4197": 1,
+  "BL-4290": 1,
+  "BL-4374": 1,
+  "CI-4113": 1,
+  "CI-4277": 1,
+  "CI-4297": 1,
+  "DF-4173": 1,
+  "DF-4250": 2,
+  "DF-4339": 1,
+  "DF-4367": 1,
+  "EC-4181": 1,
+  "EC-4221": 1,
+  "EC-4392": 1,
+  "EC-4421": 1,
+  "GS-4147": 1,
+  "GS-4233": 1,
+  "GS-4404": 1,
+  "GS-4432": 1,
+  "HP-4321": 1,
+  "IC-4157": 2,
+  "IC-4206": 2,
+  "IC-4258": 1,
+  "IC-4354": 1
+ },
+ "dup_rows": [
+  3,
+  5,
+  9,
+  10,
+  16,
+  23,
+  25,
+  28,
+  30
+ ],
+ "values": {
+  "Invoices": [
+   [
+    "Invoice No",
+    "Vendor",
+    "Invoice Date",
+    "Amount",
+    "Entered By",
+    "Batch"
+   ],
+   [
+    "EC-4221",
+    "Evergreen Catering",
+    "2026-10-02T00:00:00",
+    5734.13,
+    "R. Patel",
+    "B01"
+   ],
+   [
+    "IC-4157",
+    "Ironwood Consulting",
+    "2026-10-15T00:00:00",
+    8618.52,
+    "L. Novak",
+    "B01"
+   ],
+   [
+    "IC-4354",
+    "Ironwood Consulting",
+    "2026-10-19T00:00:00",
+    3567.11,
+    "L. Novak",
+    "B01"
+   ],
+   [
+    "IC-4206",
+    "Ironwood Consulting",
+    "2026-10-27T00:00:00",
+    7722.43,
+    "M. Chen",
+    "B01"
+   ],
+   [
+    "AO-4308",
+    "Apex Office Supply",
+    "2026-10-07T00:00:00",
+    1880.03,
+    "L. Novak",
+    "B01"
+   ],
+   [
+    "IC-4258",
+    "Ironwood Consulting",
+    "2026-10-24T00:00:00",
+    7873.12,
+    "L. Novak",
+    "B01"
+   ],
+   [
+    "DF-4339",
+    "Delta Facilities",
+    "2026-10-19T00:00:00",
+    8454.31,
+    "R. Patel",
+    "B01"
+   ],
+   [
+    "IC-4157",
+    "Ironwood Consulting",
+    "2026-10-15T00:00:00",
+    8618.52,
+    "M. Chen",
+    "B01"
+   ],
+   [
+    "DF-4250",
+    "Delta Facilities",
+    "2026-10-01T00:00:00",
+    9569.05,
+    "M. Chen",
+    "B02"
+   ],
+   [
+    "BL-4128",
+    "Brightline Logistics",
+    "2026-10-15T00:00:00",
+    7494.48,
+    "L. Novak",
+    "B02"
+   ],
+   [
+    "GS-4432",
+    "Granite Security",
+    "2026-10-04T00:00:00",
+    2826.08,
+    "M. Chen",
+    "B02"
+   ],
+   [
+    "GS-4404",
+    "Granite Security",
+    "2026-10-12T00:00:00",
+    5365.47,
+    "S. Okafor",
+    "B02"
+   ],
+   [
+    "GS-4147",
+    "Granite Security",
+    "2026-10-06T00:00:00",
+    3186.78,
+    "R. Patel",
+    "B02"
+   ],
+   [
+    "CI-4297",
+    "Cedar IT Services",
+    "2026-10-21T00:00:00",
+    3353.34,
+    "L. Novak",
+    "B02"
+   ],
+   [
+    "BL-4102",
+    "Brightline Logistics",
+    "2026-10-06T00:00:00",
+    1748.65,
+    "L. Novak",
+    "B02"
+   ],
+   [
+    "EC-4181",
+    "Evergreen Catering",
+    "2026-10-17T00:00:00",
+    4823.38,
+    "L. Novak",
+    "B02"
+   ],
+   [
+    "CI-4113",
+    "Cedar IT Services",
+    "2026-10-17T00:00:00",
+    2622.75,
+    "M. Chen",
+    "B03"
+   ],
+   [
+    "BL-4290",
+    "Brightline Logistics",
+    "2026-10-04T00:00:00",
+    5991.59,
+    "S. Okafor",
+    "B03"
+   ],
+   [
+    "CI-4277",
+    "Cedar IT Services",
+    "2026-10-04T00:00:00",
+    6954.57,
+    "M. Chen",
+    "B03"
+   ],
+   [
+    "GS-4233",
+    "Granite Security",
+    "2026-10-14T00:00:00",
+    7451.69,
+    "R. Patel",
+    "B03"
+   ],
+   [
+    "DF-4367",
+    "Delta Facilities",
+    "2026-10-03T00:00:00",
+    8215.89,
+    "L. Novak",
+    "B03"
+   ],
+   [
+    "BL-4102",
+    "Brightline Logistics",
+    "2026-10-06T00:00:00",
+    1748.65,
+    "S. Okafor",
+    "B03"
+   ],
+   [
+    "BL-4374",
+    "Brightline Logistics",
+    "2026-10-24T00:00:00",
+    7145.02,
+    "S. Okafor",
+    "B03"
+   ],
+   [
+    "IC-4206",
+    "Ironwood Consulting",
+    "2026-10-27T00:00:00",
+    7722.43,
+    "L. Novak",
+    "B03"
+   ],
+   [
+    "DF-4173",
+    "Delta Facilities",
+    "2026-10-04T00:00:00",
+    466.11,
+    "M. Chen",
+    "B04"
+   ],
+   [
+    "BL-4197",
+    "Brightline Logistics",
+    "2026-10-12T00:00:00",
+    567.16,
+    "M. Chen",
+    "B04"
+   ],
+   [
+    "BL-4102",
+    "Brightline Logistics",
+    "2026-10-06T00:00:00",
+    1748.65,
+    "M. Chen",
+    "B04"
+   ],
+   [
+    "HP-4321",
+    "Harbor Print Co",
+    "2026-10-12T00:00:00",
+    2587.23,
+    "M. Chen",
+    "B04"
+   ],
+   [
+    "DF-4250",
+    "Delta Facilities",
+    "2026-10-01T00:00:00",
+    9569.05,
+    "L. Novak",
+    "B04"
+   ],
+   [
+    "EC-4421",
+    "Evergreen Catering",
+    "2026-10-27T00:00:00",
+    5517.51,
+    "R. Patel",
+    "B04"
+   ],
+   [
+    "EC-4392",
+    "Evergreen Catering",
+    "2026-10-22T00:00:00",
+    9532.44,
+    "M. Chen",
+    "B04"
+   ]
+  ],
+  "Vendors": [
+   [
+    "Vendor",
+    "Payment Terms"
+   ],
+   [
+    "Apex Office Supply",
+    "Net 60"
+   ],
+   [
+    "Brightline Logistics",
+    "Net 45"
+   ],
+   [
+    "Cedar IT Services",
+    "Net 30"
+   ],
+   [
+    "Delta Facilities",
+    "Net 45"
+   ],
+   [
+    "Evergreen Catering",
+    "Net 45"
+   ],
+   [
+    "Granite Security",
+    "Net 60"
+   ],
+   [
+    "Harbor Print Co",
+    "Net 45"
+   ],
+   [
+    "Ironwood Consulting",
+    "Net 30"
+   ]
+  ],
+  "Notes": [
+   [
+    "Accounts payable invoice register - October 2026 batches"
+   ],
+   [
+    "Each vendor invoice must be entered exactly once before the payment run."
+   ],
+   [
+    "Duplicate entries are reviewed by the AP supervisor before deletion."
+   ],
+   [
+    "Vendor master data is maintained by Procurement - do not edit the Vendors sheet."
+   ]
+  ]
+ },
+ "input_sha256": "d054fe9dd8e5050f65a1a3156c096e214d480ac316fb1ebe2af22f3921d09daf"
+}

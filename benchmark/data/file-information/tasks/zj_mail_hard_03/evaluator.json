@@ -1,0 +1,77 @@
+{
+  "messages": {
+    "message-001": {
+      "final_folders": [
+        "Inbox",
+        "Audit",
+        "Records/2026"
+      ],
+      "final_read": true,
+      "final_starred": false,
+      "final_tags": [
+        "$label1",
+        "$label2"
+      ]
+    },
+    "message-002": {
+      "final_folders": [
+        "Inbox",
+        "Audit",
+        "Records/2026"
+      ],
+      "final_read": true,
+      "final_starred": false,
+      "final_tags": [
+        "$label1",
+        "$label2"
+      ]
+    },
+    "message-003": {
+      "final_folders": [
+        "Inbox",
+        "Records/2026"
+      ],
+      "final_read": true,
+      "final_starred": true,
+      "final_tags": [
+        "$label2"
+      ]
+    },
+    "message-004": {
+      "final_folders": [
+        "Action"
+      ],
+      "final_read": false,
+      "final_starred": true,
+      "final_tags": [
+        "$label4"
+      ]
+    },
+    "message-005": {
+      "final_folders": [
+        "Inbox"
+      ],
+      "final_read": true,
+      "final_starred": false,
+      "final_tags": []
+    },
+    "message-006": {
+      "final_folders": [
+        "Audit"
+      ],
+      "final_read": false,
+      "final_starred": false,
+      "final_tags": [
+        "$label1"
+      ]
+    },
+    "message-007": {
+      "final_folders": [
+        "Records/2026"
+      ],
+      "final_read": true,
+      "final_starred": false,
+      "final_tags": []
+    }
+  }
+}

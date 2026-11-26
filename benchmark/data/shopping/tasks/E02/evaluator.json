@@ -1,0 +1,35 @@
+{
+  "verification_mode": "exact",
+  "expected": {
+    "favorites": [
+      "AU022"
+    ],
+    "cart": {},
+    "variants": {},
+    "page": "favorites",
+    "checkout_started": false,
+    "filters": {
+      "rating": 4.5,
+      "price": 160,
+      "stock": true
+    },
+    "sort": "price_asc",
+    "budget": 160,
+    "required_search_terms": [
+      "Audio"
+    ]
+  },
+  "selection_rules": [
+    {
+      "category": "Audio",
+      "min_rating": 4.5,
+      "min_stock": 1,
+      "max_delivery_days": 2,
+      "compatibility": "Bluetooth",
+      "spec": "ANC",
+      "warranty": "2 years",
+      "max_price": 160,
+      "preference": "lowest_price"
+    }
+  ]
+}

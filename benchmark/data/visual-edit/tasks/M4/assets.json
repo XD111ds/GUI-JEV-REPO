@@ -1,0 +1,37 @@
+[
+  {
+    "path": "inputs/boundary-0.png",
+    "destination": "/home/user/Desktop/visual-edit/M4/boundary-0.png",
+    "sha256": "be79f5a1566b8f25844b01d3ad5044be3a1ad392e379627205b69aaa72157cbc"
+  },
+  {
+    "path": "inputs/boundary-1.png",
+    "destination": "/home/user/Desktop/visual-edit/M4/boundary-1.png",
+    "sha256": "1d1c604d780e598d7bef69ef18ab98df152daa57337163b8b36f71eb9ac32d73"
+  },
+  {
+    "path": "inputs/boundary-2.png",
+    "destination": "/home/user/Desktop/visual-edit/M4/boundary-2.png",
+    "sha256": "2a471b1016366bc80e43fa5ed3f7b905f52f895457fc1d3280dbcd906b296bb4"
+  },
+  {
+    "path": "inputs/boundary-3.png",
+    "destination": "/home/user/Desktop/visual-edit/M4/boundary-3.png",
+    "sha256": "8d015bd8652921e7a5c8a1ae242d3bac1d325e13a4addaf49dca742ec93ce00a"
+  },
+  {
+    "path": "inputs/initial.mlt",
+    "destination": "/home/user/Desktop/visual-edit/M4/initial.mlt",
+    "sha256": "d83109b221d00227419b650278ac3dd406e48ee6b5ad33815c9870d7a1b5cd3d"
+  },
+  {
+    "path": "inputs/reference.png",
+    "destination": "/home/user/Desktop/visual-edit/M4/reference.png",
+    "sha256": "06496011cf4d035fe6a323ee2ae15cb742138689f7e37e7a5e460dec332801a1"
+  },
+  {
+    "path": "inputs/shot01.mp4",
+    "destination": "/home/user/Desktop/visual-edit/M4/shot01.mp4",
+    "sha256": "acf1b5a5d45a1c897934578e65197d93dae24d3a449fbf1d24561e77297b4eea"
+  }
+]

@@ -1,0 +1,98 @@
+{
+  "task_id": "zj_files_hard_05",
+  "kind": "files",
+  "root_relative": "Documents/Workspace",
+  "initial_view": ".",
+  "directories": [
+    "Archive",
+    "Archive/v1",
+    "Handoff",
+    "Inbox",
+    "Inbox/v2",
+    "Published"
+  ],
+  "files": [
+    {
+      "key": "file-001",
+      "asset": "assets/file-001.pdf",
+      "initial": "Published/Handbook.pdf",
+      "initial_trash": false
+    },
+    {
+      "key": "file-002",
+      "asset": "assets/file-002.pdf",
+      "initial": "Inbox/v2/Handbook.pdf",
+      "initial_trash": false
+    },
+    {
+      "key": "file-003",
+      "asset": "assets/file-003.pdf",
+      "initial": "Published/Policy.pdf",
+      "initial_trash": false
+    },
+    {
+      "key": "file-004",
+      "asset": "assets/file-004.pdf",
+      "initial": "Inbox/v2/Policy.pdf",
+      "initial_trash": false
+    },
+    {
+      "key": "file-005",
+      "asset": "assets/file-005.txt",
+      "initial": "Inbox/Obsolete-Draft.txt",
+      "initial_trash": false
+    },
+    {
+      "key": "file-006",
+      "asset": "assets/file-006.txt",
+      "initial": "Published/KEEP-Index.txt",
+      "initial_trash": false
+    },
+    {
+      "key": "file-007",
+      "asset": "assets/file-007.txt",
+      "initial": "Archive/v1/KEEP-History.txt",
+      "initial_trash": false
+    },
+    {
+      "key": "file-008",
+      "asset": "assets/file-008.txt",
+      "initial": "Handoff/KEEP-Contact.txt",
+      "initial_trash": false
+    }
+  ],
+  "assets": {
+    "assets/file-001.pdf": {
+      "sha256": "113b704913a89f9826fac3a2f902dff6cfb803f8382a412ab925f5b0b93c0f82",
+      "bytes": 700
+    },
+    "assets/file-002.pdf": {
+      "sha256": "863699d762d4fc81862ae3b1ea020b0c72313a390661793deb50514b70f7744e",
+      "bytes": 700
+    },
+    "assets/file-003.pdf": {
+      "sha256": "d7241d6eb630a46c37f4dc55cf52749f25d2ffb00bafa1a1b873785b10670d4c",
+      "bytes": 698
+    },
+    "assets/file-004.pdf": {
+      "sha256": "e31d01028a615ec58e4f136338ade89bec8e7158492ba0d8bb6c50c61b8ca07d",
+      "bytes": 698
+    },
+    "assets/file-005.txt": {
+      "sha256": "433ef83b5d01dbd1cbd8025919c4109348a9ca2d15d4ae4ce9c0709af90a0416",
+      "bytes": 123
+    },
+    "assets/file-006.txt": {
+      "sha256": "c17647a5f4ba2c2e9e1d38bb8f008194b03f2be5c58e26fd74650aba51ff664d",
+      "bytes": 119
+    },
+    "assets/file-007.txt": {
+      "sha256": "aa59d742389c1bfc1d6fb22e690ee530f65d9eef106b4cdb5f338713b2b4d183",
+      "bytes": 121
+    },
+    "assets/file-008.txt": {
+      "sha256": "ce98d7292dec589248fff6191de23ee29953bae6d1c90eb44b04f1980a3943bc",
+      "bytes": 121
+    }
+  }
+}

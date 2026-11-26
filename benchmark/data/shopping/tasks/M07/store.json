@@ -1,0 +1,223 @@
+{
+  "id": "M07",
+  "categories": [
+    "Input",
+    "Workspace",
+    "Audio"
+  ],
+  "price_filters": [
+    60,
+    100,
+    160
+  ],
+  "products": [
+    {
+      "id": "AU272",
+      "sku": "RN-272A",
+      "name": "Vega Desk Audio Device",
+      "category": "Audio",
+      "price": 84,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "2 business days",
+      "compatibility": "3.5 mm",
+      "spec": "ANC",
+      "warranty": "3 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "IN273",
+      "sku": "RN-273I",
+      "name": "Sierra Wave Input Device",
+      "category": "Input",
+      "price": 96,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "2 business days",
+      "compatibility": "Windows/macOS",
+      "spec": "Ergonomic",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Graphite",
+        "White"
+      ]
+    },
+    {
+      "id": "IN271",
+      "sku": "RN-271I",
+      "name": "Orion Peak Input Device",
+      "category": "Input",
+      "price": 96,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "2 business days",
+      "compatibility": "Universal USB-C",
+      "spec": "Ergonomic",
+      "warranty": "2 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Graphite",
+        "White"
+      ]
+    },
+    {
+      "id": "WO271",
+      "sku": "RN-271W",
+      "name": "Aurora Secure Workspace Accessory",
+      "category": "Workspace",
+      "price": 72,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "2 business days",
+      "compatibility": "Standard desk",
+      "spec": "Memory foam",
+      "warranty": "2 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "AU273",
+      "sku": "RN-273A",
+      "name": "Aspen Secure Audio Device",
+      "category": "Audio",
+      "price": 84,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "2 business days",
+      "compatibility": "3.5 mm",
+      "spec": "Closed-back",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "IN270",
+      "sku": "RN-270I",
+      "name": "Ember Link Input Device",
+      "category": "Input",
+      "price": 103,
+      "rating": 4.7,
+      "stock": 5,
+      "delivery": "1 business day",
+      "compatibility": "Windows/macOS",
+      "spec": "Ergonomic",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Graphite",
+        "White"
+      ]
+    },
+    {
+      "id": "AU271",
+      "sku": "RN-271A",
+      "name": "Summit Guard Audio Device",
+      "category": "Audio",
+      "price": 84,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "2 business days",
+      "compatibility": "Bluetooth",
+      "spec": "Closed-back",
+      "warranty": "2 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "WO270",
+      "sku": "RN-270W",
+      "name": "Flint Desk Workspace Accessory",
+      "category": "Workspace",
+      "price": 72,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "2 business days",
+      "compatibility": "27-inch monitor",
+      "spec": "Memory foam",
+      "warranty": "2 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "WO273",
+      "sku": "RN-273W",
+      "name": "Quartz Pro Workspace Accessory",
+      "category": "Workspace",
+      "price": 72,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "2 business days",
+      "compatibility": "Standard desk",
+      "spec": "VESA",
+      "warranty": "2 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "WO272",
+      "sku": "RN-272W",
+      "name": "Pioneer Studio Workspace Accessory",
+      "category": "Workspace",
+      "price": 79,
+      "rating": 4.7,
+      "stock": 5,
+      "delivery": "1 business day",
+      "compatibility": "Standard desk",
+      "spec": "Memory foam",
+      "warranty": "3 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "AU270",
+      "sku": "RN-270A",
+      "name": "River Flow Audio Device",
+      "category": "Audio",
+      "price": 91,
+      "rating": 4.7,
+      "stock": 5,
+      "delivery": "1 business day",
+      "compatibility": "3.5 mm",
+      "spec": "Closed-back",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "IN272",
+      "sku": "RN-272I",
+      "name": "Lumen Vista Input Device",
+      "category": "Input",
+      "price": 96,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "2 business days",
+      "compatibility": "Windows/macOS",
+      "spec": "Bluetooth",
+      "warranty": "3 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Graphite",
+        "White"
+      ]
+    }
+  ],
+  "initial_state": {
+    "favorites": [
+      "IN273"
+    ],
+    "cart": {
+      "AU272": 1
+    },
+    "variants": {},
+    "page": "home",
+    "filters": {},
+    "sort": "featured",
+    "search": "",
+    "search_history": [],
+    "checkout_started": false,
+    "events": []
+  }
+}

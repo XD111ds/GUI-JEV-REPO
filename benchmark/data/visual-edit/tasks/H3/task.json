@@ -1,0 +1,5 @@
+{
+  "id": "H3",
+  "instruction": "Repair the open Shotcut showcase across its three tracks. Keep the opening intro.mp4, its existing one-second crossfade into shot01.mp4, and all frames of ending.png unchanged. After the opening/crossfade, the story must continue shot01, shot02, shot03, shot04, then the ending, with no black gaps or discarded story frames. Remove the DRAFT COVER obstruction so the story stays visible. The existing JEV corner badge must appear only from the start of shot01's post-transition portion through the end of shot03 (3.00 through 11.00 seconds); preserve its size, position and transparency, and keep it off the opening, crossfade, shot04 and ending. Save initial.mlt, then export the complete 17-second 1280x720, 30 fps video to Videos/initial.mp4. Use GUI controls without typing text, numbers, paths or code. reference.png shows the story clip order.",
+  "difficulty": "hard"
+}

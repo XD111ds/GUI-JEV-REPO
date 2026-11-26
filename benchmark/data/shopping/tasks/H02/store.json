@@ -1,0 +1,292 @@
+{
+  "id": "H02",
+  "categories": [
+    "Video",
+    "Audio",
+    "Network",
+    "Power"
+  ],
+  "price_filters": [
+    60,
+    100,
+    160
+  ],
+  "products": [
+    {
+      "id": "NE420",
+      "sku": "RN-420N",
+      "name": "Nimbus Guard Network Device",
+      "category": "Network",
+      "price": 148,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "2 business days",
+      "compatibility": "Cable modem",
+      "spec": "Wi-Fi 6",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "PO422",
+      "sku": "RN-422P",
+      "name": "Pioneer Home Power Adapter",
+      "category": "Power",
+      "price": 78,
+      "rating": 4.6,
+      "stock": 6,
+      "delivery": "2 business days",
+      "compatibility": "Laptop 100W",
+      "spec": "65W GaN",
+      "warranty": "3 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "NE422",
+      "sku": "RN-422N",
+      "name": "Cobalt Secure Network Device",
+      "category": "Network",
+      "price": 148,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "2 business days",
+      "compatibility": "Fiber modem",
+      "spec": "Wi-Fi 6",
+      "warranty": "3 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "NE421",
+      "sku": "RN-421N",
+      "name": "Willow Desk Network Device",
+      "category": "Network",
+      "price": 148,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "2 business days",
+      "compatibility": "Fiber modem",
+      "spec": "2.5GbE",
+      "warranty": "2 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "PO423",
+      "sku": "RN-423P",
+      "name": "Quartz Core Power Adapter",
+      "category": "Power",
+      "price": 78,
+      "rating": 4.6,
+      "stock": 6,
+      "delivery": "2 business days",
+      "compatibility": "USB-C devices",
+      "spec": "100W PD",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "AU422",
+      "sku": "RN-422A",
+      "name": "Lumen Guard Audio Device",
+      "category": "Audio",
+      "price": 96,
+      "rating": 4.6,
+      "stock": 6,
+      "delivery": "2 business days",
+      "compatibility": "Bluetooth",
+      "spec": "ANC",
+      "warranty": "3 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Black",
+        "Navy"
+      ]
+    },
+    {
+      "id": "PO420",
+      "sku": "RN-420P",
+      "name": "Flint Quiet Power Adapter",
+      "category": "Power",
+      "price": 78,
+      "rating": 4.6,
+      "stock": 6,
+      "delivery": "2 business days",
+      "compatibility": "USB-C devices",
+      "spec": "65W GaN",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "VI423",
+      "sku": "RN-423V",
+      "name": "Maple Studio Video Device",
+      "category": "Video",
+      "price": 123,
+      "rating": 4.7,
+      "stock": 7,
+      "delivery": "1 business day",
+      "compatibility": "Tripod mount",
+      "spec": "Low-light",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Silver",
+        "Black"
+      ]
+    },
+    {
+      "id": "NE423",
+      "sku": "RN-423N",
+      "name": "Maple Studio Network Device",
+      "category": "Network",
+      "price": 155,
+      "rating": 4.7,
+      "stock": 5,
+      "delivery": "1 business day",
+      "compatibility": "Fiber modem",
+      "spec": "Wi-Fi 6",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "AU420",
+      "sku": "RN-420A",
+      "name": "Ember Core Audio Device",
+      "category": "Audio",
+      "price": 96,
+      "rating": 4.6,
+      "stock": 6,
+      "delivery": "2 business days",
+      "compatibility": "USB-C",
+      "spec": "ANC",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Black",
+        "Navy"
+      ]
+    },
+    {
+      "id": "AU423",
+      "sku": "RN-423A",
+      "name": "Sierra Desk Audio Device",
+      "category": "Audio",
+      "price": 96,
+      "rating": 4.6,
+      "stock": 6,
+      "delivery": "2 business days",
+      "compatibility": "USB-C",
+      "spec": "Multipoint",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Black",
+        "Navy"
+      ]
+    },
+    {
+      "id": "VI420",
+      "sku": "RN-420V",
+      "name": "Nimbus Guard Video Device",
+      "category": "Video",
+      "price": 116,
+      "rating": 4.6,
+      "stock": 6,
+      "delivery": "2 business days",
+      "compatibility": "USB-C",
+      "spec": "Low-light",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Silver",
+        "Black"
+      ]
+    },
+    {
+      "id": "PO421",
+      "sku": "RN-421P",
+      "name": "Aurora Field Power Adapter",
+      "category": "Power",
+      "price": 85,
+      "rating": 4.7,
+      "stock": 7,
+      "delivery": "1 business day",
+      "compatibility": "USB-C devices",
+      "spec": "65W GaN",
+      "warranty": "2 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "VI422",
+      "sku": "RN-422V",
+      "name": "Cobalt Secure Video Device",
+      "category": "Video",
+      "price": 116,
+      "rating": 4.6,
+      "stock": 6,
+      "delivery": "2 business days",
+      "compatibility": "Tripod mount",
+      "spec": "Low-light",
+      "warranty": "3 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Silver",
+        "Black"
+      ]
+    },
+    {
+      "id": "VI421",
+      "sku": "RN-421V",
+      "name": "Willow Desk Video Device",
+      "category": "Video",
+      "price": 116,
+      "rating": 4.6,
+      "stock": 6,
+      "delivery": "2 business days",
+      "compatibility": "Tripod mount",
+      "spec": "4K",
+      "warranty": "2 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Silver",
+        "Black"
+      ]
+    },
+    {
+      "id": "AU421",
+      "sku": "RN-421A",
+      "name": "Orion Flow Audio Device",
+      "category": "Audio",
+      "price": 103,
+      "rating": 4.7,
+      "stock": 7,
+      "delivery": "1 business day",
+      "compatibility": "USB-C",
+      "spec": "ANC",
+      "warranty": "2 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Black",
+        "Navy"
+      ]
+    }
+  ],
+  "initial_state": {
+    "favorites": [],
+    "cart": {},
+    "variants": {},
+    "page": "home",
+    "filters": {},
+    "sort": "featured",
+    "search": "",
+    "search_history": [],
+    "checkout_started": false,
+    "events": []
+  }
+}

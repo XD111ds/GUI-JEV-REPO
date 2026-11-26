@@ -1,0 +1,42 @@
+{
+  "frames": 450,
+  "pixel_mae_max": 8,
+  "project_export_mae_max": 3,
+  "source_media": [
+    "shot01.mp4",
+    "shot02.mp4"
+  ],
+  "coverage": [
+    [
+      "shot01.mp4",
+      0,
+      150,
+      0,
+      149
+    ],
+    [
+      "shot02.mp4",
+      150,
+      270,
+      180,
+      299
+    ],
+    [
+      "shot01.mp4",
+      270,
+      360,
+      270,
+      359
+    ],
+    [
+      "shot02.mp4",
+      360,
+      450,
+      390,
+      479
+    ]
+  ],
+  "synchronization_tolerance_frames": 1,
+  "event_output_frame": 150,
+  "protected_regions": []
+}

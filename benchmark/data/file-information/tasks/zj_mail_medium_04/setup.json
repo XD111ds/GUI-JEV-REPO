@@ -1,0 +1,66 @@
+{
+  "task_id": "zj_mail_medium_04",
+  "kind": "mail",
+  "folders": [
+    "Audit",
+    "Inbox",
+    "Trash",
+    "Unsent Messages"
+  ],
+  "messages": [
+    {
+      "key": "message-001",
+      "asset": "assets/message-001.eml",
+      "subject": "Approval - venue",
+      "initial_folder": "Inbox",
+      "initial_read": false,
+      "initial_starred": false,
+      "initial_tags": []
+    },
+    {
+      "key": "message-002",
+      "asset": "assets/message-002.eml",
+      "subject": "Approval - budget",
+      "initial_folder": "Inbox",
+      "initial_read": false,
+      "initial_starred": false,
+      "initial_tags": []
+    },
+    {
+      "key": "message-003",
+      "asset": "assets/message-003.eml",
+      "subject": "Pending - signature",
+      "initial_folder": "Inbox",
+      "initial_read": false,
+      "initial_starred": false,
+      "initial_tags": []
+    },
+    {
+      "key": "message-004",
+      "asset": "assets/message-004.eml",
+      "subject": "Keep - prior approval",
+      "initial_folder": "Audit",
+      "initial_read": true,
+      "initial_starred": true,
+      "initial_tags": []
+    }
+  ],
+  "assets": {
+    "assets/message-001.eml": {
+      "sha256": "bbdf4bb5a4041d9627f49bef0be8145d42221d763db3e90fd57a0e95717e25a7",
+      "bytes": 461
+    },
+    "assets/message-002.eml": {
+      "sha256": "c193768a0f6c0d2455cc79b38d017d7be9933d9d11b73bd8ef8b65e872bd872e",
+      "bytes": 463
+    },
+    "assets/message-003.eml": {
+      "sha256": "e61711b69f15d46f532287e6898b391eba118e49f8371a0ecbb764c576c356bb",
+      "bytes": 467
+    },
+    "assets/message-004.eml": {
+      "sha256": "3eba4fa2d45b76c25f5871c2ff68811917a19244e76bae07d19b2f80cdd0a923",
+      "bytes": 471
+    }
+  }
+}

@@ -1,0 +1,373 @@
+{
+ "sheet": "Variance",
+ "sheets": [
+  "Variance",
+  "Notes"
+ ],
+ "ncols": 8,
+ "nrows": 33,
+ "na_rows": [
+  3,
+  10,
+  18,
+  25,
+  31,
+  33
+ ],
+ "helper_cols": [
+  3,
+  8
+ ],
+ "values": {
+  "Variance": [
+   [
+    "Cost Centre",
+    "Account",
+    "GL Mapping (helper)",
+    "Budget",
+    "Actual",
+    "Variance",
+    "Variance %",
+    "Check (helper)"
+   ],
+   [
+    "CC100 Finance",
+    "Equipment Lease",
+    "CC100-6090",
+    45700.0,
+    52440.94,
+    6740.94,
+    0.1475,
+    "OK"
+   ],
+   [
+    "CC100 Finance",
+    "Office Supplies",
+    "CC100-6050",
+    20800.0,
+    "N/A",
+    "N/A",
+    "N/A",
+    "MISSING"
+   ],
+   [
+    "CC100 Finance",
+    "Training",
+    "CC100-6030",
+    28400.0,
+    25430.42,
+    -2969.58,
+    -0.1046,
+    "OK"
+   ],
+   [
+    "CC110 Legal",
+    "Consulting Fees",
+    "CC110-6040",
+    53700.0,
+    49899.54,
+    -3800.46,
+    -0.0708,
+    "OK"
+   ],
+   [
+    "CC110 Legal",
+    "Office Supplies",
+    "CC110-6050",
+    41400.0,
+    48009.97,
+    6609.97,
+    0.1597,
+    "OK"
+   ],
+   [
+    "CC110 Legal",
+    "Salaries",
+    "CC110-6000",
+    68600.0,
+    54038.34,
+    -14561.66,
+    -0.2123,
+    "OK"
+   ],
+   [
+    "CC200 Sales East",
+    "Consulting Fees",
+    "CC200-6040",
+    59700.0,
+    67693.78,
+    7993.78,
+    0.1339,
+    "OK"
+   ],
+   [
+    "CC200 Sales East",
+    "Equipment Lease",
+    "CC200-6090",
+    54900.0,
+    54763.45,
+    -136.55,
+    -0.0025,
+    "OK"
+   ],
+   [
+    "CC200 Sales East",
+    "Rent",
+    "CC200-6060",
+    67000.0,
+    "N/A",
+    "N/A",
+    "N/A",
+    "MISSING"
+   ],
+   [
+    "CC200 Sales East",
+    "Software Licences",
+    "CC200-6020",
+    7400.0,
+    8442.83,
+    1042.83,
+    0.1409,
+    "OK"
+   ],
+   [
+    "CC200 Sales East",
+    "Utilities",
+    "CC200-6070",
+    78800.0,
+    65204.76,
+    -13595.24,
+    -0.1725,
+    "OK"
+   ],
+   [
+    "CC210 Sales West",
+    "Equipment Lease",
+    "CC210-6090",
+    38800.0,
+    42031.14,
+    3231.14,
+    0.0833,
+    "OK"
+   ],
+   [
+    "CC210 Sales West",
+    "Travel",
+    "CC210-6010",
+    12900.0,
+    12049.53,
+    -850.47,
+    -0.0659,
+    "OK"
+   ],
+   [
+    "CC300 Marketing",
+    "Rent",
+    "CC300-6060",
+    59700.0,
+    51206.21,
+    -8493.79,
+    -0.1423,
+    "OK"
+   ],
+   [
+    "CC300 Marketing",
+    "Salaries",
+    "CC300-6000",
+    32400.0,
+    26093.21,
+    -6306.79,
+    -0.1947,
+    "OK"
+   ],
+   [
+    "CC300 Marketing",
+    "Training",
+    "CC300-6030",
+    8900.0,
+    7634.03,
+    -1265.97,
+    -0.1422,
+    "OK"
+   ],
+   [
+    "CC300 Marketing",
+    "Travel",
+    "CC300-6010",
+    48100.0,
+    "N/A",
+    "N/A",
+    "N/A",
+    "MISSING"
+   ],
+   [
+    "CC400 Operations",
+    "Advertising",
+    "CC400-6080",
+    8500.0,
+    7958.56,
+    -541.44,
+    -0.0637,
+    "OK"
+   ],
+   [
+    "CC400 Operations",
+    "Salaries",
+    "CC400-6000",
+    71300.0,
+    74136.72,
+    2836.72,
+    0.0398,
+    "OK"
+   ],
+   [
+    "CC400 Operations",
+    "Utilities",
+    "CC400-6070",
+    23300.0,
+    25427.73,
+    2127.73,
+    0.0913,
+    "OK"
+   ],
+   [
+    "CC410 Logistics",
+    "Consulting Fees",
+    "CC410-6040",
+    31700.0,
+    36722.89,
+    5022.89,
+    0.1585,
+    "OK"
+   ],
+   [
+    "CC410 Logistics",
+    "Office Supplies",
+    "CC410-6050",
+    42400.0,
+    42291.78,
+    -108.22,
+    -0.0026,
+    "OK"
+   ],
+   [
+    "CC410 Logistics",
+    "Rent",
+    "CC410-6060",
+    34300.0,
+    38767.71,
+    4467.71,
+    0.1303,
+    "OK"
+   ],
+   [
+    "CC410 Logistics",
+    "Travel",
+    "CC410-6010",
+    45200.0,
+    "N/A",
+    "N/A",
+    "N/A",
+    "MISSING"
+   ],
+   [
+    "CC410 Logistics",
+    "Utilities",
+    "CC410-6070",
+    75800.0,
+    80761.31,
+    4961.31,
+    0.0655,
+    "OK"
+   ],
+   [
+    "CC600 HR",
+    "Equipment Lease",
+    "CC600-6090",
+    77500.0,
+    90898.38,
+    13398.38,
+    0.1729,
+    "OK"
+   ],
+   [
+    "CC600 HR",
+    "Rent",
+    "CC600-6060",
+    68100.0,
+    69170.12,
+    1070.12,
+    0.0157,
+    "OK"
+   ],
+   [
+    "CC600 HR",
+    "Software Licences",
+    "CC600-6020",
+    29900.0,
+    28488.21,
+    -1411.79,
+    -0.0472,
+    "OK"
+   ],
+   [
+    "CC600 HR",
+    "Utilities",
+    "CC600-6070",
+    87600.0,
+    104667.73,
+    17067.73,
+    0.1948,
+    "OK"
+   ],
+   [
+    "CC700 Facilities",
+    "Office Supplies",
+    "CC700-6050",
+    88800.0,
+    "N/A",
+    "N/A",
+    "N/A",
+    "MISSING"
+   ],
+   [
+    "CC700 Facilities",
+    "Rent",
+    "CC700-6060",
+    35600.0,
+    36684.38,
+    1084.38,
+    0.0305,
+    "OK"
+   ],
+   [
+    "CC700 Facilities",
+    "Software Licences",
+    "CC700-6020",
+    57500.0,
+    "N/A",
+    "N/A",
+    "N/A",
+    "MISSING"
+   ]
+  ],
+  "Notes": [
+   [
+    "Budget vs actual - Q3 2026 (July to September)"
+   ],
+   [
+    "Variance = Actual - Budget; Variance % = Variance / Budget."
+   ],
+   [
+    "N/A: actuals not yet posted by the cost centre."
+   ],
+   [
+    "Helper columns are used by the reconciliation macro only."
+   ],
+   [
+    "Do not edit this sheet."
+   ]
+  ]
+ },
+ "input_sha256": "5446fe5b3d0e44c5b5a2c661463fb9c01bd4d5b64b3bfacebb1996af34b1025f"
+}

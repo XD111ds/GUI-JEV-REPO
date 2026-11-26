@@ -1,0 +1,76 @@
+{
+  "final_directories": [
+    "Active",
+    "Active/Orion",
+    "Active/Orion/Docs",
+    "Active/Orion/Media",
+    "Archive",
+    "Archive/Vega",
+    "Archive/Vega/Docs",
+    "Archive/Vega/Media",
+    "Incoming",
+    "Incoming/Delta"
+  ],
+  "files": {
+    "file-001": {
+      "final": [
+        "Active/Orion/Docs/Brief.pdf"
+      ],
+      "trash": false
+    },
+    "file-002": {
+      "final": [
+        "Active/Orion/Docs/Notes.txt"
+      ],
+      "trash": false
+    },
+    "file-003": {
+      "final": [
+        "Active/Orion/Media/Front.png"
+      ],
+      "trash": false
+    },
+    "file-004": {
+      "final": [
+        "Archive/Vega/Docs/Brief.pdf"
+      ],
+      "trash": false
+    },
+    "file-005": {
+      "final": [
+        "Archive/Vega/Docs/Notes.txt"
+      ],
+      "trash": false
+    },
+    "file-006": {
+      "final": [
+        "Archive/Vega/Media/Front.png"
+      ],
+      "trash": false
+    },
+    "file-007": {
+      "final": [
+        "Active/Orion/Docs/Handover.txt"
+      ],
+      "trash": false
+    },
+    "file-008": {
+      "final": [
+        "Incoming/Delta/KEEP-Plan.txt"
+      ],
+      "trash": false
+    },
+    "file-009": {
+      "final": [
+        "Incoming/KEEP-Queue.txt"
+      ],
+      "trash": false
+    },
+    "file-010": {
+      "final": [
+        "Active/KEEP-Index.txt"
+      ],
+      "trash": false
+    }
+  }
+}

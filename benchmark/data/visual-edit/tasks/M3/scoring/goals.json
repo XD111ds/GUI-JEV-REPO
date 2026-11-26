@@ -1,0 +1,26 @@
+{
+  "frames": 300,
+  "pixel_mae_max": 8,
+  "project_export_mae_max": 3,
+  "source_media": [
+    "landscape.png"
+  ],
+  "motion_required": true,
+  "endpoint_intervals": [
+    [
+      0,
+      3
+    ],
+    [
+      297,
+      300
+    ]
+  ],
+  "protected_regions": [],
+  "allow_monotone_easing": true,
+  "motion_step_reference_multiplier": 4,
+  "motion_step_rounding_allowance": 0.5,
+  "motion_static_frame_mae": 0.02,
+  "motion_max_static_run": 5,
+  "motion_easing_endpoint_frames": 30
+}

@@ -1,0 +1,58 @@
+{
+ "paragraphs": [
+  "Product Steering Committee Minutes",
+  "Meeting held on 28 October 2026, 10:00 to 11:30, in room 3D and by video call.",
+  "Attendance",
+  "Present: Maria Chen (chair), Tom Becker, Aisha Rahman, Luis Ortega and Priya Nair. Apologies: Ken Watanabe.",
+  "Review of the Q3 Roadmap",
+  "Tom Becker reported that eight of the ten Q3 roadmap items were delivered on time. The offline mode and the new export screen slipped to November because of the database migration, and both are now on track for the 1.9 release.",
+  "The committee agreed that no new features will be added to the 1.9 release after 6 November.",
+  "Budget for 2027",
+  "Aisha Rahman presented the draft budget for 2027. The committee approved it with one change: the hardware line is reduced by 10 percent and the savings move to user research.",
+  "Action Items",
+  "Next meeting: 25 November 2026, 10:00, room 3D."
+ ],
+ "kinds": [
+  "t",
+  "p",
+  "h",
+  "p",
+  "h",
+  "p",
+  "p",
+  "h",
+  "p",
+  "h",
+  "p"
+ ],
+ "drafts": [
+  "[DRAFT] Luis may propose an extra maintenance release in December, to be confirmed with the release team.",
+  "[DRAFT] Priya would like two additional contractors for the mobile team in the second quarter."
+ ],
+ "heading_style_name": "heading 2",
+ "title_style_name": "title",
+ "body_style_name": "normal",
+ "table": [
+  [
+   "Owner",
+   "Action",
+   "Due"
+  ],
+  [
+   "Tom Becker",
+   "Publish the revised 1.9 release plan",
+   "4 November"
+  ],
+  [
+   "Aisha Rahman",
+   "Circulate the approved 2027 budget",
+   "6 November"
+  ],
+  [
+   "Priya Nair",
+   "Share the October survey results",
+   "11 November"
+  ]
+ ],
+ "input_sha256": "0c1ecbe2a0a4c05d39c7c965e64ee794f4d592da2ae0016fb5099eb6e3d8ab3d"
+}

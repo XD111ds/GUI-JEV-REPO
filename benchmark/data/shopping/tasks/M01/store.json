@@ -1,0 +1,219 @@
+{
+  "id": "M01",
+  "categories": [
+    "Input",
+    "Audio",
+    "Power"
+  ],
+  "price_filters": [
+    60,
+    100,
+    160
+  ],
+  "products": [
+    {
+      "id": "IN212",
+      "sku": "RN-212I",
+      "name": "Juniper North Input Device",
+      "category": "Input",
+      "price": 76,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "2 business days",
+      "compatibility": "Windows/macOS",
+      "spec": "Ergonomic",
+      "warranty": "3 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "White",
+        "Graphite"
+      ]
+    },
+    {
+      "id": "PO213",
+      "sku": "RN-213P",
+      "name": "Maple Studio Power Adapter",
+      "category": "Power",
+      "price": 148,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "3 business days",
+      "compatibility": "Dual monitors",
+      "spec": "USB-C dock",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "IN213",
+      "sku": "RN-213I",
+      "name": "Atlas Bridge Input Device",
+      "category": "Input",
+      "price": 76,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "3 business days",
+      "compatibility": "Windows/macOS",
+      "spec": "Bluetooth",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "White",
+        "Graphite"
+      ]
+    },
+    {
+      "id": "PO211",
+      "sku": "RN-211P",
+      "name": "Willow Desk Power Adapter",
+      "category": "Power",
+      "price": 148,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "2 business days",
+      "compatibility": "Dual monitors",
+      "spec": "USB-C dock",
+      "warranty": "2 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "IN210",
+      "sku": "RN-210I",
+      "name": "Cedar Studio Input Device",
+      "category": "Input",
+      "price": 76,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "2 business days",
+      "compatibility": "Universal USB-C",
+      "spec": "Bluetooth",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "White",
+        "Graphite"
+      ]
+    },
+    {
+      "id": "IN211",
+      "sku": "RN-211I",
+      "name": "Harbor Pro Input Device",
+      "category": "Input",
+      "price": 76,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "2 business days",
+      "compatibility": "Windows/macOS",
+      "spec": "Bluetooth",
+      "warranty": "2 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "White",
+        "Graphite"
+      ]
+    },
+    {
+      "id": "AU211",
+      "sku": "RN-211A",
+      "name": "Harbor Pro Audio Device",
+      "category": "Audio",
+      "price": 112,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "2 business days",
+      "compatibility": "Bluetooth",
+      "spec": "Multipoint",
+      "warranty": "2 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "PO212",
+      "sku": "RN-212P",
+      "name": "Cobalt Secure Power Adapter",
+      "category": "Power",
+      "price": 148,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "2 business days",
+      "compatibility": "Dual monitors",
+      "spec": "65W GaN",
+      "warranty": "3 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "AU213",
+      "sku": "RN-213A",
+      "name": "Atlas Bridge Audio Device",
+      "category": "Audio",
+      "price": 112,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "2 business days",
+      "compatibility": "Bluetooth",
+      "spec": "ANC",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "PO210",
+      "sku": "RN-210P",
+      "name": "Nimbus Guard Power Adapter",
+      "category": "Power",
+      "price": 148,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "2 business days",
+      "compatibility": "USB-C devices",
+      "spec": "USB-C dock",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "AU212",
+      "sku": "RN-212A",
+      "name": "Juniper North Audio Device",
+      "category": "Audio",
+      "price": 112,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "3 business days",
+      "compatibility": "Bluetooth",
+      "spec": "ANC",
+      "warranty": "3 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "AU210",
+      "sku": "RN-210A",
+      "name": "Cedar Studio Audio Device",
+      "category": "Audio",
+      "price": 112,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "2 business days",
+      "compatibility": "USB-C",
+      "spec": "ANC",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    }
+  ],
+  "initial_state": {
+    "favorites": [],
+    "cart": {},
+    "variants": {},
+    "page": "home",
+    "filters": {},
+    "sort": "featured",
+    "search": "",
+    "search_history": [],
+    "checkout_started": false,
+    "events": []
+  }
+}

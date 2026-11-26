@@ -1,0 +1,79 @@
+{
+ "paragraphs": [
+  "Office Cleaning Services Agreement",
+  "Review copy, 30 October 2026. Reviewer note: clauses 2.3, 4.2 and 6.1 are obsolete under the 2027 terms. Strike them through rather than deleting them, so that the supplier can see what was removed.",
+  "1. Parties",
+  "1.1 This agreement is made between Harbour View Properties Ltd (the Client) and BrightClean Services Ltd (the Supplier).",
+  "2. Scope of Work",
+  "2.1 The Supplier shall clean all office floors of the Harbour View building every weekday evening between 18:00 and 22:00.",
+  "2.2 Kitchens and washrooms shall be cleaned twice a day, at 11:00 and at 18:00.",
+  "2.3 The Supplier shall also clean the external windows of the ground floor once a month.",
+  "3. Staff",
+  "3.1 All cleaning staff shall carry a Supplier photo badge while on site.",
+  "3.2 The Supplier shall give the Client the names of all staff assigned to the site before their first shift.",
+  "4. Fees and Payment",
+  "4.1 The monthly fees are listed in the table below.",
+  "4.2 Fees shall be increased by 5 percent on 1 January of each year without further notice.",
+  "4.3 Invoices are payable within thirty (30) days of receipt.",
+  "5. Term",
+  "5.1 This agreement runs from 1 January 2027 to 31 December 2028.",
+  "6. Termination",
+  "6.1 The Client may not terminate this agreement during the first year.",
+  "6.2 Either party may terminate this agreement with three months' written notice."
+ ],
+ "obsolete": [
+  "2.3 The Supplier shall also clean the external windows of the ground floor once a month.",
+  "4.2 Fees shall be increased by 5 percent on 1 January of each year without further notice.",
+  "6.1 The Client may not terminate this agreement during the first year."
+ ],
+ "underlined": [
+  [
+   "4.3 Invoices are payable within thirty (30) days of receipt.",
+   "thirty (30) days"
+  ]
+ ],
+ "italic": [
+  "Review copy, 30 October 2026. Reviewer note: clauses 2.3, 4.2 and 6.1 are obsolete under the 2027 terms. Strike them through rather than deleting them, so that the supplier can see what was removed."
+ ],
+ "styles": [
+  "Title",
+  "Normal",
+  "Heading 2",
+  "Normal",
+  "Heading 2",
+  "Normal",
+  "Normal",
+  "Normal",
+  "Heading 2",
+  "Normal",
+  "Normal",
+  "Heading 2",
+  "Normal",
+  "Normal",
+  "Normal",
+  "Heading 2",
+  "Normal",
+  "Heading 2",
+  "Normal",
+  "Normal"
+ ],
+ "table": [
+  [
+   "Service",
+   "Monthly fee (GBP)"
+  ],
+  [
+   "Office floors",
+   "1,850.00"
+  ],
+  [
+   "Kitchens and washrooms",
+   "920.00"
+  ],
+  [
+   "Consumables",
+   "310.00"
+  ]
+ ],
+ "input_sha256": "0d1c961fde0d6793c0dd07e6ce5f92d228886148674507b2c923c3c145949a0f"
+}

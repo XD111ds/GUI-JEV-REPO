@@ -1,0 +1,5 @@
+{
+  "id": "E2",
+  "instruction": "Correct only the upside-down middle shot (shot02.mp4) in the open Shotcut project. Rotate it upright and adjust its size and position to the full-frame composition in reference.png: the complete original picture must be visible and there must be no black border. Preserve all frames, timing and appearance of the first and last shots. Keep the full 10-second 1280x720, 30 fps sequence. Save initial.mlt and export the entire video as Videos/initial.mp4 with GUI controls. Do not type text, numbers, filenames, paths or code.",
+  "difficulty": "easy"
+}

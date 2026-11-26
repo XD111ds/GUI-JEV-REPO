@@ -1,0 +1,296 @@
+{
+  "id": "M04",
+  "categories": [
+    "Audio",
+    "Video",
+    "Storage",
+    "Power"
+  ],
+  "price_filters": [
+    60,
+    100,
+    160
+  ],
+  "products": [
+    {
+      "id": "ST241",
+      "sku": "RN-241S",
+      "name": "Orion Core Storage Device",
+      "category": "Storage",
+      "price": 144,
+      "rating": 4.7,
+      "stock": 6,
+      "delivery": "1 business day",
+      "compatibility": "USB-C",
+      "spec": "1TB NVMe",
+      "warranty": "2 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "VI241",
+      "sku": "RN-241V",
+      "name": "Orion Core Video Device",
+      "category": "Video",
+      "price": 121,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "2 business days",
+      "compatibility": "Tripod mount",
+      "spec": "4K",
+      "warranty": "2 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Silver",
+        "Black"
+      ]
+    },
+    {
+      "id": "ST242",
+      "sku": "RN-242S",
+      "name": "Lumen Flow Storage Device",
+      "category": "Storage",
+      "price": 137,
+      "rating": 4.6,
+      "stock": 5,
+      "delivery": "2 business days",
+      "compatibility": "Windows/macOS",
+      "spec": "1TB NVMe",
+      "warranty": "3 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "AU241",
+      "sku": "RN-241A",
+      "name": "Orion Peak Audio Device",
+      "category": "Audio",
+      "price": 135,
+      "rating": 4.7,
+      "stock": 5,
+      "delivery": "1 business day",
+      "compatibility": "3.5 mm",
+      "spec": "Closed-back",
+      "warranty": "2 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Navy",
+        "Black"
+      ]
+    },
+    {
+      "id": "PO242",
+      "sku": "RN-242P",
+      "name": "Pioneer Trail Power Adapter",
+      "category": "Power",
+      "price": 79,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "2 business days",
+      "compatibility": "USB-C devices",
+      "spec": "65W GaN",
+      "warranty": "3 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "PO241",
+      "sku": "RN-241P",
+      "name": "Aurora Arc Power Adapter",
+      "category": "Power",
+      "price": 79,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "2 business days",
+      "compatibility": "USB-C devices",
+      "spec": "100W PD",
+      "warranty": "2 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "VI243",
+      "sku": "RN-243V",
+      "name": "Sierra Guard Video Device",
+      "category": "Video",
+      "price": 128,
+      "rating": 4.7,
+      "stock": 5,
+      "delivery": "1 business day",
+      "compatibility": "Tripod mount",
+      "spec": "Low-light",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Silver",
+        "Black"
+      ]
+    },
+    {
+      "id": "AU242",
+      "sku": "RN-242A",
+      "name": "Lumen Vista Audio Device",
+      "category": "Audio",
+      "price": 128,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "2 business days",
+      "compatibility": "Bluetooth",
+      "spec": "Closed-back",
+      "warranty": "3 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Navy",
+        "Black"
+      ]
+    },
+    {
+      "id": "PO240",
+      "sku": "RN-240P",
+      "name": "Flint Travel Power Adapter",
+      "category": "Power",
+      "price": 79,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "2 business days",
+      "compatibility": "Laptop 100W",
+      "spec": "65W GaN",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "AU243",
+      "sku": "RN-243A",
+      "name": "Sierra Wave Audio Device",
+      "category": "Audio",
+      "price": 128,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "2 business days",
+      "compatibility": "3.5 mm",
+      "spec": "ANC",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Navy",
+        "Black"
+      ]
+    },
+    {
+      "id": "AU240",
+      "sku": "RN-240A",
+      "name": "Ember Link Audio Device",
+      "category": "Audio",
+      "price": 128,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "2 business days",
+      "compatibility": "3.5 mm",
+      "spec": "Closed-back",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Navy",
+        "Black"
+      ]
+    },
+    {
+      "id": "VI240",
+      "sku": "RN-240V",
+      "name": "Ember Home Video Device",
+      "category": "Video",
+      "price": 121,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "2 business days",
+      "compatibility": "USB-C",
+      "spec": "Low-light",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Silver",
+        "Black"
+      ]
+    },
+    {
+      "id": "PO243",
+      "sku": "RN-243P",
+      "name": "Quartz Link Power Adapter",
+      "category": "Power",
+      "price": 86,
+      "rating": 4.7,
+      "stock": 5,
+      "delivery": "1 business day",
+      "compatibility": "USB-C devices",
+      "spec": "65W GaN",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "ST243",
+      "sku": "RN-243S",
+      "name": "Sierra Guard Storage Device",
+      "category": "Storage",
+      "price": 137,
+      "rating": 4.6,
+      "stock": 5,
+      "delivery": "2 business days",
+      "compatibility": "USB-C",
+      "spec": "Encrypted",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "VI242",
+      "sku": "RN-242V",
+      "name": "Lumen Flow Video Device",
+      "category": "Video",
+      "price": 121,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "2 business days",
+      "compatibility": "Tripod mount",
+      "spec": "Low-light",
+      "warranty": "3 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Silver",
+        "Black"
+      ]
+    },
+    {
+      "id": "ST240",
+      "sku": "RN-240S",
+      "name": "Ember Home Storage Device",
+      "category": "Storage",
+      "price": 137,
+      "rating": 4.6,
+      "stock": 5,
+      "delivery": "2 business days",
+      "compatibility": "USB-C",
+      "spec": "1TB NVMe",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    }
+  ],
+  "initial_state": {
+    "favorites": [
+      "VI241"
+    ],
+    "cart": {
+      "ST241": 1
+    },
+    "variants": {},
+    "page": "home",
+    "filters": {},
+    "sort": "featured",
+    "search": "",
+    "search_history": [],
+    "checkout_started": false,
+    "events": []
+  }
+}

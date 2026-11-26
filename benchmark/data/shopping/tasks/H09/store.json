@@ -1,0 +1,292 @@
+{
+  "id": "H09",
+  "categories": [
+    "Audio",
+    "Input",
+    "Network",
+    "Storage"
+  ],
+  "price_filters": [
+    60,
+    100,
+    160
+  ],
+  "products": [
+    {
+      "id": "AU492",
+      "sku": "RN-492A",
+      "name": "Cobalt Studio Audio Device",
+      "category": "Audio",
+      "price": 106,
+      "rating": 4.7,
+      "stock": 8,
+      "delivery": "1 business day",
+      "compatibility": "USB-C",
+      "spec": "ANC",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Black",
+        "Navy"
+      ]
+    },
+    {
+      "id": "IN493",
+      "sku": "RN-493I",
+      "name": "Quartz North Input Device",
+      "category": "Input",
+      "price": 76,
+      "rating": 4.6,
+      "stock": 7,
+      "delivery": "2 business days",
+      "compatibility": "Windows/macOS",
+      "spec": "Silent",
+      "warranty": "2 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "White",
+        "Graphite"
+      ]
+    },
+    {
+      "id": "AU491",
+      "sku": "RN-491A",
+      "name": "Willow Secure Audio Device",
+      "category": "Audio",
+      "price": 99,
+      "rating": 4.6,
+      "stock": 7,
+      "delivery": "2 business days",
+      "compatibility": "USB-C",
+      "spec": "ANC",
+      "warranty": "3 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Black",
+        "Navy"
+      ]
+    },
+    {
+      "id": "ST491",
+      "sku": "RN-491S",
+      "name": "Orion Peak Storage Device",
+      "category": "Storage",
+      "price": 128,
+      "rating": 4.6,
+      "stock": 7,
+      "delivery": "2 business days",
+      "compatibility": "USB-C",
+      "spec": "Encrypted",
+      "warranty": "3 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "ST492",
+      "sku": "RN-492S",
+      "name": "Lumen Vista Storage Device",
+      "category": "Storage",
+      "price": 128,
+      "rating": 4.6,
+      "stock": 7,
+      "delivery": "2 business days",
+      "compatibility": "Windows/macOS",
+      "spec": "1TB NVMe",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "IN490",
+      "sku": "RN-490I",
+      "name": "Flint Secure Input Device",
+      "category": "Input",
+      "price": 83,
+      "rating": 4.7,
+      "stock": 8,
+      "delivery": "1 business day",
+      "compatibility": "Windows/macOS",
+      "spec": "Silent",
+      "warranty": "2 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "White",
+        "Graphite"
+      ]
+    },
+    {
+      "id": "NE493",
+      "sku": "RN-493N",
+      "name": "Atlas Bridge Network Device",
+      "category": "Network",
+      "price": 137,
+      "rating": 4.6,
+      "stock": 5,
+      "delivery": "2 business days",
+      "compatibility": "Fiber modem",
+      "spec": "Wi-Fi 6",
+      "warranty": "2 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "NE492",
+      "sku": "RN-492N",
+      "name": "Juniper North Network Device",
+      "category": "Network",
+      "price": 144,
+      "rating": 4.7,
+      "stock": 6,
+      "delivery": "1 business day",
+      "compatibility": "Fiber modem",
+      "spec": "Mesh",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "NE490",
+      "sku": "RN-490N",
+      "name": "Cedar Studio Network Device",
+      "category": "Network",
+      "price": 137,
+      "rating": 4.6,
+      "stock": 5,
+      "delivery": "2 business days",
+      "compatibility": "Cable modem",
+      "spec": "Mesh",
+      "warranty": "2 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "AU490",
+      "sku": "RN-490A",
+      "name": "Nimbus Desk Audio Device",
+      "category": "Audio",
+      "price": 99,
+      "rating": 4.6,
+      "stock": 7,
+      "delivery": "2 business days",
+      "compatibility": "Bluetooth",
+      "spec": "ANC",
+      "warranty": "2 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Black",
+        "Navy"
+      ]
+    },
+    {
+      "id": "AU493",
+      "sku": "RN-493A",
+      "name": "Maple Pro Audio Device",
+      "category": "Audio",
+      "price": 99,
+      "rating": 4.6,
+      "stock": 7,
+      "delivery": "2 business days",
+      "compatibility": "USB-C",
+      "spec": "Multipoint",
+      "warranty": "2 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Black",
+        "Navy"
+      ]
+    },
+    {
+      "id": "ST490",
+      "sku": "RN-490S",
+      "name": "Ember Link Storage Device",
+      "category": "Storage",
+      "price": 135,
+      "rating": 4.7,
+      "stock": 8,
+      "delivery": "1 business day",
+      "compatibility": "Windows/macOS",
+      "spec": "Encrypted",
+      "warranty": "2 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "NE491",
+      "sku": "RN-491N",
+      "name": "Harbor Pro Network Device",
+      "category": "Network",
+      "price": 137,
+      "rating": 4.6,
+      "stock": 5,
+      "delivery": "2 business days",
+      "compatibility": "Fiber modem",
+      "spec": "Mesh",
+      "warranty": "3 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "IN491",
+      "sku": "RN-491I",
+      "name": "Aurora Studio Input Device",
+      "category": "Input",
+      "price": 76,
+      "rating": 4.6,
+      "stock": 7,
+      "delivery": "2 business days",
+      "compatibility": "Universal USB-C",
+      "spec": "Silent",
+      "warranty": "3 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "White",
+        "Graphite"
+      ]
+    },
+    {
+      "id": "IN492",
+      "sku": "RN-492I",
+      "name": "Pioneer Pro Input Device",
+      "category": "Input",
+      "price": 76,
+      "rating": 4.6,
+      "stock": 7,
+      "delivery": "2 business days",
+      "compatibility": "Windows/macOS",
+      "spec": "Bluetooth",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "White",
+        "Graphite"
+      ]
+    },
+    {
+      "id": "ST493",
+      "sku": "RN-493S",
+      "name": "Sierra Wave Storage Device",
+      "category": "Storage",
+      "price": 128,
+      "rating": 4.6,
+      "stock": 7,
+      "delivery": "2 business days",
+      "compatibility": "Windows/macOS",
+      "spec": "Encrypted",
+      "warranty": "2 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    }
+  ],
+  "initial_state": {
+    "favorites": [],
+    "cart": {},
+    "variants": {},
+    "page": "home",
+    "filters": {},
+    "sort": "featured",
+    "search": "",
+    "search_history": [],
+    "checkout_started": false,
+    "events": []
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "id": "JEV-CS-CHR-M02",
+  "instruction": "研究资料应直接保存到已有 Downloads/Research，不逐次询问；PDF 也直接下载。repo.lab.test、docs.lab.test 和 archive.lab.test 可自动下载多个文件；ads.lab.test 和 promo.lab.test 必须阻止批量下载，未知站点设为先询问。 所有设置原位生效；仅使用可见界面的控件和非文本快捷键，不键入新文字；可以复制粘贴已有元素或内容。billing.lab.test 已有弹窗允许规则、所有现存文件和其他下载例外保持不变。",
+  "difficulty": "medium"
+}

@@ -1,0 +1,5 @@
+{
+  "output": "/home/user/Desktop/office/writer-E4/Cleaning_Services_Agreement.docx",
+  "module": "evaluator.py",
+  "expected": "goals.json"
+}

@@ -1,0 +1,5 @@
+{
+  "output": "/home/user/Desktop/office/impress-E4/Fabrikam_Capabilities_Contoso.pptx",
+  "module": "evaluator.py",
+  "expected": "goals.json"
+}

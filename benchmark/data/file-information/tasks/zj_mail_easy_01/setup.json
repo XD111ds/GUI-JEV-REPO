@@ -1,0 +1,78 @@
+{
+  "task_id": "zj_mail_easy_01",
+  "kind": "mail",
+  "folders": [
+    "Inbox",
+    "Trash",
+    "Unsent Messages"
+  ],
+  "messages": [
+    {
+      "key": "message-001",
+      "asset": "assets/message-001.eml",
+      "subject": "Receipt - taxi",
+      "initial_folder": "Inbox",
+      "initial_read": false,
+      "initial_starred": false,
+      "initial_tags": []
+    },
+    {
+      "key": "message-002",
+      "asset": "assets/message-002.eml",
+      "subject": "Receipt - hotel",
+      "initial_folder": "Inbox",
+      "initial_read": false,
+      "initial_starred": false,
+      "initial_tags": []
+    },
+    {
+      "key": "message-003",
+      "asset": "assets/message-003.eml",
+      "subject": "Action - approve budget",
+      "initial_folder": "Inbox",
+      "initial_read": false,
+      "initial_starred": false,
+      "initial_tags": []
+    },
+    {
+      "key": "message-004",
+      "asset": "assets/message-004.eml",
+      "subject": "Action - confirm dates",
+      "initial_folder": "Inbox",
+      "initial_read": false,
+      "initial_starred": false,
+      "initial_tags": []
+    },
+    {
+      "key": "message-005",
+      "asset": "assets/message-005.eml",
+      "subject": "Already reviewed",
+      "initial_folder": "Inbox",
+      "initial_read": true,
+      "initial_starred": false,
+      "initial_tags": []
+    }
+  ],
+  "assets": {
+    "assets/message-001.eml": {
+      "sha256": "cffd8b4c98ece131ea84db91fe65724bb82f87e11fdb9ca6d1ebc26cb4f1a2e9",
+      "bytes": 465
+    },
+    "assets/message-002.eml": {
+      "sha256": "103e6adbe86ea0afad437dff64e63939273bfd66e236199bdb8c82ee6203742b",
+      "bytes": 467
+    },
+    "assets/message-003.eml": {
+      "sha256": "2c75dbeb4d4190aae08adc3687a599c2353f570bbc857865ef3e05a86c859dfa",
+      "bytes": 483
+    },
+    "assets/message-004.eml": {
+      "sha256": "880f7884e1f1bf8fc4df7fd7b3ebd751a21525c1e42c588c653695472410e16f",
+      "bytes": 481
+    },
+    "assets/message-005.eml": {
+      "sha256": "591ba983cc519cac3b43104855228268d93dffd725bd65e391b86b9b7b7315b4",
+      "bytes": 469
+    }
+  }
+}

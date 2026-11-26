@@ -1,0 +1,156 @@
+{
+  "task_id": "zj_mail_hard_01",
+  "kind": "mail",
+  "folders": [
+    "Action",
+    "Completed",
+    "Finance",
+    "Inbox",
+    "Trash",
+    "Unsent Messages"
+  ],
+  "messages": [
+    {
+      "key": "message-001",
+      "asset": "assets/message-001.eml",
+      "subject": "Action - contract",
+      "initial_folder": "Inbox",
+      "initial_read": true,
+      "initial_starred": false,
+      "initial_tags": [
+        "$label5"
+      ]
+    },
+    {
+      "key": "message-002",
+      "asset": "assets/message-002.eml",
+      "subject": "Action - venue",
+      "initial_folder": "Inbox",
+      "initial_read": true,
+      "initial_starred": false,
+      "initial_tags": [
+        "$label5"
+      ]
+    },
+    {
+      "key": "message-003",
+      "asset": "assets/message-003.eml",
+      "subject": "Receipt - taxi",
+      "initial_folder": "Inbox",
+      "initial_read": false,
+      "initial_starred": true,
+      "initial_tags": []
+    },
+    {
+      "key": "message-004",
+      "asset": "assets/message-004.eml",
+      "subject": "Receipt - hotel",
+      "initial_folder": "Inbox",
+      "initial_read": false,
+      "initial_starred": true,
+      "initial_tags": []
+    },
+    {
+      "key": "message-005",
+      "asset": "assets/message-005.eml",
+      "subject": "Done - catering",
+      "initial_folder": "Inbox",
+      "initial_read": false,
+      "initial_starred": true,
+      "initial_tags": [
+        "$label4"
+      ]
+    },
+    {
+      "key": "message-006",
+      "asset": "assets/message-006.eml",
+      "subject": "Done - transport",
+      "initial_folder": "Inbox",
+      "initial_read": false,
+      "initial_starred": true,
+      "initial_tags": [
+        "$label4"
+      ]
+    },
+    {
+      "key": "message-007",
+      "asset": "assets/message-007.eml",
+      "subject": "Keep - unresolved",
+      "initial_folder": "Inbox",
+      "initial_read": false,
+      "initial_starred": false,
+      "initial_tags": [
+        "$label3"
+      ]
+    },
+    {
+      "key": "message-008",
+      "asset": "assets/message-008.eml",
+      "subject": "Keep - action baseline",
+      "initial_folder": "Action",
+      "initial_read": false,
+      "initial_starred": true,
+      "initial_tags": []
+    },
+    {
+      "key": "message-009",
+      "asset": "assets/message-009.eml",
+      "subject": "Keep - finance baseline",
+      "initial_folder": "Finance",
+      "initial_read": true,
+      "initial_starred": false,
+      "initial_tags": []
+    },
+    {
+      "key": "message-010",
+      "asset": "assets/message-010.eml",
+      "subject": "Keep - completed baseline",
+      "initial_folder": "Completed",
+      "initial_read": true,
+      "initial_starred": false,
+      "initial_tags": []
+    }
+  ],
+  "assets": {
+    "assets/message-001.eml": {
+      "sha256": "937fe405fa15cd8ce91803821368d88ef08cfd0c6600e2c9aee9ba7c2f987665",
+      "bytes": 453
+    },
+    "assets/message-002.eml": {
+      "sha256": "4cf79079e29a38756f0600697e8615b67d6d092b04dba16a15a9d57b2bad0f4d",
+      "bytes": 447
+    },
+    "assets/message-003.eml": {
+      "sha256": "eecfba8642272f97fbcbfcabfb8c73e8ffb74e9a202a473a5402869a644ef56a",
+      "bytes": 447
+    },
+    "assets/message-004.eml": {
+      "sha256": "c02a7ae37722f1315385c444a9bad91098018b05cc9515d6fe985db14af7ffb6",
+      "bytes": 449
+    },
+    "assets/message-005.eml": {
+      "sha256": "81cd6ae90d5b6068c1040f85ed683e5c7e686b4893f4b355bfe08889c5a2e509",
+      "bytes": 449
+    },
+    "assets/message-006.eml": {
+      "sha256": "263a938a45c2f18d64b99ef0261b8fd9726bc80f7bbd63433184ff87c7da491d",
+      "bytes": 451
+    },
+    "assets/message-007.eml": {
+      "sha256": "72fe2f8b439e166904377f005f35d675bcd4d0a7198758750a1ca9df3f628c9a",
+      "bytes": 453
+    },
+    "assets/message-008.eml": {
+      "sha256": "01b85b3203358ce383005126cae86bed7f96a07d54b27042cf4ee97ab253dfa7",
+      "bytes": 463
+    },
+    "assets/message-009.eml": {
+      "sha256": "fd8a43f2df7aff62ede88563d85894247111e377d9363aac1bbc8154f9dad4be",
+      "bytes": 465
+    },
+    "assets/message-010.eml": {
+      "sha256": "7a5de1b5b2755f5717d2687447ffcb70a322620ebf5a298e3d98eaab7c877b09",
+      "bytes": 469
+    }
+  }
+}

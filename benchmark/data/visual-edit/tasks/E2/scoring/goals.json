@@ -1,0 +1,23 @@
+{
+  "frames": 300,
+  "segments": [
+    [
+      "shot01.mp4",
+      0,
+      89
+    ],
+    [
+      "shot02.mp4",
+      0,
+      119
+    ],
+    [
+      "shot03.mp4",
+      0,
+      89
+    ]
+  ],
+  "pixel_mae_max": 8,
+  "project_export_mae_max": 3,
+  "scorer_version": "shotcut-direction-1.0.1"
+}

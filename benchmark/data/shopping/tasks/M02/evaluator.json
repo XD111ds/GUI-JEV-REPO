@@ -1,0 +1,46 @@
+{
+  "verification_mode": "exact",
+  "expected": {
+    "favorites": [],
+    "cart": {
+      "VI222": 1,
+      "AU220": 1,
+      "WO222": 1
+    },
+    "variants": {},
+    "page": "cart",
+    "checkout_started": false,
+    "budget": 285,
+    "required_search_terms": [
+      "Video",
+      "Audio",
+      "Workspace"
+    ]
+  },
+  "selection_rules": [
+    {
+      "category": "Video",
+      "min_rating": 4.5,
+      "min_stock": 1,
+      "max_delivery_days": 2,
+      "compatibility": "USB-C",
+      "spec": "Low-light"
+    },
+    {
+      "category": "Audio",
+      "min_rating": 4.5,
+      "min_stock": 1,
+      "max_delivery_days": 2,
+      "compatibility": "Bluetooth",
+      "spec": "Conference speaker"
+    },
+    {
+      "category": "Workspace",
+      "min_rating": 4.5,
+      "min_stock": 1,
+      "max_delivery_days": 2,
+      "compatibility": "Standard desk",
+      "spec": "Flicker-free"
+    }
+  ]
+}

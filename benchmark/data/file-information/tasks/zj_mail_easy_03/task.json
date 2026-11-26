@@ -1,0 +1,5 @@
+{
+  "id": "zj_mail_easy_03",
+  "instruction": "Apply the existing Work tag to Memo - project scope and Memo - staffing. Leave Notice - building access with its existing Important tag and leave Personal - lunch untagged. Work only in Thunderbird's Local Folders using GUI controls, without entering text. All destination folders and standard tags already exist. Preserve every message's sender, subject, date and body, and do not send email. Unless explicitly requested, leave each message's folder, read status, star and tags unchanged. Automatic marking-as-read on selection is disabled.",
+  "difficulty": "easy"
+}

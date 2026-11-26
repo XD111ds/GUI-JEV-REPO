@@ -1,0 +1,2 @@
+Exchange releases and protect the distributed version: Obsolete-Draft.txt
+Original task-owned content; preserve this file.

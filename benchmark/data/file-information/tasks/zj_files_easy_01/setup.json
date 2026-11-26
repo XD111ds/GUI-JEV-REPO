@@ -1,0 +1,95 @@
+{
+  "task_id": "zj_files_easy_01",
+  "kind": "files",
+  "root_relative": "Documents/Workspace",
+  "initial_view": ".",
+  "directories": [
+    "Inbox",
+    "Invoices",
+    "Photos"
+  ],
+  "files": [
+    {
+      "key": "file-001",
+      "asset": "assets/file-001.pdf",
+      "initial": "Inbox/April-Invoice.pdf",
+      "initial_trash": false
+    },
+    {
+      "key": "file-002",
+      "asset": "assets/file-002.pdf",
+      "initial": "Inbox/May-Invoice.pdf",
+      "initial_trash": false
+    },
+    {
+      "key": "file-003",
+      "asset": "assets/file-003.png",
+      "initial": "Inbox/Front-Photo.png",
+      "initial_trash": false
+    },
+    {
+      "key": "file-004",
+      "asset": "assets/file-004.png",
+      "initial": "Inbox/Side-Photo.png",
+      "initial_trash": false
+    },
+    {
+      "key": "file-005",
+      "asset": "assets/file-005.png",
+      "initial": "Inbox/DUPLICATE-Front-Photo.png",
+      "initial_trash": false
+    },
+    {
+      "key": "file-006",
+      "asset": "assets/file-006.txt",
+      "initial": "Inbox/KEEP-Notes.txt",
+      "initial_trash": false
+    },
+    {
+      "key": "file-007",
+      "asset": "assets/file-007.pdf",
+      "initial": "Invoices/Archived-Invoice.pdf",
+      "initial_trash": false
+    },
+    {
+      "key": "file-008",
+      "asset": "assets/file-008.png",
+      "initial": "Photos/Cover.png",
+      "initial_trash": false
+    }
+  ],
+  "assets": {
+    "assets/file-001.pdf": {
+      "sha256": "63eaa84982f87f449e79cdeb75f5752c1b81566ab0a5af283f94b85c30a70989",
+      "bytes": 709
+    },
+    "assets/file-002.pdf": {
+      "sha256": "0d3202bcbe5b742de1b1182b4dbb0076ca5ab29369f5009d5555d2e26fd553b8",
+      "bytes": 707
+    },
+    "assets/file-003.png": {
+      "sha256": "7c2f4da761385d7abd62ca81cf00d0a0aadce0ae815d446679eb686f5a255d88",
+      "bytes": 779
+    },
+    "assets/file-004.png": {
+      "sha256": "0b8c7ecda58d3ffbb6f851ab1420a6dee5f3a7ebddc45a451ceaac1d9dad7c64",
+      "bytes": 788
+    },
+    "assets/file-005.png": {
+      "sha256": "7c2f4da761385d7abd62ca81cf00d0a0aadce0ae815d446679eb686f5a255d88",
+      "bytes": 779
+    },
+    "assets/file-006.txt": {
+      "sha256": "2b398914cb948b20efb2d24cb4c442de82bbb112eb84a14724d7b7e7e468d71c",
+      "bytes": 89
+    },
+    "assets/file-007.pdf": {
+      "sha256": "4dca9389078ccab7a8699a30ac2b07a0f4d2d832d3deb2f10b50df25aaa46682",
+      "bytes": 712
+    },
+    "assets/file-008.png": {
+      "sha256": "7c2f4da761385d7abd62ca81cf00d0a0aadce0ae815d446679eb686f5a255d88",
+      "bytes": 779
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "final_directories": [
+    "Compliance",
+    "Compliance/Design",
+    "Compliance/Finance",
+    "Compliance/Internal",
+    "Delivery",
+    "Delivery/Guides",
+    "Media",
+    "Media/Approved",
+    "Records",
+    "Records/Receipts"
+  ],
+  "files": {
+    "file-001": {
+      "final": [
+        "Compliance.zip"
+      ],
+      "trash": false
+    },
+    "file-002": {
+      "final": [
+        "Records/Receipts/April-Invoice.pdf"
+      ],
+      "trash": false
+    },
+    "file-003": {
+      "final": [
+        "Records/Receipts/May-Invoice.pdf"
+      ],
+      "trash": false
+    },
+    "file-004": {
+      "final": [
+        "Media/Approved/Front.png"
+      ],
+      "trash": false
+    },
+    "file-005": {
+      "final": [
+        "Media/Approved/Side.png"
+      ],
+      "trash": false
+    },
+    "file-006": {
+      "final": [
+        "Delivery/Guides/Guide.txt"
+      ],
+      "trash": false
+    },
+    "file-007": {
+      "final": [
+        "Compliance/Internal/KEEP-Audit.txt"
+      ],
+      "trash": false
+    },
+    "file-008": {
+      "final": [
+        "Records/Receipts/KEEP-Opening.pdf"
+      ],
+      "trash": false
+    },
+    "file-009": {
+      "final": [
+        "Media/Approved/KEEP-Cover.png"
+      ],
+      "trash": false
+    },
+    "file-010": {
+      "final": [
+        "Delivery/Guides/KEEP-Index.txt"
+      ],
+      "trash": false
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "purpose": "task",
+  "instruction": "Move every card in the Inbox list that has the Approved label to the Ready list. Leave all other cards exactly where they are.",
+  "operator": "blake",
+  "applications": {
+    "planka": {
+      "cards": [
+        {"key": "t-vendor-onboarding", "name": "Vendor onboarding pack", "list": "Inbox", "members": [], "labels": ["Approved"]},
+        {"key": "t-expense-policy", "name": "Expense policy refresh", "list": "Inbox", "members": [], "labels": ["Approved"]},
+        {"key": "t-access-audit", "name": "Quarterly access audit", "list": "Inbox", "members": [], "labels": ["Approved"]},
+        {"key": "d-review-roadmap", "name": "Roadmap draft review", "list": "Inbox", "members": [], "labels": ["Review"]},
+        {"key": "d-review-budget", "name": "Budget assumptions review", "list": "Inbox", "members": [], "labels": ["Review"]},
+        {"key": "d-plain-backlog", "name": "Backlog grooming notes", "list": "Inbox", "members": [], "labels": []},
+        {"key": "d-plain-retro", "name": "Retro action items", "list": "Inbox", "members": [], "labels": []},
+        {"key": "d-ready-training", "name": "Security training rollout", "list": "Ready", "members": [], "labels": []}
+      ]
+    }
+  },
+  "initial": [
+    {"app": "planka", "ref": "t-vendor-onboarding", "field": "list", "op": "eq", "value": "Inbox"},
+    {"app": "planka", "ref": "t-expense-policy", "field": "list", "op": "eq", "value": "Inbox"},
+    {"app": "planka", "ref": "t-access-audit", "field": "list", "op": "eq", "value": "Inbox"},
+    {"app": "planka", "ref": "t-vendor-onboarding", "field": "labels", "op": "contains", "value": "Approved"},
+    {"app": "planka", "ref": "t-expense-policy", "field": "labels", "op": "contains", "value": "Approved"},
+    {"app": "planka", "ref": "t-access-audit", "field": "labels", "op": "contains", "value": "Approved"},
+    {"app": "planka", "ref": "d-review-roadmap", "field": "labels", "op": "not_contains", "value": "Approved"},
+    {"app": "planka", "ref": "d-review-budget", "field": "labels", "op": "not_contains", "value": "Approved"},
+    {"app": "planka", "ref": "d-plain-backlog", "field": "labels", "op": "eq", "value": []},
+    {"app": "planka", "ref": "d-plain-retro", "field": "labels", "op": "eq", "value": []},
+    {"app": "planka", "ref": "d-ready-training", "field": "list", "op": "eq", "value": "Ready"}
+  ],
+  "goals": [
+    {"app": "planka", "ref": "t-vendor-onboarding", "field": "list", "op": "eq", "value": "Ready"},
+    {"app": "planka", "ref": "t-expense-policy", "field": "list", "op": "eq", "value": "Ready"},
+    {"app": "planka", "ref": "t-access-audit", "field": "list", "op": "eq", "value": "Ready"},
+    {"app": "planka", "ref": "t-vendor-onboarding", "field": "labels", "op": "eq", "value": ["Approved"]},
+    {"app": "planka", "ref": "t-expense-policy", "field": "labels", "op": "eq", "value": ["Approved"]},
+    {"app": "planka", "ref": "t-access-audit", "field": "labels", "op": "eq", "value": ["Approved"]},
+    {"app": "planka", "ref": "d-review-roadmap", "field": "list", "op": "eq", "value": "Inbox"},
+    {"app": "planka", "ref": "d-review-budget", "field": "list", "op": "eq", "value": "Inbox"},
+    {"app": "planka", "ref": "d-plain-backlog", "field": "list", "op": "eq", "value": "Inbox"},
+    {"app": "planka", "ref": "d-plain-retro", "field": "list", "op": "eq", "value": "Inbox"},
+    {"app": "planka", "ref": "d-ready-training", "field": "list", "op": "eq", "value": "Ready"},
+    {"app": "planka", "ref": "d-ready-training", "field": "labels", "op": "eq", "value": []}
+  ]
+}

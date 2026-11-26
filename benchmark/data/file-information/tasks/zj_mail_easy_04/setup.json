@@ -1,0 +1,66 @@
+{
+  "task_id": "zj_mail_easy_04",
+  "kind": "mail",
+  "folders": [
+    "Inbox",
+    "Resolved",
+    "Trash",
+    "Unsent Messages"
+  ],
+  "messages": [
+    {
+      "key": "message-001",
+      "asset": "assets/message-001.eml",
+      "subject": "Resolved - catering",
+      "initial_folder": "Inbox",
+      "initial_read": true,
+      "initial_starred": false,
+      "initial_tags": []
+    },
+    {
+      "key": "message-002",
+      "asset": "assets/message-002.eml",
+      "subject": "Resolved - transport",
+      "initial_folder": "Inbox",
+      "initial_read": false,
+      "initial_starred": true,
+      "initial_tags": []
+    },
+    {
+      "key": "message-003",
+      "asset": "assets/message-003.eml",
+      "subject": "Pending - venue",
+      "initial_folder": "Inbox",
+      "initial_read": false,
+      "initial_starred": false,
+      "initial_tags": []
+    },
+    {
+      "key": "message-004",
+      "asset": "assets/message-004.eml",
+      "subject": "Resolved - registration",
+      "initial_folder": "Resolved",
+      "initial_read": true,
+      "initial_starred": false,
+      "initial_tags": []
+    }
+  ],
+  "assets": {
+    "assets/message-001.eml": {
+      "sha256": "55b0e981dafa47e336d271338018937d782b6c9c6aa1ab10ef3015fd175d6706",
+      "bytes": 453
+    },
+    "assets/message-002.eml": {
+      "sha256": "a3efad8ad1300990d15e6b8b38a2ee48b395957c1f9d7078f4342b135e56c6d6",
+      "bytes": 455
+    },
+    "assets/message-003.eml": {
+      "sha256": "69d50cfc3f50aaa1e5a02759c0ec2f00b4c6d9f64f6198b3570d00f7e8d7d400",
+      "bytes": 445
+    },
+    "assets/message-004.eml": {
+      "sha256": "6dfce48ac6b5441d4ec7282f8a2838a9aa339d729a863b754c16cab674582408",
+      "bytes": 461
+    }
+  }
+}

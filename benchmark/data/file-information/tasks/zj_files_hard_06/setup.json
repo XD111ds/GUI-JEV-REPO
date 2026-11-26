@@ -1,0 +1,127 @@
+{
+  "task_id": "zj_files_hard_06",
+  "kind": "files",
+  "root_relative": "Documents/Workspace",
+  "initial_view": ".",
+  "directories": [
+    "Delivery",
+    "Library",
+    "Library/Docs",
+    "Library/Images",
+    "Recovery"
+  ],
+  "files": [
+    {
+      "key": "file-001",
+      "asset": "assets/file-001.zip",
+      "initial": "Manuals.zip",
+      "initial_trash": false
+    },
+    {
+      "key": "file-002",
+      "asset": "assets/file-002.txt",
+      "initial": null,
+      "initial_trash": false
+    },
+    {
+      "key": "file-003",
+      "asset": "assets/file-003.txt",
+      "initial": null,
+      "initial_trash": false
+    },
+    {
+      "key": "file-004",
+      "asset": "assets/file-004.zip",
+      "initial": "Media.zip",
+      "initial_trash": false
+    },
+    {
+      "key": "file-005",
+      "asset": "assets/file-005.png",
+      "initial": null,
+      "initial_trash": false
+    },
+    {
+      "key": "file-006",
+      "asset": "assets/file-006.png",
+      "initial": null,
+      "initial_trash": false
+    },
+    {
+      "key": "file-007",
+      "asset": "assets/file-007.txt",
+      "initial": "Library/Docs/Setup.txt",
+      "initial_trash": false
+    },
+    {
+      "key": "file-008",
+      "asset": "assets/file-008.png",
+      "initial": "Library/Images/Front.png",
+      "initial_trash": false
+    },
+    {
+      "key": "file-009",
+      "asset": "assets/file-009.txt",
+      "initial": "Recovery/License.txt",
+      "initial_trash": true
+    },
+    {
+      "key": "file-010",
+      "asset": "assets/file-010.txt",
+      "initial": "Library/Docs/KEEP-Index.txt",
+      "initial_trash": false
+    },
+    {
+      "key": "file-011",
+      "asset": "assets/file-011.txt",
+      "initial": "Delivery/KEEP-Contact.txt",
+      "initial_trash": false
+    }
+  ],
+  "assets": {
+    "assets/file-001.zip": {
+      "sha256": "febee03e8f4fb804888d1ffde7d83ead86865234a7517824bccb910aba5ac4ca",
+      "bytes": 311
+    },
+    "assets/file-002.txt": {
+      "sha256": "c7e942da52b97a11f2bd2c3f69135c24f6005d2f3a387037b2e58d7654d0e14b",
+      "bytes": 36
+    },
+    "assets/file-003.txt": {
+      "sha256": "da4292c76b356824fb75a49b278a0b34758dcbdf9482c723a32694b9a7990b81",
+      "bytes": 35
+    },
+    "assets/file-004.zip": {
+      "sha256": "3ce25a5b7473928a1a74e6addc5071c2771fde4b69a18d2fd1fa95dd33a616b6",
+      "bytes": 1799
+    },
+    "assets/file-005.png": {
+      "sha256": "7c2f4da761385d7abd62ca81cf00d0a0aadce0ae815d446679eb686f5a255d88",
+      "bytes": 779
+    },
+    "assets/file-006.png": {
+      "sha256": "0b8c7ecda58d3ffbb6f851ab1420a6dee5f3a7ebddc45a451ceaac1d9dad7c64",
+      "bytes": 788
+    },
+    "assets/file-007.txt": {
+      "sha256": "4ea6629142206214f89a4285cebf551f49e2b41c7594134ff2ec60911b1e2a30",
+      "bytes": 84
+    },
+    "assets/file-008.png": {
+      "sha256": "0b8c7ecda58d3ffbb6f851ab1420a6dee5f3a7ebddc45a451ceaac1d9dad7c64",
+      "bytes": 788
+    },
+    "assets/file-009.txt": {
+      "sha256": "82837462ad93dd340e6199539bb75eadb5a17f75ab02f8a266933fc77a1456b3",
+      "bytes": 108
+    },
+    "assets/file-010.txt": {
+      "sha256": "d21ff3d2351dc7c19e065d14dc46122db08b6d3de104ca79af6110c40f0071c8",
+      "bytes": 111
+    },
+    "assets/file-011.txt": {
+      "sha256": "65edf30fdc7c2751e1d216921c06cd3c878f7421edfa1f3c8a3bf9dfa67c8c50",
+      "bytes": 113
+    }
+  }
+}

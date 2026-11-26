@@ -1,0 +1,569 @@
+{
+ "sheets": [
+  "Survey",
+  "Notes"
+ ],
+ "blocks": [
+  {
+   "question": "Q1. How satisfied are you with your job overall?",
+   "title_row": 1,
+   "header_row": 2,
+   "first": 3,
+   "last": 6,
+   "end_row": 20,
+   "options": [
+    "Very satisfied",
+    "Satisfied",
+    "Neutral",
+    "Dissatisfied"
+   ],
+   "counts": [
+    58,
+    108,
+    28,
+    18
+   ]
+  },
+  {
+   "question": "Q2. How often do you work from home?",
+   "title_row": 21,
+   "header_row": 22,
+   "first": 23,
+   "last": 26,
+   "end_row": 40,
+   "options": [
+    "Never",
+    "1 day a week",
+    "2-3 days a week",
+    "4-5 days a week"
+   ],
+   "counts": [
+    87,
+    12,
+    33,
+    80
+   ]
+  },
+  {
+   "question": "Q3. Is your workload manageable?",
+   "title_row": 41,
+   "header_row": 42,
+   "first": 43,
+   "last": 46,
+   "end_row": 60,
+   "options": [
+    "Always",
+    "Usually",
+    "Sometimes",
+    "Rarely"
+   ],
+   "counts": [
+    10,
+    53,
+    93,
+    56
+   ]
+  },
+  {
+   "question": "Q4. How would you rate communication from management?",
+   "title_row": 61,
+   "header_row": 62,
+   "first": 63,
+   "last": 66,
+   "end_row": 80,
+   "options": [
+    "Excellent",
+    "Good",
+    "Fair",
+    "Poor"
+   ],
+   "counts": [
+    6,
+    98,
+    67,
+    41
+   ]
+  },
+  {
+   "question": "Q5. Do you have the tools you need to do your job?",
+   "title_row": 81,
+   "header_row": 82,
+   "first": 83,
+   "last": 85,
+   "end_row": 100,
+   "options": [
+    "Yes",
+    "Partly",
+    "No"
+   ],
+   "counts": [
+    143,
+    12,
+    57
+   ]
+  },
+  {
+   "question": "Q6. How likely are you to recommend us as an employer?",
+   "title_row": 101,
+   "header_row": 102,
+   "first": 103,
+   "last": 106,
+   "end_row": 120,
+   "options": [
+    "Very likely",
+    "Likely",
+    "Unlikely",
+    "Very unlikely"
+   ],
+   "counts": [
+    23,
+    140,
+    19,
+    30
+   ]
+  }
+ ],
+ "values": {
+  "Survey": [
+   [
+    "Q1. How satisfied are you with your job overall?",
+    null
+   ],
+   [
+    "Answer",
+    "Responses"
+   ],
+   [
+    "Very satisfied",
+    58
+   ],
+   [
+    "Satisfied",
+    108
+   ],
+   [
+    "Neutral",
+    28
+   ],
+   [
+    "Dissatisfied",
+    18
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    "Q2. How often do you work from home?",
+    null
+   ],
+   [
+    "Answer",
+    "Responses"
+   ],
+   [
+    "Never",
+    87
+   ],
+   [
+    "1 day a week",
+    12
+   ],
+   [
+    "2-3 days a week",
+    33
+   ],
+   [
+    "4-5 days a week",
+    80
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    "Q3. Is your workload manageable?",
+    null
+   ],
+   [
+    "Answer",
+    "Responses"
+   ],
+   [
+    "Always",
+    10
+   ],
+   [
+    "Usually",
+    53
+   ],
+   [
+    "Sometimes",
+    93
+   ],
+   [
+    "Rarely",
+    56
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    "Q4. How would you rate communication from management?",
+    null
+   ],
+   [
+    "Answer",
+    "Responses"
+   ],
+   [
+    "Excellent",
+    6
+   ],
+   [
+    "Good",
+    98
+   ],
+   [
+    "Fair",
+    67
+   ],
+   [
+    "Poor",
+    41
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    "Q5. Do you have the tools you need to do your job?",
+    null
+   ],
+   [
+    "Answer",
+    "Responses"
+   ],
+   [
+    "Yes",
+    143
+   ],
+   [
+    "Partly",
+    12
+   ],
+   [
+    "No",
+    57
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    null,
+    null
+   ],
+   [
+    "Q6. How likely are you to recommend us as an employer?",
+    null
+   ],
+   [
+    "Answer",
+    "Responses"
+   ],
+   [
+    "Very likely",
+    23
+   ],
+   [
+    "Likely",
+    140
+   ],
+   [
+    "Unlikely",
+    19
+   ],
+   [
+    "Very unlikely",
+    30
+   ]
+  ],
+  "Notes": [
+   [
+    "Annual staff survey 2026 - results summary"
+   ],
+   [
+    "Responses: 212 employees, collected 5-19 October 2026."
+   ],
+   [
+    "Survey sheet: one block per question; Responses = number of employees."
+   ],
+   [
+    "Do not edit the Notes sheet or the survey numbers."
+   ]
+  ]
+ },
+ "input_sha256": "ef69f925a626a1668be4e91aa95f4de28b376f26d54c5149c80f7f7851a7b530"
+}

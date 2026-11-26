@@ -1,0 +1,1592 @@
+{
+  "expected": {
+    "targets": {
+      "thunderbird": {
+        "mail.identity.id1.use_custom_prefs": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id1.request_return_receipt_on": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server1.mdn_report_enabled": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.identity.id5.use_custom_prefs": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id5.request_return_receipt_on": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server5.mdn_report_enabled": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.identity.id6.use_custom_prefs": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id6.request_return_receipt_on": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.server.server6.mdn_report_enabled": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.server.server6.mdn_not_in_to_cc": {
+          "operator": "equal",
+          "value": 2
+        },
+        "mail.server.server6.mdn_outside_domain": {
+          "operator": "equal",
+          "value": 2
+        },
+        "mail.server.server6.mdn_other": {
+          "operator": "equal",
+          "value": 2
+        }
+      }
+    },
+    "protected": {
+      "thunderbird": {
+        "mailnews.message_display.disable_remote_image": {
+          "operator": "equal",
+          "value": true
+        },
+        "permission:image:https://assets.lab.test": {
+          "operator": "equal",
+          "value": 1
+        },
+        "mail.server.server1.ageLimit": {
+          "operator": "equal",
+          "value": 30
+        },
+        "mail.server.server1.applyToFlaggedMessages": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server1.cleanupBodies": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server1.daysToKeepBodies": {
+          "operator": "equal",
+          "value": 30
+        },
+        "mail.server.server1.daysToKeepHdrs": {
+          "operator": "equal",
+          "value": 30
+        },
+        "mail.server.server1.downloadByDate": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server1.downloadUnreadOnly": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server1.numHdrsToKeep": {
+          "operator": "equal",
+          "value": 2000
+        },
+        "mail.identity.id1.doCc": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.identity.id1.doBcc": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.identity.id1.is_gnupg_key_id": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id1.fcc_folder_picker_mode": {
+          "operator": "equal",
+          "value": "0"
+        },
+        "mail.identity.id1.drafts_folder_picker_mode": {
+          "operator": "equal",
+          "value": "0"
+        },
+        "mail.identity.id1.tmpl_folder_picker_mode": {
+          "operator": "equal",
+          "value": "0"
+        },
+        "mail.identity.id1.compose_html": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id1.auto_quote": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id1.reply_on_top": {
+          "operator": "equal",
+          "value": 0
+        },
+        "mail.identity.id1.sig_on_reply": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id1.sig_on_fwd": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.identity.id1.fcc": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id1.archive_enabled": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id1.archive_granularity": {
+          "operator": "equal",
+          "value": 1
+        },
+        "mail.identity.id1.archive_keep_folder_structure": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server1.mdn_not_in_to_cc": {
+          "operator": "equal",
+          "value": 1
+        },
+        "mail.server.server1.mdn_outside_domain": {
+          "operator": "equal",
+          "value": 1
+        },
+        "mail.server.server1.mdn_other": {
+          "operator": "equal",
+          "value": 1
+        },
+        "mail.server.server1.empty_trash_on_exit": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server1.cleanup_inbox_on_exit": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server1.delete_model": {
+          "operator": "equal",
+          "value": 1
+        },
+        "mail.server.server1.offline_download": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.server.server1.login_at_startup": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server1.check_new_mail": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.identity.id1.fcc_folder": {
+          "operator": "equal",
+          "value": "imap://Support@127.0.0.1/Sent"
+        },
+        "mail.identity.id1.draft_folder": {
+          "operator": "equal",
+          "value": "imap://Support@127.0.0.1/Drafts"
+        },
+        "mail.identity.id1.stationery_folder": {
+          "operator": "equal",
+          "value": "imap://Support@127.0.0.1/Templates"
+        },
+        "mail.identity.id1.archive_folder": {
+          "operator": "equal",
+          "value": "imap://Support@127.0.0.1/Archives"
+        },
+        "mail.server.server1.trash_folder_name": {
+          "operator": "equal",
+          "value": "Trash"
+        },
+        "folder-offline:Support/Inbox": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Support/Sent": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Support/Drafts": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Support/Templates": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Support/Archives": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Support/Trash": {
+          "operator": "equal",
+          "value": false
+        },
+        "folder-offline:Support/WrongTrash": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Support/Itinerary": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Support/Contracts": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Support/Team": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Support/Team/Current": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Support/Team/History": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Support/News": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Support/Bulk": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Support/Archive": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Support/Archive/Old": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.server.server2.ageLimit": {
+          "operator": "equal",
+          "value": 30
+        },
+        "mail.server.server2.applyToFlaggedMessages": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server2.cleanupBodies": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server2.daysToKeepBodies": {
+          "operator": "equal",
+          "value": 30
+        },
+        "mail.server.server2.daysToKeepHdrs": {
+          "operator": "equal",
+          "value": 30
+        },
+        "mail.server.server2.downloadByDate": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server2.downloadUnreadOnly": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server2.numHdrsToKeep": {
+          "operator": "equal",
+          "value": 2000
+        },
+        "mail.identity.id2.doCc": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.identity.id2.doBcc": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.identity.id2.is_gnupg_key_id": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id2.fcc_folder_picker_mode": {
+          "operator": "equal",
+          "value": "0"
+        },
+        "mail.identity.id2.drafts_folder_picker_mode": {
+          "operator": "equal",
+          "value": "0"
+        },
+        "mail.identity.id2.tmpl_folder_picker_mode": {
+          "operator": "equal",
+          "value": "0"
+        },
+        "mail.identity.id2.compose_html": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id2.auto_quote": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id2.reply_on_top": {
+          "operator": "equal",
+          "value": 0
+        },
+        "mail.identity.id2.sig_on_reply": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id2.sig_on_fwd": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.identity.id2.fcc": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id2.archive_enabled": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id2.archive_granularity": {
+          "operator": "equal",
+          "value": 1
+        },
+        "mail.identity.id2.archive_keep_folder_structure": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.identity.id2.use_custom_prefs": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.identity.id2.request_return_receipt_on": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server2.mdn_report_enabled": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.server.server2.mdn_not_in_to_cc": {
+          "operator": "equal",
+          "value": 2
+        },
+        "mail.server.server2.mdn_outside_domain": {
+          "operator": "equal",
+          "value": 2
+        },
+        "mail.server.server2.mdn_other": {
+          "operator": "equal",
+          "value": 2
+        },
+        "mail.server.server2.empty_trash_on_exit": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server2.cleanup_inbox_on_exit": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server2.delete_model": {
+          "operator": "equal",
+          "value": 1
+        },
+        "mail.server.server2.offline_download": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.server.server2.login_at_startup": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server2.check_new_mail": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.identity.id2.fcc_folder": {
+          "operator": "equal",
+          "value": "imap://Finance@127.0.0.1/Sent"
+        },
+        "mail.identity.id2.draft_folder": {
+          "operator": "equal",
+          "value": "imap://Finance@127.0.0.1/Drafts"
+        },
+        "mail.identity.id2.stationery_folder": {
+          "operator": "equal",
+          "value": "imap://Finance@127.0.0.1/Templates"
+        },
+        "mail.identity.id2.archive_folder": {
+          "operator": "equal",
+          "value": "imap://Finance@127.0.0.1/Archives"
+        },
+        "mail.server.server2.trash_folder_name": {
+          "operator": "equal",
+          "value": "Trash"
+        },
+        "folder-offline:Finance/Inbox": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Finance/Sent": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Finance/Drafts": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Finance/Templates": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Finance/Archives": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Finance/Trash": {
+          "operator": "equal",
+          "value": false
+        },
+        "folder-offline:Finance/WrongTrash": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Finance/Itinerary": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Finance/Contracts": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Finance/Team": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Finance/Team/Current": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Finance/Team/History": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Finance/News": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Finance/Bulk": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Finance/Archive": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Finance/Archive/Old": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.server.server3.ageLimit": {
+          "operator": "equal",
+          "value": 30
+        },
+        "mail.server.server3.applyToFlaggedMessages": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server3.cleanupBodies": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server3.daysToKeepBodies": {
+          "operator": "equal",
+          "value": 30
+        },
+        "mail.server.server3.daysToKeepHdrs": {
+          "operator": "equal",
+          "value": 30
+        },
+        "mail.server.server3.downloadByDate": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server3.downloadUnreadOnly": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server3.numHdrsToKeep": {
+          "operator": "equal",
+          "value": 2000
+        },
+        "mail.identity.id3.doCc": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.identity.id3.doBcc": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.identity.id3.is_gnupg_key_id": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id3.fcc_folder_picker_mode": {
+          "operator": "equal",
+          "value": "0"
+        },
+        "mail.identity.id3.drafts_folder_picker_mode": {
+          "operator": "equal",
+          "value": "0"
+        },
+        "mail.identity.id3.tmpl_folder_picker_mode": {
+          "operator": "equal",
+          "value": "0"
+        },
+        "mail.identity.id3.compose_html": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id3.auto_quote": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id3.reply_on_top": {
+          "operator": "equal",
+          "value": 0
+        },
+        "mail.identity.id3.sig_on_reply": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id3.sig_on_fwd": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.identity.id3.fcc": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id3.archive_enabled": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id3.archive_granularity": {
+          "operator": "equal",
+          "value": 1
+        },
+        "mail.identity.id3.archive_keep_folder_structure": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.identity.id3.use_custom_prefs": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.identity.id3.request_return_receipt_on": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server3.mdn_report_enabled": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.server.server3.mdn_not_in_to_cc": {
+          "operator": "equal",
+          "value": 2
+        },
+        "mail.server.server3.mdn_outside_domain": {
+          "operator": "equal",
+          "value": 2
+        },
+        "mail.server.server3.mdn_other": {
+          "operator": "equal",
+          "value": 2
+        },
+        "mail.server.server3.empty_trash_on_exit": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server3.cleanup_inbox_on_exit": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server3.delete_model": {
+          "operator": "equal",
+          "value": 1
+        },
+        "mail.server.server3.offline_download": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.server.server3.login_at_startup": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server3.check_new_mail": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.identity.id3.fcc_folder": {
+          "operator": "equal",
+          "value": "imap://Project@127.0.0.1/Sent"
+        },
+        "mail.identity.id3.draft_folder": {
+          "operator": "equal",
+          "value": "imap://Project@127.0.0.1/Drafts"
+        },
+        "mail.identity.id3.stationery_folder": {
+          "operator": "equal",
+          "value": "imap://Project@127.0.0.1/Templates"
+        },
+        "mail.identity.id3.archive_folder": {
+          "operator": "equal",
+          "value": "imap://Project@127.0.0.1/Archives"
+        },
+        "mail.server.server3.trash_folder_name": {
+          "operator": "equal",
+          "value": "Trash"
+        },
+        "folder-offline:Project/Inbox": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Project/Sent": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Project/Drafts": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Project/Templates": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Project/Archives": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Project/Trash": {
+          "operator": "equal",
+          "value": false
+        },
+        "folder-offline:Project/WrongTrash": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Project/Itinerary": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Project/Contracts": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Project/Team": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Project/Team/Current": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Project/Team/History": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Project/News": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Project/Bulk": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Project/Archive": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Project/Archive/Old": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.server.server4.ageLimit": {
+          "operator": "equal",
+          "value": 30
+        },
+        "mail.server.server4.applyToFlaggedMessages": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server4.cleanupBodies": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server4.daysToKeepBodies": {
+          "operator": "equal",
+          "value": 30
+        },
+        "mail.server.server4.daysToKeepHdrs": {
+          "operator": "equal",
+          "value": 30
+        },
+        "mail.server.server4.downloadByDate": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server4.downloadUnreadOnly": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server4.numHdrsToKeep": {
+          "operator": "equal",
+          "value": 2000
+        },
+        "mail.identity.id4.doCc": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.identity.id4.doBcc": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.identity.id4.is_gnupg_key_id": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id4.fcc_folder_picker_mode": {
+          "operator": "equal",
+          "value": "0"
+        },
+        "mail.identity.id4.drafts_folder_picker_mode": {
+          "operator": "equal",
+          "value": "0"
+        },
+        "mail.identity.id4.tmpl_folder_picker_mode": {
+          "operator": "equal",
+          "value": "0"
+        },
+        "mail.identity.id4.compose_html": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id4.auto_quote": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id4.reply_on_top": {
+          "operator": "equal",
+          "value": 0
+        },
+        "mail.identity.id4.sig_on_reply": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id4.sig_on_fwd": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.identity.id4.fcc": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id4.archive_enabled": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id4.archive_granularity": {
+          "operator": "equal",
+          "value": 1
+        },
+        "mail.identity.id4.archive_keep_folder_structure": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.identity.id4.use_custom_prefs": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.identity.id4.request_return_receipt_on": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server4.mdn_report_enabled": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.server.server4.mdn_not_in_to_cc": {
+          "operator": "equal",
+          "value": 2
+        },
+        "mail.server.server4.mdn_outside_domain": {
+          "operator": "equal",
+          "value": 2
+        },
+        "mail.server.server4.mdn_other": {
+          "operator": "equal",
+          "value": 2
+        },
+        "mail.server.server4.empty_trash_on_exit": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server4.cleanup_inbox_on_exit": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server4.delete_model": {
+          "operator": "equal",
+          "value": 1
+        },
+        "mail.server.server4.offline_download": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.server.server4.login_at_startup": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server4.check_new_mail": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.identity.id4.fcc_folder": {
+          "operator": "equal",
+          "value": "imap://Review@127.0.0.1/Sent"
+        },
+        "mail.identity.id4.draft_folder": {
+          "operator": "equal",
+          "value": "imap://Review@127.0.0.1/Drafts"
+        },
+        "mail.identity.id4.stationery_folder": {
+          "operator": "equal",
+          "value": "imap://Review@127.0.0.1/Templates"
+        },
+        "mail.identity.id4.archive_folder": {
+          "operator": "equal",
+          "value": "imap://Review@127.0.0.1/Archives"
+        },
+        "mail.server.server4.trash_folder_name": {
+          "operator": "equal",
+          "value": "Trash"
+        },
+        "folder-offline:Review/Inbox": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Review/Sent": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Review/Drafts": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Review/Templates": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Review/Archives": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Review/Trash": {
+          "operator": "equal",
+          "value": false
+        },
+        "folder-offline:Review/WrongTrash": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Review/Itinerary": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Review/Contracts": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Review/Team": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Review/Team/Current": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Review/Team/History": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Review/News": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Review/Bulk": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Review/Archive": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Review/Archive/Old": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.server.server5.ageLimit": {
+          "operator": "equal",
+          "value": 30
+        },
+        "mail.server.server5.applyToFlaggedMessages": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server5.cleanupBodies": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server5.daysToKeepBodies": {
+          "operator": "equal",
+          "value": 30
+        },
+        "mail.server.server5.daysToKeepHdrs": {
+          "operator": "equal",
+          "value": 30
+        },
+        "mail.server.server5.downloadByDate": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server5.downloadUnreadOnly": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server5.numHdrsToKeep": {
+          "operator": "equal",
+          "value": 2000
+        },
+        "mail.identity.id5.doCc": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.identity.id5.doBcc": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.identity.id5.is_gnupg_key_id": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id5.fcc_folder_picker_mode": {
+          "operator": "equal",
+          "value": "0"
+        },
+        "mail.identity.id5.drafts_folder_picker_mode": {
+          "operator": "equal",
+          "value": "0"
+        },
+        "mail.identity.id5.tmpl_folder_picker_mode": {
+          "operator": "equal",
+          "value": "0"
+        },
+        "mail.identity.id5.compose_html": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id5.auto_quote": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id5.reply_on_top": {
+          "operator": "equal",
+          "value": 0
+        },
+        "mail.identity.id5.sig_on_reply": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id5.sig_on_fwd": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.identity.id5.fcc": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id5.archive_enabled": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id5.archive_granularity": {
+          "operator": "equal",
+          "value": 1
+        },
+        "mail.identity.id5.archive_keep_folder_structure": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server5.mdn_not_in_to_cc": {
+          "operator": "equal",
+          "value": 1
+        },
+        "mail.server.server5.mdn_outside_domain": {
+          "operator": "equal",
+          "value": 1
+        },
+        "mail.server.server5.mdn_other": {
+          "operator": "equal",
+          "value": 1
+        },
+        "mail.server.server5.empty_trash_on_exit": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server5.cleanup_inbox_on_exit": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server5.delete_model": {
+          "operator": "equal",
+          "value": 1
+        },
+        "mail.server.server5.offline_download": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.server.server5.login_at_startup": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server5.check_new_mail": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.identity.id5.fcc_folder": {
+          "operator": "equal",
+          "value": "imap://Vendor@127.0.0.1/Sent"
+        },
+        "mail.identity.id5.draft_folder": {
+          "operator": "equal",
+          "value": "imap://Vendor@127.0.0.1/Drafts"
+        },
+        "mail.identity.id5.stationery_folder": {
+          "operator": "equal",
+          "value": "imap://Vendor@127.0.0.1/Templates"
+        },
+        "mail.identity.id5.archive_folder": {
+          "operator": "equal",
+          "value": "imap://Vendor@127.0.0.1/Archives"
+        },
+        "mail.server.server5.trash_folder_name": {
+          "operator": "equal",
+          "value": "Trash"
+        },
+        "folder-offline:Vendor/Inbox": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Vendor/Sent": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Vendor/Drafts": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Vendor/Templates": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Vendor/Archives": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Vendor/Trash": {
+          "operator": "equal",
+          "value": false
+        },
+        "folder-offline:Vendor/WrongTrash": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Vendor/Itinerary": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Vendor/Contracts": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Vendor/Team": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Vendor/Team/Current": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Vendor/Team/History": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Vendor/News": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Vendor/Bulk": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Vendor/Archive": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Vendor/Archive/Old": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.server.server6.ageLimit": {
+          "operator": "equal",
+          "value": 30
+        },
+        "mail.server.server6.applyToFlaggedMessages": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server6.cleanupBodies": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server6.daysToKeepBodies": {
+          "operator": "equal",
+          "value": 30
+        },
+        "mail.server.server6.daysToKeepHdrs": {
+          "operator": "equal",
+          "value": 30
+        },
+        "mail.server.server6.downloadByDate": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server6.downloadUnreadOnly": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server6.numHdrsToKeep": {
+          "operator": "equal",
+          "value": 2000
+        },
+        "mail.identity.id6.doCc": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.identity.id6.doBcc": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.identity.id6.is_gnupg_key_id": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id6.fcc_folder_picker_mode": {
+          "operator": "equal",
+          "value": "0"
+        },
+        "mail.identity.id6.drafts_folder_picker_mode": {
+          "operator": "equal",
+          "value": "0"
+        },
+        "mail.identity.id6.tmpl_folder_picker_mode": {
+          "operator": "equal",
+          "value": "0"
+        },
+        "mail.identity.id6.compose_html": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id6.auto_quote": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id6.reply_on_top": {
+          "operator": "equal",
+          "value": 0
+        },
+        "mail.identity.id6.sig_on_reply": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id6.sig_on_fwd": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.identity.id6.fcc": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id6.archive_enabled": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id6.archive_granularity": {
+          "operator": "equal",
+          "value": 1
+        },
+        "mail.identity.id6.archive_keep_folder_structure": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server6.empty_trash_on_exit": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server6.cleanup_inbox_on_exit": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server6.delete_model": {
+          "operator": "equal",
+          "value": 1
+        },
+        "mail.server.server6.offline_download": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.server.server6.login_at_startup": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server6.check_new_mail": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.identity.id6.fcc_folder": {
+          "operator": "equal",
+          "value": "imap://Internal@127.0.0.1/Sent"
+        },
+        "mail.identity.id6.draft_folder": {
+          "operator": "equal",
+          "value": "imap://Internal@127.0.0.1/Drafts"
+        },
+        "mail.identity.id6.stationery_folder": {
+          "operator": "equal",
+          "value": "imap://Internal@127.0.0.1/Templates"
+        },
+        "mail.identity.id6.archive_folder": {
+          "operator": "equal",
+          "value": "imap://Internal@127.0.0.1/Archives"
+        },
+        "mail.server.server6.trash_folder_name": {
+          "operator": "equal",
+          "value": "Trash"
+        },
+        "folder-offline:Internal/Inbox": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Internal/Sent": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Internal/Drafts": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Internal/Templates": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Internal/Archives": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Internal/Trash": {
+          "operator": "equal",
+          "value": false
+        },
+        "folder-offline:Internal/WrongTrash": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Internal/Itinerary": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Internal/Contracts": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Internal/Team": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Internal/Team/Current": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Internal/Team/History": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Internal/News": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Internal/Bulk": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Internal/Archive": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Internal/Archive/Old": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.server.server7.ageLimit": {
+          "operator": "equal",
+          "value": 30
+        },
+        "mail.server.server7.applyToFlaggedMessages": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server7.cleanupBodies": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server7.daysToKeepBodies": {
+          "operator": "equal",
+          "value": 30
+        },
+        "mail.server.server7.daysToKeepHdrs": {
+          "operator": "equal",
+          "value": 30
+        },
+        "mail.server.server7.downloadByDate": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server7.downloadUnreadOnly": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server7.numHdrsToKeep": {
+          "operator": "equal",
+          "value": 2000
+        },
+        "mail.identity.id7.doCc": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.identity.id7.doBcc": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.identity.id7.is_gnupg_key_id": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id7.fcc_folder_picker_mode": {
+          "operator": "equal",
+          "value": "0"
+        },
+        "mail.identity.id7.drafts_folder_picker_mode": {
+          "operator": "equal",
+          "value": "0"
+        },
+        "mail.identity.id7.tmpl_folder_picker_mode": {
+          "operator": "equal",
+          "value": "0"
+        },
+        "mail.identity.id7.compose_html": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id7.auto_quote": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id7.reply_on_top": {
+          "operator": "equal",
+          "value": 0
+        },
+        "mail.identity.id7.sig_on_reply": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id7.sig_on_fwd": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.identity.id7.fcc": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id7.archive_enabled": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.identity.id7.archive_granularity": {
+          "operator": "equal",
+          "value": 1
+        },
+        "mail.identity.id7.archive_keep_folder_structure": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.identity.id7.use_custom_prefs": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.identity.id7.request_return_receipt_on": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server7.mdn_report_enabled": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.server.server7.mdn_not_in_to_cc": {
+          "operator": "equal",
+          "value": 2
+        },
+        "mail.server.server7.mdn_outside_domain": {
+          "operator": "equal",
+          "value": 2
+        },
+        "mail.server.server7.mdn_other": {
+          "operator": "equal",
+          "value": 2
+        },
+        "mail.server.server7.empty_trash_on_exit": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server7.cleanup_inbox_on_exit": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server7.delete_model": {
+          "operator": "equal",
+          "value": 1
+        },
+        "mail.server.server7.offline_download": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.server.server7.login_at_startup": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.server.server7.check_new_mail": {
+          "operator": "equal",
+          "value": false
+        },
+        "mail.identity.id7.fcc_folder": {
+          "operator": "equal",
+          "value": "imap://Archive@127.0.0.1/Sent"
+        },
+        "mail.identity.id7.draft_folder": {
+          "operator": "equal",
+          "value": "imap://Archive@127.0.0.1/Drafts"
+        },
+        "mail.identity.id7.stationery_folder": {
+          "operator": "equal",
+          "value": "imap://Archive@127.0.0.1/Templates"
+        },
+        "mail.identity.id7.archive_folder": {
+          "operator": "equal",
+          "value": "imap://Archive@127.0.0.1/Archives"
+        },
+        "mail.server.server7.trash_folder_name": {
+          "operator": "equal",
+          "value": "Trash"
+        },
+        "folder-offline:Archive/Inbox": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Archive/Sent": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Archive/Drafts": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Archive/Templates": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Archive/Archives": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Archive/Trash": {
+          "operator": "equal",
+          "value": false
+        },
+        "folder-offline:Archive/WrongTrash": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Archive/Itinerary": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Archive/Contracts": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Archive/Team": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Archive/Team/Current": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Archive/Team/History": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Archive/News": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Archive/Bulk": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Archive/Archive": {
+          "operator": "equal",
+          "value": true
+        },
+        "folder-offline:Archive/Archive/Old": {
+          "operator": "equal",
+          "value": true
+        },
+        "mail.server.server8.spamActionTargetAccount": {
+          "operator": "equal",
+          "value": "mailbox://nobody@Local%20Folders"
+        }
+      }
+    }
+  }
+}

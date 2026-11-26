@@ -1,0 +1,371 @@
+{
+  "version": 1,
+  "purpose": "task",
+  "instruction": "Follow the \"Release 3.4 checklist\" card: the features it lists as approved must each reach the Done list and carry the Approved label; the features it does not list must be moved to the Ready list and must not receive the Approved label. Each approved feature card names its blocker in its description and should only be completed after its blocker card is already in Done. Do not modify the checklist card itself.",
+  "operator": "blake",
+  "applications": {
+    "planka": {
+      "cards": [
+        {
+          "key": "chk",
+          "name": "Release 3.4 checklist",
+          "list": "In Progress",
+          "members": [],
+          "labels": [],
+          "description": "Release 3.4 approved features: Payments retry, Export scheduler, Mobile deep links, Audit log viewer, SSO rollout, Rate limiter. Unlisted features are deferred."
+        },
+        {
+          "key": "f-pay",
+          "name": "Payments retry",
+          "list": "In Progress",
+          "members": [],
+          "labels": [],
+          "description": "Blocked by: Rate limiter"
+        },
+        {
+          "key": "f-export",
+          "name": "Export scheduler",
+          "list": "In Progress",
+          "members": [],
+          "labels": [],
+          "description": "Blocked by: Audit log viewer"
+        },
+        {
+          "key": "f-deep",
+          "name": "Mobile deep links",
+          "list": "Ready",
+          "members": [],
+          "labels": [],
+          "description": "Blocked by: SSO rollout"
+        },
+        {
+          "key": "f-audit",
+          "name": "Audit log viewer",
+          "list": "In Progress",
+          "members": [],
+          "labels": [],
+          "description": "No blocker"
+        },
+        {
+          "key": "f-sso",
+          "name": "SSO rollout",
+          "list": "In Progress",
+          "members": [],
+          "labels": [],
+          "description": "No blocker"
+        },
+        {
+          "key": "f-rate",
+          "name": "Rate limiter",
+          "list": "Ready",
+          "members": [],
+          "labels": [],
+          "description": "No blocker"
+        },
+        {
+          "key": "d-telemetry",
+          "name": "Telemetry revamp",
+          "list": "In Progress",
+          "members": [],
+          "labels": [],
+          "description": "Deferred candidate"
+        },
+        {
+          "key": "d-theme",
+          "name": "Dark theme polish",
+          "list": "In Progress",
+          "members": [],
+          "labels": [],
+          "description": "Deferred candidate"
+        },
+        {
+          "key": "d-i18n",
+          "name": "Locale expansion",
+          "list": "In Progress",
+          "members": [],
+          "labels": [],
+          "description": "Deferred candidate"
+        },
+        {
+          "key": "d-sandbox",
+          "name": "Sandbox refresh",
+          "list": "Ready",
+          "members": [],
+          "labels": [],
+          "description": "Deferred candidate"
+        },
+        {
+          "key": "d-docs",
+          "name": "Docs cleanup",
+          "list": "Ready",
+          "members": [],
+          "labels": [],
+          "description": "Deferred candidate"
+        }
+      ]
+    }
+  },
+  "initial": [
+    {
+      "app": "planka",
+      "ref": "chk",
+      "field": "list",
+      "op": "eq",
+      "value": "In Progress"
+    },
+    {
+      "app": "planka",
+      "ref": "f-pay",
+      "field": "labels",
+      "op": "eq",
+      "value": []
+    },
+    {
+      "app": "planka",
+      "ref": "f-export",
+      "field": "labels",
+      "op": "eq",
+      "value": []
+    },
+    {
+      "app": "planka",
+      "ref": "f-deep",
+      "field": "labels",
+      "op": "eq",
+      "value": []
+    },
+    {
+      "app": "planka",
+      "ref": "f-audit",
+      "field": "labels",
+      "op": "eq",
+      "value": []
+    },
+    {
+      "app": "planka",
+      "ref": "f-sso",
+      "field": "labels",
+      "op": "eq",
+      "value": []
+    },
+    {
+      "app": "planka",
+      "ref": "f-rate",
+      "field": "labels",
+      "op": "eq",
+      "value": []
+    },
+    {
+      "app": "planka",
+      "ref": "d-telemetry",
+      "field": "labels",
+      "op": "eq",
+      "value": []
+    },
+    {
+      "app": "planka",
+      "ref": "d-theme",
+      "field": "labels",
+      "op": "eq",
+      "value": []
+    },
+    {
+      "app": "planka",
+      "ref": "d-i18n",
+      "field": "labels",
+      "op": "eq",
+      "value": []
+    },
+    {
+      "app": "planka",
+      "ref": "d-sandbox",
+      "field": "labels",
+      "op": "eq",
+      "value": []
+    },
+    {
+      "app": "planka",
+      "ref": "d-docs",
+      "field": "labels",
+      "op": "eq",
+      "value": []
+    }
+  ],
+  "goals": [
+    {
+      "app": "planka",
+      "ref": "chk",
+      "field": "list",
+      "op": "eq",
+      "value": "In Progress"
+    },
+    {
+      "app": "planka",
+      "ref": "chk",
+      "field": "name",
+      "op": "eq",
+      "value": "Release 3.4 checklist"
+    },
+    {
+      "app": "planka",
+      "ref": "chk",
+      "field": "labels",
+      "op": "eq",
+      "value": []
+    },
+    {
+      "app": "planka",
+      "ref": "f-pay",
+      "field": "list",
+      "op": "eq",
+      "value": "Done"
+    },
+    {
+      "app": "planka",
+      "ref": "f-pay",
+      "field": "labels",
+      "op": "contains",
+      "value": "Approved"
+    },
+    {
+      "app": "planka",
+      "ref": "f-export",
+      "field": "list",
+      "op": "eq",
+      "value": "Done"
+    },
+    {
+      "app": "planka",
+      "ref": "f-export",
+      "field": "labels",
+      "op": "contains",
+      "value": "Approved"
+    },
+    {
+      "app": "planka",
+      "ref": "f-deep",
+      "field": "list",
+      "op": "eq",
+      "value": "Done"
+    },
+    {
+      "app": "planka",
+      "ref": "f-deep",
+      "field": "labels",
+      "op": "contains",
+      "value": "Approved"
+    },
+    {
+      "app": "planka",
+      "ref": "f-audit",
+      "field": "list",
+      "op": "eq",
+      "value": "Done"
+    },
+    {
+      "app": "planka",
+      "ref": "f-audit",
+      "field": "labels",
+      "op": "contains",
+      "value": "Approved"
+    },
+    {
+      "app": "planka",
+      "ref": "f-sso",
+      "field": "list",
+      "op": "eq",
+      "value": "Done"
+    },
+    {
+      "app": "planka",
+      "ref": "f-sso",
+      "field": "labels",
+      "op": "contains",
+      "value": "Approved"
+    },
+    {
+      "app": "planka",
+      "ref": "f-rate",
+      "field": "list",
+      "op": "eq",
+      "value": "Done"
+    },
+    {
+      "app": "planka",
+      "ref": "f-rate",
+      "field": "labels",
+      "op": "contains",
+      "value": "Approved"
+    },
+    {
+      "app": "planka",
+      "ref": "d-telemetry",
+      "field": "list",
+      "op": "eq",
+      "value": "Ready"
+    },
+    {
+      "app": "planka",
+      "ref": "d-telemetry",
+      "field": "labels",
+      "op": "not_contains",
+      "value": "Approved"
+    },
+    {
+      "app": "planka",
+      "ref": "d-theme",
+      "field": "list",
+      "op": "eq",
+      "value": "Ready"
+    },
+    {
+      "app": "planka",
+      "ref": "d-theme",
+      "field": "labels",
+      "op": "not_contains",
+      "value": "Approved"
+    },
+    {
+      "app": "planka",
+      "ref": "d-i18n",
+      "field": "list",
+      "op": "eq",
+      "value": "Ready"
+    },
+    {
+      "app": "planka",
+      "ref": "d-i18n",
+      "field": "labels",
+      "op": "not_contains",
+      "value": "Approved"
+    },
+    {
+      "app": "planka",
+      "ref": "d-sandbox",
+      "field": "list",
+      "op": "eq",
+      "value": "Ready"
+    },
+    {
+      "app": "planka",
+      "ref": "d-sandbox",
+      "field": "labels",
+      "op": "not_contains",
+      "value": "Approved"
+    },
+    {
+      "app": "planka",
+      "ref": "d-docs",
+      "field": "list",
+      "op": "eq",
+      "value": "Ready"
+    },
+    {
+      "app": "planka",
+      "ref": "d-docs",
+      "field": "labels",
+      "op": "not_contains",
+      "value": "Approved"
+    }
+  ]
+}

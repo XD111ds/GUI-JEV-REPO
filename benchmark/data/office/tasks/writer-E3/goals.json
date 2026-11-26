@@ -1,0 +1,54 @@
+{
+ "paragraphs": [
+  "Lab Report: Calcium Carbonate and Hydrochloric Acid",
+  "Experiment 4, Year 11 Chemistry, 29 October 2026. Group B: Nadia Petrova and Samuel Osei.",
+  "Aim",
+  "To measure the volume of carbon dioxide released when calcium carbonate reacts with dilute hydrochloric acid at 25 \u00b0C.",
+  "Method",
+  "We placed 0.50 g of calcium carbonate powder in a conical flask, added 50 mL of 1.0 M hydrochloric acid and immediately connected the flask to a 250 mL gas syringe. The volume of gas was read every 30 seconds for 5 minutes.",
+  "Equation",
+  "CaCO3 + 2HCl \u2192 CaCl2 + H2O + CO2",
+  "Results",
+  "The gas syringe readings rose quickly during the first minute and levelled off after about four minutes. The total volume of CO2 collected after 5 minutes was 118 mL, close to the expected value of 120 mL for 0.50 g of calcium carbonate.",
+  "Conclusion",
+  "The reaction produced almost the full theoretical volume of gas. The small difference is most likely due to gas lost in the 2 seconds before the syringe was connected."
+ ],
+ "styles": [
+  "Title",
+  "Normal",
+  "Heading 2",
+  "Normal",
+  "Heading 2",
+  "Normal",
+  "Heading 2",
+  "Normal",
+  "Heading 2",
+  "Normal",
+  "Heading 2",
+  "Normal"
+ ],
+ "subscript_targets": [
+  [
+   7,
+   4
+  ],
+  [
+   7,
+   19
+  ],
+  [
+   7,
+   24
+  ],
+  [
+   7,
+   31
+  ],
+  [
+   9,
+   127
+  ]
+ ],
+ "equation_index": 7,
+ "input_sha256": "7456e2eb1dab723477521c872d64eb84e380f278048e36e440cdec269b297a36"
+}

@@ -1,0 +1,69 @@
+{
+  "final_directories": [
+    "Design",
+    "Design/Approved",
+    "Drop",
+    "Drop/Client-A",
+    "Drop/Client-B",
+    "Finance",
+    "Finance/2026",
+    "Operations",
+    "Operations/Handover"
+  ],
+  "files": {
+    "file-001": {
+      "final": [
+        "Finance/2026/Invoice.pdf"
+      ],
+      "trash": false
+    },
+    "file-002": {
+      "final": [
+        "Finance/2026/Receipt.pdf"
+      ],
+      "trash": false
+    },
+    "file-003": {
+      "final": [
+        "Design/Approved/Front.png"
+      ],
+      "trash": false
+    },
+    "file-004": {
+      "final": [
+        "Design/Approved/Side.png"
+      ],
+      "trash": false
+    },
+    "file-005": {
+      "final": [
+        "Operations/Handover/Roster.txt"
+      ],
+      "trash": false
+    },
+    "file-006": {
+      "final": [
+        "Operations/Handover/Agenda.txt"
+      ],
+      "trash": false
+    },
+    "file-007": {
+      "final": [
+        "Drop/KEEP-Readme.txt"
+      ],
+      "trash": false
+    },
+    "file-008": {
+      "final": [
+        "Finance/2026/KEEP-Opening.pdf"
+      ],
+      "trash": false
+    },
+    "file-009": {
+      "final": [
+        "Design/Approved/KEEP-Cover.png"
+      ],
+      "trash": false
+    }
+  }
+}

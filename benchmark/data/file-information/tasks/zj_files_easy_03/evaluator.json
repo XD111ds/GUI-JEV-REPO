@@ -1,0 +1,42 @@
+{
+  "final_directories": [
+    "Projects",
+    "Projects/Atlas",
+    "Projects/Orchid",
+    "Projects/Orchid/Docs",
+    "Projects/Orchid/Images",
+    "Staging"
+  ],
+  "files": {
+    "file-001": {
+      "final": [
+        "Projects/Orchid/Docs/Brief.pdf"
+      ],
+      "trash": false
+    },
+    "file-002": {
+      "final": [
+        "Projects/Orchid/Images/Front.png"
+      ],
+      "trash": false
+    },
+    "file-003": {
+      "final": [
+        "Projects/Orchid/Notes.txt"
+      ],
+      "trash": false
+    },
+    "file-004": {
+      "final": [
+        "Staging/KEEP-Queue.txt"
+      ],
+      "trash": false
+    },
+    "file-005": {
+      "final": [
+        "Projects/Atlas/KEEP-Plan.txt"
+      ],
+      "trash": false
+    }
+  }
+}

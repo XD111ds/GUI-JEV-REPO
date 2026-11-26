@@ -1,0 +1,10 @@
+{
+  "inputs": [
+    {
+      "src": "inputs/Woodgrove_Atlas_SteerCo.pptx",
+      "dst": "/home/user/Desktop/office/impress-M1/Woodgrove_Atlas_SteerCo.pptx",
+      "sha256": "90e3367c411697714c363922453a4efb92687645e4e5c660aa018000115722c9"
+    }
+  ],
+  "open": "/home/user/Desktop/office/impress-M1/Woodgrove_Atlas_SteerCo.pptx"
+}

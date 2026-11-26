@@ -1,0 +1,67 @@
+{
+  "task_id": "zj_mail_easy_03",
+  "kind": "mail",
+  "folders": [
+    "Inbox",
+    "Trash",
+    "Unsent Messages"
+  ],
+  "messages": [
+    {
+      "key": "message-001",
+      "asset": "assets/message-001.eml",
+      "subject": "Memo - project scope",
+      "initial_folder": "Inbox",
+      "initial_read": false,
+      "initial_starred": false,
+      "initial_tags": []
+    },
+    {
+      "key": "message-002",
+      "asset": "assets/message-002.eml",
+      "subject": "Memo - staffing",
+      "initial_folder": "Inbox",
+      "initial_read": false,
+      "initial_starred": false,
+      "initial_tags": []
+    },
+    {
+      "key": "message-003",
+      "asset": "assets/message-003.eml",
+      "subject": "Notice - building access",
+      "initial_folder": "Inbox",
+      "initial_read": false,
+      "initial_starred": false,
+      "initial_tags": [
+        "$label1"
+      ]
+    },
+    {
+      "key": "message-004",
+      "asset": "assets/message-004.eml",
+      "subject": "Personal - lunch",
+      "initial_folder": "Inbox",
+      "initial_read": false,
+      "initial_starred": false,
+      "initial_tags": []
+    }
+  ],
+  "assets": {
+    "assets/message-001.eml": {
+      "sha256": "7d50792c5224f89c906fd678b995a983076d73876a96f5a54d895ce34f4cb2cc",
+      "bytes": 457
+    },
+    "assets/message-002.eml": {
+      "sha256": "1f961cd8f8a094efff9ccc30915fc2db5376f1750312d3931f0b34cf21bcf5dd",
+      "bytes": 447
+    },
+    "assets/message-003.eml": {
+      "sha256": "73464716b75ec16068f55ff4d72595a4602c216bbc036524929dbeffe39f5c96",
+      "bytes": 465
+    },
+    "assets/message-004.eml": {
+      "sha256": "f073c74b844ac4f582cfdeb21335d695f087886d1b1ff2257334a95a5f75631e",
+      "bytes": 449
+    }
+  }
+}

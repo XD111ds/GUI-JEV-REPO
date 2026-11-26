@@ -1,0 +1,5 @@
+{
+  "id": "PK-E1",
+  "instruction": "Move every card in the Inbox list that has the Approved label to the Ready list. Leave all other cards exactly where they are.",
+  "difficulty": "easy"
+}

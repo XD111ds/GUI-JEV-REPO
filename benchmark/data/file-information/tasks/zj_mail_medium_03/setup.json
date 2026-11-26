@@ -1,0 +1,81 @@
+{
+  "task_id": "zj_mail_medium_03",
+  "kind": "mail",
+  "folders": [
+    "Inbox",
+    "Receipts",
+    "Trash",
+    "Unsent Messages"
+  ],
+  "messages": [
+    {
+      "key": "message-001",
+      "asset": "assets/message-001.eml",
+      "subject": "Action - missing contract",
+      "initial_folder": "Trash",
+      "initial_read": false,
+      "initial_starred": true,
+      "initial_tags": [
+        "$label4"
+      ]
+    },
+    {
+      "key": "message-002",
+      "asset": "assets/message-002.eml",
+      "subject": "Receipt - missing hotel",
+      "initial_folder": "Trash",
+      "initial_read": true,
+      "initial_starred": false,
+      "initial_tags": []
+    },
+    {
+      "key": "message-003",
+      "asset": "assets/message-003.eml",
+      "subject": "Junk - expired offer",
+      "initial_folder": "Trash",
+      "initial_read": true,
+      "initial_starred": false,
+      "initial_tags": []
+    },
+    {
+      "key": "message-004",
+      "asset": "assets/message-004.eml",
+      "subject": "Pending - transport",
+      "initial_folder": "Inbox",
+      "initial_read": false,
+      "initial_starred": false,
+      "initial_tags": []
+    },
+    {
+      "key": "message-005",
+      "asset": "assets/message-005.eml",
+      "subject": "Receipt - taxi",
+      "initial_folder": "Receipts",
+      "initial_read": true,
+      "initial_starred": false,
+      "initial_tags": []
+    }
+  ],
+  "assets": {
+    "assets/message-001.eml": {
+      "sha256": "95640e391e8b0000a2377b6e35fc017a72c86fe9d940fb39d04e347f1d5097ff",
+      "bytes": 480
+    },
+    "assets/message-002.eml": {
+      "sha256": "bd4451eba2f8a5cea99e4cab54f8bf4c33106ef56cc3e198df4fb57814fd48db",
+      "bytes": 476
+    },
+    "assets/message-003.eml": {
+      "sha256": "656d1c0b874908089754968b286c34017194a5d47f07c9d91d2f30fab9709cd2",
+      "bytes": 470
+    },
+    "assets/message-004.eml": {
+      "sha256": "fdfa59d5f5901014ab22ffc5ac1cc908141fa02f4a5b968e76112d1f9979175f",
+      "bytes": 468
+    },
+    "assets/message-005.eml": {
+      "sha256": "abd2b18cbb792b94f0256986b49942df5354da2d3df2ac0baebde79a66724007",
+      "bytes": 458
+    }
+  }
+}

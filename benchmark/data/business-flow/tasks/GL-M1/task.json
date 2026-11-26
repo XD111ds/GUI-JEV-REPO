@@ -1,0 +1,5 @@
+{
+  "id": "GL-M1",
+  "instruction": "Approve every pending approval request whose ticket belongs to the Software category, then resolve each of those tickets by applying the public Standard Resolution solution template. Approval requests for Hardware or Access tickets must remain untouched.",
+  "difficulty": "medium"
+}

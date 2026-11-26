@@ -1,0 +1,5 @@
+{
+  "output": "/home/user/Desktop/office/impress-M2/Northwind_Q3_QBR.pptx",
+  "module": "evaluator.py",
+  "expected": "goals.json"
+}

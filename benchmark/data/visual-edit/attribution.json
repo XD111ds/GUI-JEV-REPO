@@ -1,0 +1,19 @@
+{
+  "sources": [
+    {
+      "title": "Big Buck Bunny",
+      "author": "Blender Foundation / Peach Open Movie Project",
+      "page": "https://peach.blender.org/about/",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "title": "Tears of Steel teaser",
+      "author": "Blender Foundation / Mango Open Movie Project",
+      "page": "https://mango.blender.org/sharing/",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/"
+    }
+  ],
+  "changes": "Excerpts, crops, rescaling, compositing and re-encoding for benchmark inputs and scoring references."
+}

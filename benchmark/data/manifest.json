@@ -1,0 +1,520 @@
+{
+  "tasks": [
+    {
+      "suite": "shopping",
+      "id": "E01"
+    },
+    {
+      "suite": "visual-edit",
+      "id": "E1"
+    },
+    {
+      "suite": "file-information",
+      "id": "zj_files_easy_01"
+    },
+    {
+      "suite": "office",
+      "id": "calc-E1"
+    },
+    {
+      "suite": "configuration-settings",
+      "id": "JEV-CS-CHR-E01"
+    },
+    {
+      "suite": "business-flow",
+      "id": "GL-E1"
+    },
+    {
+      "suite": "shopping",
+      "id": "E02"
+    },
+    {
+      "suite": "visual-edit",
+      "id": "E2"
+    },
+    {
+      "suite": "file-information",
+      "id": "zj_files_easy_02"
+    },
+    {
+      "suite": "office",
+      "id": "calc-E2"
+    },
+    {
+      "suite": "configuration-settings",
+      "id": "JEV-CS-CHR-E02"
+    },
+    {
+      "suite": "business-flow",
+      "id": "OD-E1"
+    },
+    {
+      "suite": "shopping",
+      "id": "E03"
+    },
+    {
+      "suite": "visual-edit",
+      "id": "E3"
+    },
+    {
+      "suite": "file-information",
+      "id": "zj_files_easy_03"
+    },
+    {
+      "suite": "office",
+      "id": "calc-E3"
+    },
+    {
+      "suite": "configuration-settings",
+      "id": "JEV-CS-CHR-E03"
+    },
+    {
+      "suite": "business-flow",
+      "id": "PK-E1"
+    },
+    {
+      "suite": "shopping",
+      "id": "E04"
+    },
+    {
+      "suite": "visual-edit",
+      "id": "E4"
+    },
+    {
+      "suite": "file-information",
+      "id": "zj_files_easy_04"
+    },
+    {
+      "suite": "office",
+      "id": "calc-E4"
+    },
+    {
+      "suite": "configuration-settings",
+      "id": "JEV-CS-CHR-E04"
+    },
+    {
+      "suite": "business-flow",
+      "id": "GL-E2"
+    },
+    {
+      "suite": "shopping",
+      "id": "E05"
+    },
+    {
+      "suite": "visual-edit",
+      "id": "E6"
+    },
+    {
+      "suite": "file-information",
+      "id": "zj_files_easy_05"
+    },
+    {
+      "suite": "office",
+      "id": "calc-H1"
+    },
+    {
+      "suite": "configuration-settings",
+      "id": "JEV-CS-CHR-H01"
+    },
+    {
+      "suite": "business-flow",
+      "id": "OD-E2"
+    },
+    {
+      "suite": "shopping",
+      "id": "E06"
+    },
+    {
+      "suite": "visual-edit",
+      "id": "M1"
+    },
+    {
+      "suite": "file-information",
+      "id": "zj_files_easy_06"
+    },
+    {
+      "suite": "office",
+      "id": "calc-H3"
+    },
+    {
+      "suite": "configuration-settings",
+      "id": "JEV-CS-CHR-H02"
+    },
+    {
+      "suite": "business-flow",
+      "id": "PK-E2"
+    },
+    {
+      "suite": "shopping",
+      "id": "E07"
+    },
+    {
+      "suite": "visual-edit",
+      "id": "M2"
+    },
+    {
+      "suite": "file-information",
+      "id": "zj_files_hard_01"
+    },
+    {
+      "suite": "office",
+      "id": "calc-M1"
+    },
+    {
+      "suite": "configuration-settings",
+      "id": "JEV-CS-CHR-H03"
+    },
+    {
+      "suite": "business-flow",
+      "id": "GL-H1"
+    },
+    {
+      "suite": "shopping",
+      "id": "M01"
+    },
+    {
+      "suite": "visual-edit",
+      "id": "M3"
+    },
+    {
+      "suite": "file-information",
+      "id": "zj_files_hard_02"
+    },
+    {
+      "suite": "office",
+      "id": "calc-M2"
+    },
+    {
+      "suite": "configuration-settings",
+      "id": "JEV-CS-CHR-H04"
+    },
+    {
+      "suite": "business-flow",
+      "id": "OD-H1"
+    },
+    {
+      "suite": "shopping",
+      "id": "M02"
+    },
+    {
+      "suite": "visual-edit",
+      "id": "M4"
+    },
+    {
+      "suite": "file-information",
+      "id": "zj_files_hard_03"
+    },
+    {
+      "suite": "office",
+      "id": "calc-M4"
+    },
+    {
+      "suite": "configuration-settings",
+      "id": "JEV-CS-CHR-M01"
+    },
+    {
+      "suite": "business-flow",
+      "id": "PK-H1"
+    },
+    {
+      "suite": "shopping",
+      "id": "M04"
+    },
+    {
+      "suite": "visual-edit",
+      "id": "H1"
+    },
+    {
+      "suite": "file-information",
+      "id": "zj_files_hard_05"
+    },
+    {
+      "suite": "office",
+      "id": "writer-E1"
+    },
+    {
+      "suite": "configuration-settings",
+      "id": "JEV-CS-CHR-M02"
+    },
+    {
+      "suite": "business-flow",
+      "id": "GL-M1"
+    },
+    {
+      "suite": "shopping",
+      "id": "M06"
+    },
+    {
+      "suite": "visual-edit",
+      "id": "H2"
+    },
+    {
+      "suite": "file-information",
+      "id": "zj_files_hard_06"
+    },
+    {
+      "suite": "office",
+      "id": "writer-E2"
+    },
+    {
+      "suite": "configuration-settings",
+      "id": "JEV-CS-CHR-M03"
+    },
+    {
+      "suite": "business-flow",
+      "id": "OD-H2"
+    },
+    {
+      "suite": "shopping",
+      "id": "M07"
+    },
+    {
+      "suite": "visual-edit",
+      "id": "H3"
+    },
+    {
+      "suite": "file-information",
+      "id": "zj_files_medium_01"
+    },
+    {
+      "suite": "office",
+      "id": "writer-E3"
+    },
+    {
+      "suite": "configuration-settings",
+      "id": "JEV-CS-CHR-M04"
+    },
+    {
+      "suite": "business-flow",
+      "id": "PK-M1"
+    },
+    {
+      "suite": "shopping",
+      "id": "M10"
+    },
+    {
+      "suite": "file-information",
+      "id": "zj_files_medium_02"
+    },
+    {
+      "suite": "office",
+      "id": "writer-E4"
+    },
+    {
+      "suite": "configuration-settings",
+      "id": "JEV-CS-TBD-E01"
+    },
+    {
+      "suite": "business-flow",
+      "id": "GL-M2"
+    },
+    {
+      "suite": "shopping",
+      "id": "H01"
+    },
+    {
+      "suite": "file-information",
+      "id": "zj_files_medium_03"
+    },
+    {
+      "suite": "office",
+      "id": "writer-M1"
+    },
+    {
+      "suite": "configuration-settings",
+      "id": "JEV-CS-TBD-E02"
+    },
+    {
+      "suite": "business-flow",
+      "id": "OD-M1"
+    },
+    {
+      "suite": "shopping",
+      "id": "H02"
+    },
+    {
+      "suite": "file-information",
+      "id": "zj_files_medium_04"
+    },
+    {
+      "suite": "office",
+      "id": "writer-M2"
+    },
+    {
+      "suite": "configuration-settings",
+      "id": "JEV-CS-TBD-E03"
+    },
+    {
+      "suite": "business-flow",
+      "id": "PK-M2"
+    },
+    {
+      "suite": "shopping",
+      "id": "H06"
+    },
+    {
+      "suite": "file-information",
+      "id": "zj_files_medium_06"
+    },
+    {
+      "suite": "office",
+      "id": "writer-M3"
+    },
+    {
+      "suite": "configuration-settings",
+      "id": "JEV-CS-TBD-E04"
+    },
+    {
+      "suite": "shopping",
+      "id": "H08"
+    },
+    {
+      "suite": "file-information",
+      "id": "zj_mail_easy_01"
+    },
+    {
+      "suite": "office",
+      "id": "impress-E1"
+    },
+    {
+      "suite": "configuration-settings",
+      "id": "JEV-CS-TBD-H03"
+    },
+    {
+      "suite": "shopping",
+      "id": "H09"
+    },
+    {
+      "suite": "file-information",
+      "id": "zj_mail_easy_02"
+    },
+    {
+      "suite": "office",
+      "id": "impress-E2"
+    },
+    {
+      "suite": "configuration-settings",
+      "id": "JEV-CS-TBD-H04"
+    },
+    {
+      "suite": "file-information",
+      "id": "zj_mail_easy_03"
+    },
+    {
+      "suite": "office",
+      "id": "impress-E4"
+    },
+    {
+      "suite": "configuration-settings",
+      "id": "JEV-CS-TBD-M01"
+    },
+    {
+      "suite": "file-information",
+      "id": "zj_mail_easy_04"
+    },
+    {
+      "suite": "office",
+      "id": "impress-M1"
+    },
+    {
+      "suite": "configuration-settings",
+      "id": "JEV-CS-TBD-M03"
+    },
+    {
+      "suite": "file-information",
+      "id": "zj_mail_hard_01"
+    },
+    {
+      "suite": "office",
+      "id": "impress-M2"
+    },
+    {
+      "suite": "configuration-settings",
+      "id": "JEV-CS-TBD-M04"
+    },
+    {
+      "suite": "file-information",
+      "id": "zj_mail_hard_02"
+    },
+    {
+      "suite": "office",
+      "id": "impress-M3"
+    },
+    {
+      "suite": "configuration-settings",
+      "id": "JEV-CS-VLC-E01"
+    },
+    {
+      "suite": "file-information",
+      "id": "zj_mail_hard_03"
+    },
+    {
+      "suite": "office",
+      "id": "impress-M4"
+    },
+    {
+      "suite": "configuration-settings",
+      "id": "JEV-CS-VLC-E02"
+    },
+    {
+      "suite": "file-information",
+      "id": "zj_mail_hard_04"
+    },
+    {
+      "suite": "configuration-settings",
+      "id": "JEV-CS-VLC-E03"
+    },
+    {
+      "suite": "file-information",
+      "id": "zj_mail_medium_01"
+    },
+    {
+      "suite": "configuration-settings",
+      "id": "JEV-CS-VLC-E04"
+    },
+    {
+      "suite": "file-information",
+      "id": "zj_mail_medium_02"
+    },
+    {
+      "suite": "configuration-settings",
+      "id": "JEV-CS-VLC-H01"
+    },
+    {
+      "suite": "file-information",
+      "id": "zj_mail_medium_03"
+    },
+    {
+      "suite": "configuration-settings",
+      "id": "JEV-CS-VLC-H02"
+    },
+    {
+      "suite": "file-information",
+      "id": "zj_mail_medium_04"
+    },
+    {
+      "suite": "configuration-settings",
+      "id": "JEV-CS-VLC-H03"
+    },
+    {
+      "suite": "configuration-settings",
+      "id": "JEV-CS-VLC-H04"
+    },
+    {
+      "suite": "configuration-settings",
+      "id": "JEV-CS-VLC-M01"
+    },
+    {
+      "suite": "configuration-settings",
+      "id": "JEV-CS-VLC-M02"
+    },
+    {
+      "suite": "configuration-settings",
+      "id": "JEV-CS-VLC-M03"
+    },
+    {
+      "suite": "configuration-settings",
+      "id": "JEV-CS-VLC-M04"
+    }
+  ]
+}

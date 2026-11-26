@@ -1,0 +1,122 @@
+{
+  "task_id": "zj_files_hard_03",
+  "kind": "files",
+  "root_relative": "Documents/Workspace",
+  "initial_view": ".",
+  "directories": [
+    "Active",
+    "Archive",
+    "Incoming",
+    "Incoming/Delta",
+    "Incoming/Orion",
+    "Incoming/Orion/Docs",
+    "Incoming/Orion/Media",
+    "Incoming/Vega",
+    "Incoming/Vega/Docs",
+    "Incoming/Vega/Media"
+  ],
+  "files": [
+    {
+      "key": "file-001",
+      "asset": "assets/file-001.pdf",
+      "initial": "Incoming/Orion/Docs/Brief.pdf",
+      "initial_trash": false
+    },
+    {
+      "key": "file-002",
+      "asset": "assets/file-002.txt",
+      "initial": "Incoming/Orion/Docs/Notes.txt",
+      "initial_trash": false
+    },
+    {
+      "key": "file-003",
+      "asset": "assets/file-003.png",
+      "initial": "Incoming/Orion/Media/Front.png",
+      "initial_trash": false
+    },
+    {
+      "key": "file-004",
+      "asset": "assets/file-004.pdf",
+      "initial": "Incoming/Vega/Docs/Brief.pdf",
+      "initial_trash": false
+    },
+    {
+      "key": "file-005",
+      "asset": "assets/file-005.txt",
+      "initial": "Incoming/Vega/Docs/Notes.txt",
+      "initial_trash": false
+    },
+    {
+      "key": "file-006",
+      "asset": "assets/file-006.png",
+      "initial": "Incoming/Vega/Media/Front.png",
+      "initial_trash": false
+    },
+    {
+      "key": "file-007",
+      "asset": "assets/file-007.txt",
+      "initial": "Incoming/Handover.txt",
+      "initial_trash": false
+    },
+    {
+      "key": "file-008",
+      "asset": "assets/file-008.txt",
+      "initial": "Incoming/Delta/KEEP-Plan.txt",
+      "initial_trash": false
+    },
+    {
+      "key": "file-009",
+      "asset": "assets/file-009.txt",
+      "initial": "Incoming/KEEP-Queue.txt",
+      "initial_trash": false
+    },
+    {
+      "key": "file-010",
+      "asset": "assets/file-010.txt",
+      "initial": "Active/KEEP-Index.txt",
+      "initial_trash": false
+    }
+  ],
+  "assets": {
+    "assets/file-001.pdf": {
+      "sha256": "bbf6397c58c6d7ed49756e2b2798423bcdeeb8fbb76352dcb5204d60f8675f84",
+      "bytes": 723
+    },
+    "assets/file-002.txt": {
+      "sha256": "980551075efa3afaa57854d72fa2bc83f61d79e256752d35990a8a19cf213ab5",
+      "bytes": 106
+    },
+    "assets/file-003.png": {
+      "sha256": "7c2f4da761385d7abd62ca81cf00d0a0aadce0ae815d446679eb686f5a255d88",
+      "bytes": 779
+    },
+    "assets/file-004.pdf": {
+      "sha256": "e10696d659def510e0be72c3574311a43d05641448a02cf6b2135a302017cc76",
+      "bytes": 723
+    },
+    "assets/file-005.txt": {
+      "sha256": "980551075efa3afaa57854d72fa2bc83f61d79e256752d35990a8a19cf213ab5",
+      "bytes": 106
+    },
+    "assets/file-006.png": {
+      "sha256": "7c2f4da761385d7abd62ca81cf00d0a0aadce0ae815d446679eb686f5a255d88",
+      "bytes": 779
+    },
+    "assets/file-007.txt": {
+      "sha256": "42a72e148e1f76a5444c5be8057119d7567bc744897e5403dda7d0d8f132b353",
+      "bytes": 109
+    },
+    "assets/file-008.txt": {
+      "sha256": "d0484a111df066b2170a95fcb605562d4194f4ae6ad5c82351007171c616a027",
+      "bytes": 110
+    },
+    "assets/file-009.txt": {
+      "sha256": "41fc17f17d004e5a333504feb807ad4e042bc108b128ee1c4ccebba8719d5202",
+      "bytes": 111
+    },
+    "assets/file-010.txt": {
+      "sha256": "7f3f3438c94e41247c641c708c25201d118bd5d60b3fa904af0bf8e60a08317a",
+      "bytes": 111
+    }
+  }
+}

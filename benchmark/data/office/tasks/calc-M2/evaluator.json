@@ -1,0 +1,5 @@
+{
+  "output": "/home/user/Desktop/office/calc-M2/AP_Invoice_Register_Oct2026.xlsx",
+  "module": "evaluator.py",
+  "expected": "goals.json"
+}

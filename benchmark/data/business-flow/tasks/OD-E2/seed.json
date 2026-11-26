@@ -1,0 +1,229 @@
+{
+  "version": 1,
+  "purpose": "task",
+  "instruction": "Confirm both draft quotations that belong to the customer \"Meridian Logistics\". Quotations belonging to any other customer must stay as drafts.",
+  "operator": "blake",
+  "applications": {
+    "odoo": {
+      "records": [
+        {
+          "key": "p-meridian",
+          "model": "res.partner",
+          "values": {
+            "name": "Meridian Logistics",
+            "is_company": true
+          }
+        },
+        {
+          "key": "p-apex",
+          "model": "res.partner",
+          "values": {
+            "name": "Apex Freight",
+            "is_company": true
+          }
+        },
+        {
+          "key": "p-nordic",
+          "model": "res.partner",
+          "values": {
+            "name": "Nordic Supply",
+            "is_company": true
+          }
+        },
+        {
+          "key": "pp-pallet",
+          "model": "product.product",
+          "values": {
+            "name": "Pallet rack unit",
+            "type": "consu",
+            "list_price": 1200.0
+          }
+        },
+        {
+          "key": "so-m1",
+          "model": "sale.order",
+          "values": {
+            "partner_id": {
+              "ref": "p-meridian"
+            }
+          }
+        },
+        {
+          "key": "sol-m1",
+          "model": "sale.order.line",
+          "values": {
+            "order_id": {
+              "ref": "so-m1"
+            },
+            "product_id": {
+              "ref": "pp-pallet"
+            },
+            "product_uom_qty": 3
+          }
+        },
+        {
+          "key": "so-m2",
+          "model": "sale.order",
+          "values": {
+            "partner_id": {
+              "ref": "p-meridian"
+            }
+          }
+        },
+        {
+          "key": "sol-m2",
+          "model": "sale.order.line",
+          "values": {
+            "order_id": {
+              "ref": "so-m2"
+            },
+            "product_id": {
+              "ref": "pp-pallet"
+            },
+            "product_uom_qty": 5
+          }
+        },
+        {
+          "key": "so-a1",
+          "model": "sale.order",
+          "values": {
+            "partner_id": {
+              "ref": "p-apex"
+            }
+          }
+        },
+        {
+          "key": "sol-a1",
+          "model": "sale.order.line",
+          "values": {
+            "order_id": {
+              "ref": "so-a1"
+            },
+            "product_id": {
+              "ref": "pp-pallet"
+            },
+            "product_uom_qty": 2
+          }
+        },
+        {
+          "key": "so-n1",
+          "model": "sale.order",
+          "values": {
+            "partner_id": {
+              "ref": "p-nordic"
+            }
+          }
+        },
+        {
+          "key": "sol-n1",
+          "model": "sale.order.line",
+          "values": {
+            "order_id": {
+              "ref": "so-n1"
+            },
+            "product_id": {
+              "ref": "pp-pallet"
+            },
+            "product_uom_qty": 4
+          }
+        },
+        {
+          "key": "so-n2",
+          "model": "sale.order",
+          "values": {
+            "partner_id": {
+              "ref": "p-nordic"
+            }
+          }
+        },
+        {
+          "key": "sol-n2",
+          "model": "sale.order.line",
+          "values": {
+            "order_id": {
+              "ref": "so-n2"
+            },
+            "product_id": {
+              "ref": "pp-pallet"
+            },
+            "product_uom_qty": 1
+          }
+        }
+      ]
+    }
+  },
+  "initial": [
+    {
+      "app": "odoo",
+      "ref": "so-m1",
+      "field": "state",
+      "op": "eq",
+      "value": "draft"
+    },
+    {
+      "app": "odoo",
+      "ref": "so-m2",
+      "field": "state",
+      "op": "eq",
+      "value": "draft"
+    },
+    {
+      "app": "odoo",
+      "ref": "so-a1",
+      "field": "state",
+      "op": "eq",
+      "value": "draft"
+    },
+    {
+      "app": "odoo",
+      "ref": "so-n1",
+      "field": "state",
+      "op": "eq",
+      "value": "draft"
+    },
+    {
+      "app": "odoo",
+      "ref": "so-n2",
+      "field": "state",
+      "op": "eq",
+      "value": "draft"
+    }
+  ],
+  "goals": [
+    {
+      "app": "odoo",
+      "ref": "so-m1",
+      "field": "state",
+      "op": "eq",
+      "value": "sale"
+    },
+    {
+      "app": "odoo",
+      "ref": "so-m2",
+      "field": "state",
+      "op": "eq",
+      "value": "sale"
+    },
+    {
+      "app": "odoo",
+      "ref": "so-a1",
+      "field": "state",
+      "op": "eq",
+      "value": "draft"
+    },
+    {
+      "app": "odoo",
+      "ref": "so-n1",
+      "field": "state",
+      "op": "eq",
+      "value": "draft"
+    },
+    {
+      "app": "odoo",
+      "ref": "so-n2",
+      "field": "state",
+      "op": "eq",
+      "value": "draft"
+    }
+  ]
+}

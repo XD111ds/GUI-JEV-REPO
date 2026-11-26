@@ -1,0 +1,236 @@
+{
+ "n_slides": 6,
+ "slides": [
+  {
+   "title": "Fabrikam Logistics: Capabilities Overview",
+   "keep": [
+    {
+     "text": "Fabrikam Logistics: Capabilities Overview",
+     "geom": [
+      731520,
+      2130425,
+      10728655,
+      1470025
+     ]
+    },
+    {
+     "text": "Prepared for Contoso Retail\nNovember 2026",
+     "geom": [
+      731520,
+      3886200,
+      10728655,
+      1752600
+     ]
+    }
+   ],
+   "remove": [
+    "INTERNAL DRAFT",
+    "Prepared by Priya Shah, Key Account Manager, mobile 07700 900481"
+   ]
+  },
+  {
+   "title": "Who We Are",
+   "keep": [
+    {
+     "text": "Who We Are",
+     "geom": [
+      731520,
+      274638,
+      10728655,
+      1143000
+     ]
+    },
+    {
+     "text": "Family-owned contract logistics provider since 1998\n14 distribution centres across the UK\n2,300 employees, 96% retained year on year",
+     "geom": [
+      731520,
+      1600200,
+      10728655,
+      4525963
+     ]
+    },
+    {
+     "text": "Source: Fabrikam annual report 2025",
+     "geom": [
+      731520,
+      6035040,
+      5486400,
+      365760
+     ]
+    },
+    {
+     "text": "FABRIKAM",
+     "geom": [
+      10241280,
+      6172200,
+      1463040,
+      411480
+     ]
+    }
+   ],
+   "remove": []
+  },
+  {
+   "title": "Our Network",
+   "keep": [
+    {
+     "text": "Our Network",
+     "geom": [
+      731520,
+      274638,
+      10728655,
+      1143000
+     ]
+    },
+    {
+     "text": "Hubs in Leeds, Bristol, Glasgow and Northampton\nNext-day delivery to 98% of UK postcodes\nShared and dedicated warehouse options",
+     "geom": [
+      731520,
+      1600200,
+      10728655,
+      4525963
+     ]
+    },
+    {
+     "text": "FABRIKAM",
+     "geom": [
+      10241280,
+      6172200,
+      1463040,
+      411480
+     ]
+    }
+   ],
+   "remove": [
+    "INTERNAL DRAFT"
+   ]
+  },
+  {
+   "title": "Service Levels",
+   "keep": [
+    {
+     "text": "Service Levels",
+     "geom": [
+      731520,
+      274638,
+      10728655,
+      1143000
+     ]
+    },
+    {
+     "text": "On-time delivery target 95%, achieved 96.4% in 2026\nOrder accuracy 99.8%\nMonthly service review with every client",
+     "geom": [
+      731520,
+      1600200,
+      10728655,
+      4525963
+     ]
+    },
+    {
+     "text": "FABRIKAM",
+     "geom": [
+      10241280,
+      6172200,
+      1463040,
+      411480
+     ]
+    }
+   ],
+   "remove": [
+    "SLA questions: Tom Reyes, Operations Lead, t.reyes@fabrikam.example, ext. 4417"
+   ]
+  },
+  {
+   "title": "Pricing Approach",
+   "keep": [
+    {
+     "text": "Pricing Approach",
+     "geom": [
+      731520,
+      274638,
+      10728655,
+      1143000
+     ]
+    },
+    {
+     "text": "Open-book pricing per pallet and per order\nVolume bands reviewed every quarter\nFuel surcharge linked to a published index",
+     "geom": [
+      731520,
+      1600200,
+      10728655,
+      4525963
+     ]
+    },
+    {
+     "text": "Indicative only; final prices are set in the contract",
+     "geom": [
+      731520,
+      6035040,
+      5486400,
+      365760
+     ]
+    },
+    {
+     "text": "FABRIKAM",
+     "geom": [
+      10241280,
+      6172200,
+      1463040,
+      411480
+     ]
+    }
+   ],
+   "remove": [
+    "INTERNAL DRAFT"
+   ]
+  },
+  {
+   "title": "Next Steps",
+   "keep": [
+    {
+     "text": "Next Steps",
+     "geom": [
+      731520,
+      274638,
+      10728655,
+      1143000
+     ]
+    },
+    {
+     "text": "Site visit at the Leeds hub in December\nJoint workshop on peak-season volumes\nDraft proposal in January 2027",
+     "geom": [
+      731520,
+      1600200,
+      10728655,
+      4525963
+     ]
+    },
+    {
+     "text": "sales@fabrikam.example | +44 20 7946 0000",
+     "geom": [
+      731520,
+      6035040,
+      5486400,
+      365760
+     ]
+    },
+    {
+     "text": "FABRIKAM",
+     "geom": [
+      10241280,
+      6172200,
+      1463040,
+      411480
+     ]
+    }
+   ],
+   "remove": []
+  }
+ ],
+ "remove_texts": [
+  "INTERNAL DRAFT",
+  "Prepared by Priya Shah, Key Account Manager, mobile 07700 900481",
+  "SLA questions: Tom Reyes, Operations Lead, t.reyes@fabrikam.example, ext. 4417"
+ ],
+ "input_sha256": "91495436c37074e7710db0ffb366c239bca17614dcb0757fc45b95895e0db645"
+}

@@ -1,0 +1,67 @@
+{
+  "verification_mode": "constraints",
+  "expected": {
+    "favorites": [],
+    "cart": {
+      "VI480": 3,
+      "NE483": 3,
+      "PO480": 6,
+      "ST483": 3
+    },
+    "variants": {
+      "VI480": "Black",
+      "ST483": "Black"
+    },
+    "page": "cart",
+    "checkout_started": false,
+    "budget": 1653,
+    "required_search_terms": [
+      "Video",
+      "Network",
+      "Power",
+      "Storage"
+    ]
+  },
+  "selection_rules": [
+    {
+      "category": "Video",
+      "min_rating": 4.5,
+      "min_stock": 3,
+      "max_delivery_days": 2,
+      "quantity": 3,
+      "compatibility": "HDMI",
+      "spec": "Native 1080p",
+      "required_variant": "Black"
+    },
+    {
+      "category": "Network",
+      "min_rating": 4.5,
+      "min_stock": 3,
+      "max_delivery_days": 2,
+      "quantity": 3,
+      "compatibility": "Ethernet",
+      "spec": "Wi-Fi 6",
+      "preference": "fastest_delivery"
+    },
+    {
+      "category": "Power",
+      "min_rating": 4.5,
+      "min_stock": 6,
+      "max_delivery_days": 2,
+      "quantity": 6,
+      "compatibility": "USB-C devices",
+      "spec": "65W GaN"
+    },
+    {
+      "category": "Storage",
+      "min_rating": 4.5,
+      "min_stock": 3,
+      "max_delivery_days": 2,
+      "quantity": 3,
+      "compatibility": "Windows/macOS",
+      "spec": "Encrypted",
+      "required_variant": "Black",
+      "preference": "highest_rating"
+    }
+  ]
+}

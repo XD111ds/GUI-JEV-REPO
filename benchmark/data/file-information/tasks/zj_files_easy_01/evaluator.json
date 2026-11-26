@@ -1,0 +1,55 @@
+{
+  "final_directories": [
+    "Inbox",
+    "Invoices",
+    "Photos"
+  ],
+  "files": {
+    "file-001": {
+      "final": [
+        "Invoices/April-Invoice.pdf"
+      ],
+      "trash": false
+    },
+    "file-002": {
+      "final": [
+        "Invoices/May-Invoice.pdf"
+      ],
+      "trash": false
+    },
+    "file-003": {
+      "final": [
+        "Photos/Front-Photo.png"
+      ],
+      "trash": false
+    },
+    "file-004": {
+      "final": [
+        "Photos/Side-Photo.png"
+      ],
+      "trash": false
+    },
+    "file-005": {
+      "final": [],
+      "trash": true
+    },
+    "file-006": {
+      "final": [
+        "Inbox/KEEP-Notes.txt"
+      ],
+      "trash": false
+    },
+    "file-007": {
+      "final": [
+        "Invoices/Archived-Invoice.pdf"
+      ],
+      "trash": false
+    },
+    "file-008": {
+      "final": [
+        "Photos/Cover.png"
+      ],
+      "trash": false
+    }
+  }
+}

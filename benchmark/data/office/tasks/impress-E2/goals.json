@@ -1,0 +1,196 @@
+{
+ "n_slides": 6,
+ "target_size": 32,
+ "target_bold": true,
+ "cover": "New Supervisor Onboarding: Week 1",
+ "slides": [
+  {
+   "title": "New Supervisor Onboarding: Week 1",
+   "texts": [
+    "New Supervisor Onboarding: Week 1",
+    "Northwind Traders, Reading distribution centre\nPeople team, January 2027"
+   ],
+   "n_shapes": 2,
+   "title_runs": [
+    [
+     "New Supervisor Onboarding: Week 1",
+     44.0,
+     false
+    ]
+   ],
+   "body_runs": [
+    [
+     "Northwind Traders, Reading distribution centre",
+     24.0,
+     false
+    ],
+    [
+     "People team, January 2027",
+     24.0,
+     false
+    ]
+   ]
+  },
+  {
+   "title": "Your First Week at a Glance",
+   "texts": [
+    "Monday: site induction and safety walk\nTuesday to Thursday: shadow a shift lead\nFriday: review with your line manager",
+    "Your First Week at a Glance"
+   ],
+   "n_shapes": 2,
+   "title_runs": [
+    [
+     "Your First Week at a Glance",
+     28.0,
+     false
+    ]
+   ],
+   "body_runs": [
+    [
+     "Monday: site induction and safety walk",
+     20.0,
+     false
+    ],
+    [
+     "Tuesday to Thursday: shadow a shift lead",
+     20.0,
+     false
+    ],
+    [
+     "Friday: review with your line manager",
+     20.0,
+     false
+    ]
+   ]
+  },
+  {
+   "title": "Health and Safety Essentials",
+   "texts": [
+    "Health and Safety Essentials",
+    "Report every near miss on the day it happens\nHigh-visibility vest on the warehouse floor at all times\nForklift zones are marked in yellow"
+   ],
+   "n_shapes": 2,
+   "title_runs": [
+    [
+     "Health and Safety Essentials",
+     32.0,
+     true
+    ]
+   ],
+   "body_runs": [
+    [
+     "Report every near miss on the day it happens",
+     20.0,
+     true
+    ],
+    [
+     "High-visibility vest on the warehouse floor at all times",
+     20.0,
+     false
+    ],
+    [
+     "Forklift zones are marked in yellow",
+     20.0,
+     false
+    ]
+   ]
+  },
+  {
+   "title": "Shift Patterns and Rotas",
+   "texts": [
+    "Early shift 06:00 to 14:00, late shift 14:00 to 22:00\nRotas are published two weeks ahead\nSwap requests go through the shift lead",
+    "Shift Patterns and Rotas"
+   ],
+   "n_shapes": 2,
+   "title_runs": [
+    [
+     "Shift Patterns and Rotas",
+     40.0,
+     false
+    ]
+   ],
+   "body_runs": [
+    [
+     "Early shift 06:00 to 14:00, late shift 14:00 to 22:00",
+     20.0,
+     false
+    ],
+    [
+     "Rotas are published two weeks ahead",
+     20.0,
+     false
+    ],
+    [
+     "Swap requests go through the shift lead",
+     20.0,
+     false
+    ]
+   ]
+  },
+  {
+   "title": "Systems You Will Use",
+   "texts": [
+    "Systems You Will Use",
+    "WMS for picking and stock checks\nTime and attendance on the TimeClock app\nIncident log on the intranet"
+   ],
+   "n_shapes": 2,
+   "title_runs": [
+    [
+     "Systems You Will Use",
+     36.0,
+     true
+    ]
+   ],
+   "body_runs": [
+    [
+     "WMS for picking and stock checks",
+     20.0,
+     false
+    ],
+    [
+     "Time and attendance on the TimeClock app",
+     20.0,
+     false
+    ],
+    [
+     "Incident log on the intranet",
+     20.0,
+     false
+    ]
+   ]
+  },
+  {
+   "title": "Who to Contact",
+   "texts": [
+    "Line manager: daily questions and approvals\nPeople team: pay, leave and training\nSite safety officer: any safety concern",
+    "Who to Contact"
+   ],
+   "n_shapes": 2,
+   "title_runs": [
+    [
+     "Who to Contact",
+     32.0,
+     true
+    ]
+   ],
+   "body_runs": [
+    [
+     "Line manager: daily questions and approvals",
+     20.0,
+     false
+    ],
+    [
+     "People team: pay, leave and training",
+     20.0,
+     false
+    ],
+    [
+     "Site safety officer: any safety concern",
+     20.0,
+     false
+    ]
+   ]
+  }
+ ],
+ "input_sha256": "35c8556048320daf608e60f7c4122213ba5208984984041a18d48a89652d4406"
+}

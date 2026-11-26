@@ -1,0 +1,10 @@
+{
+  "inputs": [
+    {
+      "src": "inputs/Minutes_Steering_Committee.docx",
+      "dst": "/home/user/Desktop/office/writer-E2/Minutes_Steering_Committee.docx",
+      "sha256": "0c1ecbe2a0a4c05d39c7c965e64ee794f4d592da2ae0016fb5099eb6e3d8ab3d"
+    }
+  ],
+  "open": "/home/user/Desktop/office/writer-E2/Minutes_Steering_Committee.docx"
+}

@@ -1,0 +1,5 @@
+{
+  "output": "/home/user/Desktop/office/impress-E2/Supervisor_Onboarding_Week1.pptx",
+  "module": "evaluator.py",
+  "expected": "goals.json"
+}

@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "purpose": "task",
+  "instruction": "Tickets whose time-to-resolve deadline is already in the past need escalation: on each overdue ticket add Gray as an assigned technician, and approve that ticket's pending approval request. Tickets still within their deadline must not be modified.",
+  "operator": "blake",
+  "applications": {
+    "glpi": {
+      "tickets": [
+        {
+          "key": "o1",
+          "name": "Outage: payment webhook failing",
+          "content": "Payment webhooks are failing in production.",
+          "category": "Software",
+          "requester": "casey",
+          "assignee": "blake",
+          "time_to_resolve": "2026-10-20 12:00:00"
+        },
+        {
+          "key": "o2",
+          "name": "Outage: login latency spike",
+          "content": "Login latency has spiked past SLA.",
+          "category": "Software",
+          "requester": "drew",
+          "assignee": "blake",
+          "time_to_resolve": "2026-10-20 12:00:00"
+        },
+        {
+          "key": "o3",
+          "name": "Outage: report export timeout",
+          "content": "Report exports are timing out.",
+          "category": "Software",
+          "requester": "erin",
+          "assignee": "blake",
+          "time_to_resolve": "2026-10-20 12:00:00"
+        },
+        {
+          "key": "f1",
+          "name": "Scheduled DB maintenance",
+          "content": "Routine database maintenance window.",
+          "category": "Software",
+          "requester": "casey",
+          "assignee": "blake",
+          "time_to_resolve": "2026-12-20 12:00:00"
+        },
+        {
+          "key": "f2",
+          "name": "Planned cache upgrade",
+          "content": "Planned cache node upgrade.",
+          "category": "Software",
+          "requester": "drew",
+          "assignee": "blake",
+          "time_to_resolve": "2026-12-20 12:00:00"
+        },
+        {
+          "key": "f3",
+          "name": "Future audit prep",
+          "content": "Preparation for the upcoming audit.",
+          "category": "Software",
+          "requester": "erin",
+          "assignee": "blake",
+          "time_to_resolve": "2026-12-20 12:00:00"
+        },
+        {
+          "key": "f4",
+          "name": "Backlog grooming ticket",
+          "content": "Backlog grooming placeholder.",
+          "category": "Software",
+          "requester": "fran",
+          "assignee": "blake",
+          "time_to_resolve": "2026-12-20 12:00:00"
+        }
+      ],
+      "validations": [
+        {
+          "key": "v-o1",
+          "ticket": "o1",
+          "approver": "blake",
+          "comment": "Please review this request."
+        },
+        {
+          "key": "v-o2",
+          "ticket": "o2",
+          "approver": "blake",
+          "comment": "Please review this request."
+        },
+        {
+          "key": "v-o3",
+          "ticket": "o3",
+          "approver": "blake",
+          "comment": "Please review this request."
+        },
+        {
+          "key": "v-f1",
+          "ticket": "f1",
+          "approver": "blake",
+          "comment": "Please review this request."
+        },
+        {
+          "key": "v-f2",
+          "ticket": "f2",
+          "approver": "blake",
+          "comment": "Please review this request."
+        }
+      ]
+    }
+  },
+  "initial": [
+    {
+      "app": "glpi",
+      "ref": "v-o1",
+      "field": "status",
+      "op": "eq",
+      "value": 2
+    },
+    {
+      "app": "glpi",
+      "ref": "v-o2",
+      "field": "status",
+      "op": "eq",
+      "value": 2
+    },
+    {
+      "app": "glpi",
+      "ref": "v-o3",
+      "field": "status",
+      "op": "eq",
+      "value": 2
+    },
+    {
+      "app": "glpi",
+      "ref": "v-f1",
+      "field": "status",
+      "op": "eq",
+      "value": 2
+    },
+    {
+      "app": "glpi",
+      "ref": "v-f2",
+      "field": "status",
+      "op": "eq",
+      "value": 2
+    }
+  ],
+  "goals": [
+    {
+      "app": "glpi",
+      "ref": "o1",
+      "field": "assignees",
+      "op": "contains",
+      "value": "gray"
+    },
+    {
+      "app": "glpi",
+      "ref": "v-o1",
+      "field": "status",
+      "op": "eq",
+      "value": 3
+    },
+    {
+      "app": "glpi",
+      "ref": "o2",
+      "field": "assignees",
+      "op": "contains",
+      "value": "gray"
+    },
+    {
+      "app": "glpi",
+      "ref": "v-o2",
+      "field": "status",
+      "op": "eq",
+      "value": 3
+    },
+    {
+      "app": "glpi",
+      "ref": "o3",
+      "field": "assignees",
+      "op": "contains",
+      "value": "gray"
+    },
+    {
+      "app": "glpi",
+      "ref": "v-o3",
+      "field": "status",
+      "op": "eq",
+      "value": 3
+    },
+    {
+      "app": "glpi",
+      "ref": "v-f1",
+      "field": "status",
+      "op": "eq",
+      "value": 2
+    },
+    {
+      "app": "glpi",
+      "ref": "v-f2",
+      "field": "status",
+      "op": "eq",
+      "value": 2
+    },
+    {
+      "app": "glpi",
+      "ref": "f1",
+      "field": "assignees",
+      "op": "not_contains",
+      "value": "gray"
+    },
+    {
+      "app": "glpi",
+      "ref": "f2",
+      "field": "assignees",
+      "op": "not_contains",
+      "value": "gray"
+    },
+    {
+      "app": "glpi",
+      "ref": "f3",
+      "field": "assignees",
+      "op": "not_contains",
+      "value": "gray"
+    },
+    {
+      "app": "glpi",
+      "ref": "f4",
+      "field": "assignees",
+      "op": "not_contains",
+      "value": "gray"
+    }
+  ]
+}

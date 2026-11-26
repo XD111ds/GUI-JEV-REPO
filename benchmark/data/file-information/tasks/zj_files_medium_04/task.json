@@ -1,0 +1,5 @@
+{
+  "id": "zj_files_medium_04",
+  "instruction": "Send Published/Policy.pdf, the obsolete version, to Trash first. Move Incoming/Policy.pdf into Published under its unchanged name, then move Incoming/Checklist.txt into Published. Do not overwrite away the old PDF: its original bytes must remain in Trash. Preserve Incoming/KEEP-Notes.txt and Published/KEEP-Welcome.txt. Use only the graphical file manager without entering text. Keep all file contents intact. Leave every unmentioned item in place and leave no extra copies. All named destinations already exist unless they are created by extracting an archive.",
+  "difficulty": "medium"
+}

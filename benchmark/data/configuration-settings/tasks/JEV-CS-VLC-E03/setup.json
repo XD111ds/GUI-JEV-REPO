@@ -1,0 +1,47 @@
+{
+  "related_apps": [
+    "vlc"
+  ],
+  "setup_payload": {
+    "apps": [
+      "vlc"
+    ],
+    "initial_native": {
+      "vlc": {
+        "embedded-video": "1",
+        "qt-video-autoresize": "1",
+        "qt-pause-minimized": "0",
+        "play-and-pause": "0",
+        "fullscreen": "0",
+        "qt-continue": "1",
+        "qt-fs-controller": "1",
+        "metadata-network-access": "0",
+        "qt-recentplay": "1",
+        "video-title-show": "1",
+        "osd": "1",
+        "spu": "0",
+        "freetype-shadow-opacity": "0",
+        "freetype-background-opacity": "0",
+        "freetype-rel-fontsize": "18",
+        "freetype-outline-thickness": "0",
+        "freetype-color": "16777215",
+        "freetype-outline-color": "0",
+        "snapshot-path": "/home/user/Pictures",
+        "snapshot-format": "png",
+        "snapshot-sequential": "0",
+        "input-record-path": "/home/user/Videos",
+        "audio-time-stretch": "1",
+        "snapshot-prefix": "vlcsnap-",
+        "aout": "any",
+        "vout": "any",
+        "key-play-pause": "Space",
+        "key-quit": "Ctrl+q",
+        "freetype-font": "DejaVu Sans",
+        "sout-x264-preset": "ultrafast",
+        "sout-x264-tune": "film",
+        "text-renderer": "any",
+        "vod-server": "any"
+      }
+    }
+  }
+}

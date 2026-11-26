@@ -1,0 +1,231 @@
+{
+  "id": "M10",
+  "categories": [
+    "Input",
+    "Audio",
+    "Storage"
+  ],
+  "price_filters": [
+    60,
+    100,
+    160
+  ],
+  "products": [
+    {
+      "id": "IN301",
+      "sku": "RN-301I",
+      "name": "Aurora Field Input Device",
+      "category": "Input",
+      "price": 82,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "2 business days",
+      "compatibility": "Windows/macOS",
+      "spec": "Bluetooth",
+      "warranty": "2 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Graphite",
+        "Black"
+      ]
+    },
+    {
+      "id": "AU301",
+      "sku": "RN-301A",
+      "name": "Willow Quiet Audio Device",
+      "category": "Audio",
+      "price": 96,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "2 business days",
+      "compatibility": "Bluetooth",
+      "spec": "Closed-back",
+      "warranty": "2 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "AU300",
+      "sku": "RN-300A",
+      "name": "Nimbus Wave Audio Device",
+      "category": "Audio",
+      "price": 96,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "2 business days",
+      "compatibility": "3.5 mm",
+      "spec": "Closed-back",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "IN302",
+      "sku": "RN-302I",
+      "name": "Pioneer Home Input Device",
+      "category": "Input",
+      "price": 82,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "2 business days",
+      "compatibility": "Windows/macOS",
+      "spec": "Silent",
+      "warranty": "3 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Graphite",
+        "Black"
+      ]
+    },
+    {
+      "id": "IN303",
+      "sku": "RN-303I",
+      "name": "Quartz Core Input Device",
+      "category": "Input",
+      "price": 82,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "3 business days",
+      "compatibility": "Windows/macOS",
+      "spec": "Silent",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Graphite",
+        "Black"
+      ]
+    },
+    {
+      "id": "ST301",
+      "sku": "RN-301S",
+      "name": "Harbor Home Storage Device",
+      "category": "Storage",
+      "price": 138,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "2 business days",
+      "compatibility": "Windows/macOS",
+      "spec": "1TB NVMe",
+      "warranty": "2 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Silver",
+        "Black"
+      ]
+    },
+    {
+      "id": "ST300",
+      "sku": "RN-300S",
+      "name": "Cedar Field Storage Device",
+      "category": "Storage",
+      "price": 138,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "2 business days",
+      "compatibility": "USB-C",
+      "spec": "Encrypted",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Silver",
+        "Black"
+      ]
+    },
+    {
+      "id": "AU303",
+      "sku": "RN-303A",
+      "name": "Maple Home Audio Device",
+      "category": "Audio",
+      "price": 96,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "3 business days",
+      "compatibility": "3.5 mm",
+      "spec": "Closed-back",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    },
+    {
+      "id": "ST303",
+      "sku": "RN-303S",
+      "name": "Atlas Flow Storage Device",
+      "category": "Storage",
+      "price": 138,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "3 business days",
+      "compatibility": "Windows/macOS",
+      "spec": "Encrypted",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Silver",
+        "Black"
+      ]
+    },
+    {
+      "id": "IN300",
+      "sku": "RN-300I",
+      "name": "Flint Quiet Input Device",
+      "category": "Input",
+      "price": 82,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "2 business days",
+      "compatibility": "Universal USB-C",
+      "spec": "Silent",
+      "warranty": "1 year",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Graphite",
+        "Black"
+      ]
+    },
+    {
+      "id": "ST302",
+      "sku": "RN-302S",
+      "name": "Juniper Core Storage Device",
+      "category": "Storage",
+      "price": 138,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "2 business days",
+      "compatibility": "Windows/macOS",
+      "spec": "Encrypted",
+      "warranty": "3 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": [
+        "Silver",
+        "Black"
+      ]
+    },
+    {
+      "id": "AU302",
+      "sku": "RN-302A",
+      "name": "Cobalt Field Audio Device",
+      "category": "Audio",
+      "price": 96,
+      "rating": 4.6,
+      "stock": 4,
+      "delivery": "2 business days",
+      "compatibility": "3.5 mm",
+      "spec": "ANC",
+      "warranty": "3 years",
+      "description": "Review compatibility, specification, delivery, inventory, warranty, and available options before choosing.",
+      "variants": []
+    }
+  ],
+  "initial_state": {
+    "favorites": [],
+    "cart": {},
+    "variants": {},
+    "page": "home",
+    "filters": {},
+    "sort": "featured",
+    "search": "",
+    "search_history": [],
+    "checkout_started": false,
+    "events": []
+  }
+}

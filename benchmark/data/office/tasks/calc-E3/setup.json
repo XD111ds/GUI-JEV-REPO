@@ -1,0 +1,10 @@
+{
+  "inputs": [
+    {
+      "src": "inputs/Budget_Variance_Q3_2026.xlsx",
+      "dst": "/home/user/Desktop/office/calc-E3/Budget_Variance_Q3_2026.xlsx",
+      "sha256": "5446fe5b3d0e44c5b5a2c661463fb9c01bd4d5b64b3bfacebb1996af34b1025f"
+    }
+  ],
+  "open": "/home/user/Desktop/office/calc-E3/Budget_Variance_Q3_2026.xlsx"
+}

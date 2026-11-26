@@ -1,0 +1,81 @@
+{
+  "verification_mode": "constraints",
+  "expected": {
+    "favorites": [],
+    "cart": {
+      "IN411": 2,
+      "PO413": 2,
+      "WO412": 2,
+      "ST410": 2,
+      "NE411": 1
+    },
+    "variants": {
+      "IN411": "Graphite",
+      "WO412": "Black",
+      "ST410": "Black"
+    },
+    "page": "cart",
+    "checkout_started": false,
+    "budget": 1039,
+    "required_search_terms": [
+      "Input",
+      "Power",
+      "Workspace",
+      "Storage",
+      "Network"
+    ]
+  },
+  "selection_rules": [
+    {
+      "category": "Input",
+      "min_rating": 4.5,
+      "min_stock": 2,
+      "max_delivery_days": 2,
+      "quantity": 2,
+      "compatibility": "Windows/macOS",
+      "spec": "Ergonomic",
+      "required_variant": "Graphite"
+    },
+    {
+      "category": "Power",
+      "min_rating": 4.5,
+      "min_stock": 2,
+      "max_delivery_days": 2,
+      "quantity": 2,
+      "compatibility": "Dual monitors",
+      "spec": "USB-C dock",
+      "preference": "lowest_price"
+    },
+    {
+      "category": "Workspace",
+      "min_rating": 4.5,
+      "min_stock": 2,
+      "max_delivery_days": 2,
+      "quantity": 2,
+      "compatibility": "27-inch monitor",
+      "spec": "VESA",
+      "required_variant": "Black",
+      "preference": "longest_warranty"
+    },
+    {
+      "category": "Storage",
+      "min_rating": 4.5,
+      "min_stock": 2,
+      "max_delivery_days": 2,
+      "quantity": 2,
+      "compatibility": "Windows/macOS",
+      "spec": "Encrypted",
+      "required_variant": "Black",
+      "preference": "fastest_delivery"
+    },
+    {
+      "category": "Network",
+      "min_rating": 4.5,
+      "min_stock": 1,
+      "max_delivery_days": 2,
+      "quantity": 1,
+      "compatibility": "Fiber modem",
+      "spec": "Mesh"
+    }
+  ]
+}

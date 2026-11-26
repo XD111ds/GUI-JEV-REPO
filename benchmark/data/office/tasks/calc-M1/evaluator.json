@@ -1,0 +1,5 @@
+{
+  "output": "/home/user/Desktop/office/calc-M1/Inventory_Restock_Nov2026.xlsx",
+  "module": "evaluator.py",
+  "expected": "goals.json"
+}

@@ -1,0 +1,5 @@
+{
+  "id": "E6",
+  "instruction": "Turn the existing square showcase sign into a rounded sign as shown in reference.png. Edit only the Plate layer of the open initial.xcf: make all four corners transparent with a circular radius of approximately 20 pixels. Preserve the 400x160 canvas, the existing Title layer's pixels, position and visibility, and the blue plate colour. Keep the two named layers separately editable. Save initial.xcf and replace the existing initial.png beside it with the transparent PNG export. Use only GUI controls; do not type text, numbers, filenames, paths or code.",
+  "difficulty": "easy"
+}

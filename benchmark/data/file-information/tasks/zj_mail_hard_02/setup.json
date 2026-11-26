@@ -1,0 +1,133 @@
+{
+  "task_id": "zj_mail_hard_02",
+  "kind": "mail",
+  "folders": [
+    "Holding",
+    "Inbox",
+    "Projects",
+    "Projects/Orion",
+    "Projects/Vega",
+    "Trash",
+    "Unsent Messages"
+  ],
+  "messages": [
+    {
+      "key": "message-001",
+      "asset": "assets/message-001.eml",
+      "subject": "Project update",
+      "initial_folder": "Inbox",
+      "initial_read": true,
+      "initial_starred": false,
+      "initial_tags": [
+        "$label5"
+      ]
+    },
+    {
+      "key": "message-002",
+      "asset": "assets/message-002.eml",
+      "subject": "Project update",
+      "initial_folder": "Inbox",
+      "initial_read": false,
+      "initial_starred": true,
+      "initial_tags": [
+        "$label1"
+      ]
+    },
+    {
+      "key": "message-003",
+      "asset": "assets/message-003.eml",
+      "subject": "Project update",
+      "initial_folder": "Inbox",
+      "initial_read": false,
+      "initial_starred": false,
+      "initial_tags": [
+        "$label3"
+      ]
+    },
+    {
+      "key": "message-004",
+      "asset": "assets/message-004.eml",
+      "subject": "Project update",
+      "initial_folder": "Holding",
+      "initial_read": true,
+      "initial_starred": false,
+      "initial_tags": [
+        "$label5"
+      ]
+    },
+    {
+      "key": "message-005",
+      "asset": "assets/message-005.eml",
+      "subject": "Project update",
+      "initial_folder": "Holding",
+      "initial_read": false,
+      "initial_starred": true,
+      "initial_tags": [
+        "$label1"
+      ]
+    },
+    {
+      "key": "message-006",
+      "asset": "assets/message-006.eml",
+      "subject": "Project update",
+      "initial_folder": "Holding",
+      "initial_read": false,
+      "initial_starred": false,
+      "initial_tags": [
+        "$label3"
+      ]
+    },
+    {
+      "key": "message-007",
+      "asset": "assets/message-007.eml",
+      "subject": "Keep - Orion baseline",
+      "initial_folder": "Projects/Orion",
+      "initial_read": false,
+      "initial_starred": true,
+      "initial_tags": []
+    },
+    {
+      "key": "message-008",
+      "asset": "assets/message-008.eml",
+      "subject": "Keep - Vega baseline",
+      "initial_folder": "Projects/Vega",
+      "initial_read": true,
+      "initial_starred": false,
+      "initial_tags": []
+    }
+  ],
+  "assets": {
+    "assets/message-001.eml": {
+      "sha256": "af0f6f978c36395200ba033f75a03a05f975e3b1bee2e9f117a547a6392add81",
+      "bytes": 454
+    },
+    "assets/message-002.eml": {
+      "sha256": "3809771f3ebe06b49d38e2c0c005463e9249acbc2ba8569559344a1d8a23a728",
+      "bytes": 452
+    },
+    "assets/message-003.eml": {
+      "sha256": "c07b13bbfcc30e0ba3e4e812c28e6de142760e1d26acb3d81176fed49d31c5b6",
+      "bytes": 455
+    },
+    "assets/message-004.eml": {
+      "sha256": "2b00c4f4f52861c06fc5a5cd388c41b8b95dc8554a3f2fb0fbf73befb5236cd9",
+      "bytes": 454
+    },
+    "assets/message-005.eml": {
+      "sha256": "e228a09c4593cf9d2fa428a2f26897182da3bd82afcd28be2bc42b41cd972d29",
+      "bytes": 452
+    },
+    "assets/message-006.eml": {
+      "sha256": "abd973a11d32a42610a76825f311077fe80a4b00ebde1c9aaf421ca29e517689",
+      "bytes": 455
+    },
+    "assets/message-007.eml": {
+      "sha256": "ad035529dd1185a9d3a9bfa27dbf75ceb182348c31cf272488f5e991c1d30295",
+      "bytes": 473
+    },
+    "assets/message-008.eml": {
+      "sha256": "391df920300b64e9a0f2180ccedb43f53184c461209aadec5b5541d36633c155",
+      "bytes": 471
+    }
+  }
+}

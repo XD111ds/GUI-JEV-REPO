@@ -1,0 +1,66 @@
+{
+  "verification_mode": "exact",
+  "expected": {
+    "favorites": [],
+    "cart": {
+      "AU241": 1,
+      "VI243": 1,
+      "ST240": 2,
+      "PO243": 1
+    },
+    "variants": {
+      "AU241": "Black",
+      "VI243": "Black"
+    },
+    "page": "cart",
+    "checkout_started": false,
+    "budget": 630,
+    "required_search_terms": [
+      "Audio",
+      "Video",
+      "Storage",
+      "Power"
+    ]
+  },
+  "selection_rules": [
+    {
+      "category": "Audio",
+      "min_rating": 4.5,
+      "min_stock": 1,
+      "max_delivery_days": 2,
+      "compatibility": "3.5 mm",
+      "spec": "Closed-back",
+      "required_variant": "Black",
+      "preference": "highest_stock"
+    },
+    {
+      "category": "Video",
+      "min_rating": 4.5,
+      "min_stock": 1,
+      "max_delivery_days": 2,
+      "compatibility": "Tripod mount",
+      "spec": "Low-light",
+      "required_variant": "Black",
+      "preference": "fastest_delivery"
+    },
+    {
+      "category": "Storage",
+      "min_rating": 4.5,
+      "min_stock": 2,
+      "max_delivery_days": 2,
+      "quantity": 2,
+      "compatibility": "USB-C",
+      "spec": "1TB NVMe",
+      "preference": "lowest_price"
+    },
+    {
+      "category": "Power",
+      "min_rating": 4.5,
+      "min_stock": 1,
+      "max_delivery_days": 2,
+      "compatibility": "USB-C devices",
+      "spec": "65W GaN",
+      "preference": "highest_rating"
+    }
+  ]
+}

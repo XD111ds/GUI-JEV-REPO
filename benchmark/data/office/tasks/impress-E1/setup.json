@@ -1,0 +1,10 @@
+{
+  "inputs": [
+    {
+      "src": "inputs/Q4_Service_Review_Contoso.pptx",
+      "dst": "/home/user/Desktop/office/impress-E1/Q4_Service_Review_Contoso.pptx",
+      "sha256": "b20f2b515e57a89b27549746ebfbe0a912a4be60a8347826ef2c572b32698d93"
+    }
+  ],
+  "open": "/home/user/Desktop/office/impress-E1/Q4_Service_Review_Contoso.pptx"
+}

@@ -1,0 +1,116 @@
+{
+  "task_id": "zj_mail_hard_03",
+  "kind": "mail",
+  "folders": [
+    "Action",
+    "Audit",
+    "Inbox",
+    "Records",
+    "Records/2026",
+    "Trash",
+    "Unsent Messages"
+  ],
+  "messages": [
+    {
+      "key": "message-001",
+      "asset": "assets/message-001.eml",
+      "subject": "Approval - venue",
+      "initial_folder": "Inbox",
+      "initial_read": false,
+      "initial_starred": false,
+      "initial_tags": [
+        "$label5"
+      ]
+    },
+    {
+      "key": "message-002",
+      "asset": "assets/message-002.eml",
+      "subject": "Approval - budget",
+      "initial_folder": "Inbox",
+      "initial_read": false,
+      "initial_starred": false,
+      "initial_tags": [
+        "$label5"
+      ]
+    },
+    {
+      "key": "message-003",
+      "asset": "assets/message-003.eml",
+      "subject": "Contract - signed",
+      "initial_folder": "Inbox",
+      "initial_read": false,
+      "initial_starred": false,
+      "initial_tags": []
+    },
+    {
+      "key": "message-004",
+      "asset": "assets/message-004.eml",
+      "subject": "Pending - countersign",
+      "initial_folder": "Inbox",
+      "initial_read": false,
+      "initial_starred": true,
+      "initial_tags": [
+        "$label4"
+      ]
+    },
+    {
+      "key": "message-005",
+      "asset": "assets/message-005.eml",
+      "subject": "Keep - general reference",
+      "initial_folder": "Inbox",
+      "initial_read": true,
+      "initial_starred": false,
+      "initial_tags": []
+    },
+    {
+      "key": "message-006",
+      "asset": "assets/message-006.eml",
+      "subject": "Keep - prior audit",
+      "initial_folder": "Audit",
+      "initial_read": false,
+      "initial_starred": false,
+      "initial_tags": [
+        "$label1"
+      ]
+    },
+    {
+      "key": "message-007",
+      "asset": "assets/message-007.eml",
+      "subject": "Keep - records index",
+      "initial_folder": "Records/2026",
+      "initial_read": true,
+      "initial_starred": false,
+      "initial_tags": []
+    }
+  ],
+  "assets": {
+    "assets/message-001.eml": {
+      "sha256": "9a9a79e7a3248e79e342c3f72f093b1ee0e2df82f63c2e841b8f479b547e2d33",
+      "bytes": 467
+    },
+    "assets/message-002.eml": {
+      "sha256": "08c9661dc57d22b0d6ad6b7a21d986910267c80d939a5bb0565c4fe8a81b9a1f",
+      "bytes": 469
+    },
+    "assets/message-003.eml": {
+      "sha256": "daef69a4ec59f8ba57faf452d59a6f4dff0e057ec234e5e847b2c2810c974d48",
+      "bytes": 469
+    },
+    "assets/message-004.eml": {
+      "sha256": "7b340c357b620430e72aa6102260de3b5210ea1ffc8e19f96ab35e54cb46798f",
+      "bytes": 477
+    },
+    "assets/message-005.eml": {
+      "sha256": "4bc5da1efe9eabc4fe7d7e198f19372a5031ccabc01143cb53c1ed3dc0b53ae6",
+      "bytes": 483
+    },
+    "assets/message-006.eml": {
+      "sha256": "5bcc3529501f1d5cf550fa2caccb1eeff323b979f308a62ca88372ee8b58a1a5",
+      "bytes": 471
+    },
+    "assets/message-007.eml": {
+      "sha256": "d5b64dd547ea2bcb30cf4fb27afd25e4e4efa4eafa5c21ef37a4327223cc5d04",
+      "bytes": 475
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "inputs": [
+    {
+      "src": "inputs/Cleaning_Services_Agreement.docx",
+      "dst": "/home/user/Desktop/office/writer-E4/Cleaning_Services_Agreement.docx",
+      "sha256": "0d1c961fde0d6793c0dd07e6ce5f92d228886148674507b2c923c3c145949a0f"
+    }
+  ],
+  "open": "/home/user/Desktop/office/writer-E4/Cleaning_Services_Agreement.docx"
+}

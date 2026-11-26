@@ -1,0 +1,24 @@
+{
+  "final_directories": [
+    "Drafts",
+    "Receipts"
+  ],
+  "files": {
+    "file-001": {
+      "final": [
+        "Receipts/Taxi.pdf"
+      ],
+      "trash": false
+    },
+    "file-002": {
+      "final": [],
+      "trash": true
+    },
+    "file-003": {
+      "final": [
+        "Receipts/Hotel.pdf"
+      ],
+      "trash": false
+    }
+  }
+}

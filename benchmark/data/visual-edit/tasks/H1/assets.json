@@ -1,0 +1,32 @@
+[
+  {
+    "path": "inputs/camera-0.png",
+    "destination": "/home/user/Desktop/visual-edit/H1/camera-0.png",
+    "sha256": "dda4e7251d1f934d1704fb23b02878efee7a375256d556fdbbcab182c7d287fb"
+  },
+  {
+    "path": "inputs/camera-1.png",
+    "destination": "/home/user/Desktop/visual-edit/H1/camera-1.png",
+    "sha256": "3841bf18ed521a3b3ff08902b37f995781be99e93ca04b843d4ebc6b664d3676"
+  },
+  {
+    "path": "inputs/initial.mlt",
+    "destination": "/home/user/Desktop/visual-edit/H1/initial.mlt",
+    "sha256": "3d856d5d3e66d4f296390069ff9102762c674a18c15e5301821af2c2b68217c6"
+  },
+  {
+    "path": "inputs/reference.png",
+    "destination": "/home/user/Desktop/visual-edit/H1/reference.png",
+    "sha256": "75380f25d910c2ef1051ef2a4f4dcbdee82da4e0c59e9d5836d18ef3d4687ce4"
+  },
+  {
+    "path": "inputs/shot01.mp4",
+    "destination": "/home/user/Desktop/visual-edit/H1/shot01.mp4",
+    "sha256": "6da53a15c5a3783bc9de52454a2a4526d2e731f948052108aa3a2b2003b386d0"
+  },
+  {
+    "path": "inputs/shot02.mp4",
+    "destination": "/home/user/Desktop/visual-edit/H1/shot02.mp4",
+    "sha256": "513305b0786f5257da0fc4821dafcb2873182b156040118a66354988fec29cfa"
+  }
+]

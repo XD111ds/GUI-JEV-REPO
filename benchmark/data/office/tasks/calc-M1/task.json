@@ -1,0 +1,5 @@
+{
+  "id": "calc-M1",
+  "instruction": "Inventory_Restock_Nov2026.xlsx is open. Prepare the Inventory sheet for the weekly restock meeting: sort the item rows by Category and then by Product (both A to Z), keeping each item's row together across all columns and the header in row 1. Apply the existing \"Bad\" cell style to every item row whose Stock Status is LOW (columns A to G of that row) and to nothing else. Hide the two helper columns H and I, and freeze the header row so it stays visible when scrolling. Do not delete, hide or edit any rows, and leave the Suppliers and Notes sheets unchanged. If you use AutoFilter, turn it off completely when you are done. Save the file in place, keeping its current format.",
+  "difficulty": "hard"
+}

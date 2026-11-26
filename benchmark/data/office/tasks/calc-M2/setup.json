@@ -1,0 +1,10 @@
+{
+  "inputs": [
+    {
+      "src": "inputs/AP_Invoice_Register_Oct2026.xlsx",
+      "dst": "/home/user/Desktop/office/calc-M2/AP_Invoice_Register_Oct2026.xlsx",
+      "sha256": "d054fe9dd8e5050f65a1a3156c096e214d480ac316fb1ebe2af22f3921d09daf"
+    }
+  ],
+  "open": "/home/user/Desktop/office/calc-M2/AP_Invoice_Register_Oct2026.xlsx"
+}

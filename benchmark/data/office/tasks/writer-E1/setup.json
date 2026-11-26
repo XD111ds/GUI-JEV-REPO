@@ -1,0 +1,10 @@
+{
+  "inputs": [
+    {
+      "src": "inputs/Notice_Office_Relocation.docx",
+      "dst": "/home/user/Desktop/office/writer-E1/Notice_Office_Relocation.docx",
+      "sha256": "8cdfa0d2d58345da168135d2c45e739ff7fa90bb1f598fb7a7617ab65b5b64de"
+    }
+  ],
+  "open": "/home/user/Desktop/office/writer-E1/Notice_Office_Relocation.docx"
+}

@@ -1,0 +1,5 @@
+{
+  "id": "zj_mail_medium_03",
+  "instruction": "Recover Action - missing contract from Trash into Inbox and Receipt - missing hotel from Trash into Receipts. Leave Junk - expired offer in Trash. Keep Pending - transport in Inbox and Receipt - taxi in Receipts, preserving all flags and tags. Work only in Thunderbird's Local Folders using GUI controls, without entering text. All destination folders and standard tags already exist. Preserve every message's sender, subject, date and body, and do not send email. Unless explicitly requested, leave each message's folder, read status, star and tags unchanged. Automatic marking-as-read on selection is disabled.",
+  "difficulty": "medium"
+}

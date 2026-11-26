@@ -1,0 +1,5 @@
+{
+  "id": "zj_mail_hard_01",
+  "instruction": "Move Action - contract and Action - venue to Action, make them unread and starred, with exactly Important and To Do tags. Move Receipt - taxi and Receipt - hotel to Finance, make them read and unstarred with exactly Work. Move Done - catering and Done - transport to Completed, make them read and unstarred with no tags. Leave Keep - unresolved and every existing destination message unchanged. Work only in Thunderbird's Local Folders using GUI controls, without entering text. All destination folders and standard tags already exist. Preserve every message's sender, subject, date and body, and do not send email. Unless explicitly requested, leave each message's folder, read status, star and tags unchanged. Automatic marking-as-read on selection is disabled.",
+  "difficulty": "hard"
+}

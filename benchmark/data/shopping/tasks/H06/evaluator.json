@@ -1,0 +1,63 @@
+{
+  "verification_mode": "constraints",
+  "expected": {
+    "favorites": [],
+    "cart": {
+      "NE462": 2,
+      "ST460": 3,
+      "PO462": 2,
+      "IN460": 3
+    },
+    "variants": {
+      "ST460": "Black"
+    },
+    "page": "cart",
+    "checkout_started": false,
+    "budget": 1073,
+    "required_search_terms": [
+      "Network",
+      "Storage",
+      "Power",
+      "Input"
+    ]
+  },
+  "selection_rules": [
+    {
+      "category": "Network",
+      "min_rating": 4.5,
+      "min_stock": 2,
+      "max_delivery_days": 2,
+      "quantity": 2,
+      "compatibility": "Ethernet",
+      "spec": "Wi-Fi 6"
+    },
+    {
+      "category": "Storage",
+      "min_rating": 4.5,
+      "min_stock": 3,
+      "max_delivery_days": 2,
+      "quantity": 3,
+      "compatibility": "Windows/macOS",
+      "spec": "Encrypted",
+      "required_variant": "Black"
+    },
+    {
+      "category": "Power",
+      "min_rating": 4.5,
+      "min_stock": 2,
+      "max_delivery_days": 2,
+      "quantity": 2,
+      "compatibility": "Laptop 100W",
+      "spec": "100W PD"
+    },
+    {
+      "category": "Input",
+      "min_rating": 4.5,
+      "min_stock": 3,
+      "max_delivery_days": 2,
+      "quantity": 3,
+      "compatibility": "Windows/macOS",
+      "spec": "Silent"
+    }
+  ]
+}

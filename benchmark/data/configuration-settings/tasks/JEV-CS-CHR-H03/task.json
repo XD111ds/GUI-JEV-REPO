@@ -1,0 +1,5 @@
+{
+  "id": "JEV-CS-CHR-H03",
+  "instruction": "资料应自动保存到已有 Downloads/Research，PDF 直接下载且不逐次询问。repo 和 archive 允许批量下载但禁止弹窗；billing 禁止批量下载但允许弹窗；ads 与 trial 两项都禁止。以上五站通知全部阻止。域名均为 .lab.test。 所有设置原位生效；仅使用可见界面的控件和非文本快捷键，不键入新文字；可以复制粘贴已有元素或内容。所有默认权限、alerts 通知许可、书签、现有文件和非目标网站配置保持不变；不执行实际下载。",
+  "difficulty": "hard"
+}

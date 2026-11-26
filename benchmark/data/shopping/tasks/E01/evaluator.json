@@ -1,0 +1,35 @@
+{
+  "verification_mode": "exact",
+  "expected": {
+    "favorites": [
+      "IN011"
+    ],
+    "cart": {},
+    "variants": {},
+    "page": "favorites",
+    "checkout_started": false,
+    "filters": {
+      "rating": 4.5,
+      "price": 100,
+      "stock": true
+    },
+    "sort": "price_asc",
+    "budget": 100,
+    "required_search_terms": [
+      "Input"
+    ]
+  },
+  "selection_rules": [
+    {
+      "category": "Input",
+      "min_rating": 4.5,
+      "min_stock": 1,
+      "max_delivery_days": 2,
+      "compatibility": "Universal USB-C",
+      "spec": "Bluetooth",
+      "warranty": "2 years",
+      "max_price": 100,
+      "preference": "lowest_price"
+    }
+  ]
+}

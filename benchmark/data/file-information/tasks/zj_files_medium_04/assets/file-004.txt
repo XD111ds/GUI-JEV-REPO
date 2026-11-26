@@ -1,0 +1,2 @@
+Replace a stale publication recoverably: KEEP-Notes.txt
+Original task-owned content; preserve this file.

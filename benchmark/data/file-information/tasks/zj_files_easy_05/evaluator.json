@@ -1,0 +1,26 @@
+{
+  "final_directories": [
+    ".intake",
+    "Review"
+  ],
+  "files": {
+    "file-001": {
+      "final": [
+        "Review/Release-Checklist.txt"
+      ],
+      "trash": false
+    },
+    "file-002": {
+      "final": [
+        ".intake/KEEP-Reference.txt"
+      ],
+      "trash": false
+    },
+    "file-003": {
+      "final": [
+        "README.txt"
+      ],
+      "trash": false
+    }
+  }
+}

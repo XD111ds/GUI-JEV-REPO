@@ -1,0 +1,5 @@
+{
+  "output": "/home/user/Desktop/office/calc-E3/Budget_Variance_Q3_2026.xlsx",
+  "module": "evaluator.py",
+  "expected": "goals.json"
+}

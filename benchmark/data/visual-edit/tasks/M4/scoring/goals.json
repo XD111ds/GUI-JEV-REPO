@@ -1,0 +1,27 @@
+{
+  "frames": 420,
+  "pixel_mae_max": 8,
+  "project_export_mae_max": 3,
+  "source_media": [
+    "shot01.mp4"
+  ],
+  "speed_segments": [
+    [
+      0,
+      90,
+      1
+    ],
+    [
+      90,
+      210,
+      0.5
+    ],
+    [
+      210,
+      300,
+      1
+    ]
+  ],
+  "protected_regions": [],
+  "requires_timewarp_validation": true
+}

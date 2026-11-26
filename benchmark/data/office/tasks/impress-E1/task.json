@@ -1,0 +1,5 @@
+{
+  "id": "impress-E1",
+  "instruction": "Q4_Service_Review_Contoso.pptx is open. I'm presenting this deck to Contoso tomorrow and the slides got shuffled while the team was editing it. Put the section slides in the order listed on the Agenda slide; the cover and the Agenda stay first, and the Thank You slide comes after all the sections. The two slides whose titles start with \"Backup:\" must not appear when I present, but keep them in the file (where they sit does not matter). Do not change the content of any slide. Save the file in place, keeping its current format.",
+  "difficulty": "easy"
+}

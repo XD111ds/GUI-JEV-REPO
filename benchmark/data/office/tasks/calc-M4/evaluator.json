@@ -1,0 +1,5 @@
+{
+  "output": "/home/user/Desktop/office/calc-M4/Regional_Sales_Oct2026.xlsx",
+  "module": "evaluator.py",
+  "expected": "goals.json"
+}

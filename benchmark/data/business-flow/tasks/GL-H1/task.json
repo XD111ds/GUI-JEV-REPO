@@ -1,0 +1,5 @@
+{
+  "id": "GL-H1",
+  "instruction": "Apply the triage policy described in the ticket titled \"IT triage policy (read first)\": Access requests from pre-cleared requesters are approved and then resolved with the Standard Resolution template; all other Access requests are refused, pasting the standard rejection note quoted in the policy ticket as the reason; Hardware tickets past their deadline get Gray added as an assigned technician. Never modify the policy ticket.",
+  "difficulty": "hard"
+}

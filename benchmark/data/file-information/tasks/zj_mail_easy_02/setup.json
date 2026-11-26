@@ -1,0 +1,65 @@
+{
+  "task_id": "zj_mail_easy_02",
+  "kind": "mail",
+  "folders": [
+    "Inbox",
+    "Trash",
+    "Unsent Messages"
+  ],
+  "messages": [
+    {
+      "key": "message-001",
+      "asset": "assets/message-001.eml",
+      "subject": "Reminder - renew badge",
+      "initial_folder": "Inbox",
+      "initial_read": false,
+      "initial_starred": false,
+      "initial_tags": []
+    },
+    {
+      "key": "message-002",
+      "asset": "assets/message-002.eml",
+      "subject": "Reminder - book room",
+      "initial_folder": "Inbox",
+      "initial_read": true,
+      "initial_starred": false,
+      "initial_tags": []
+    },
+    {
+      "key": "message-003",
+      "asset": "assets/message-003.eml",
+      "subject": "Resolved - room booked",
+      "initial_folder": "Inbox",
+      "initial_read": false,
+      "initial_starred": true,
+      "initial_tags": []
+    },
+    {
+      "key": "message-004",
+      "asset": "assets/message-004.eml",
+      "subject": "Reference - office hours",
+      "initial_folder": "Inbox",
+      "initial_read": true,
+      "initial_starred": false,
+      "initial_tags": []
+    }
+  ],
+  "assets": {
+    "assets/message-001.eml": {
+      "sha256": "a7b15f2fb59b668e99bb173e5036aace2e0370bfa1482a232f039a649b8c98e5",
+      "bytes": 457
+    },
+    "assets/message-002.eml": {
+      "sha256": "cd72bd0c96bc55accd1580a13b7d36a9aaff4b14757e038bba0c4a8e5d52fed6",
+      "bytes": 453
+    },
+    "assets/message-003.eml": {
+      "sha256": "afd99923684ce5633e6861415f6befd92955fce29ff9ca0b2ba44657b9c0d3fa",
+      "bytes": 457
+    },
+    "assets/message-004.eml": {
+      "sha256": "2c2e642a8dda0d4d4e6acadbc3179cd8f55e66347d2c1fe9cfd11c3e1ec665c2",
+      "bytes": 461
+    }
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "output": "/home/user/Desktop/office/writer-E1/Notice_Office_Relocation.docx",
+  "module": "evaluator.py",
+  "expected": "goals.json"
+}

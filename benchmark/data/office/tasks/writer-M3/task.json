@@ -1,0 +1,5 @@
+{
+  "id": "writer-M3",
+  "instruction": "Ops_Review_Appendix_B.docx is open. Turn the raw data in this appendix into proper tables: convert each of the two comma-separated data blocks (under 'Table B1' and under 'Table B2') into a table with one row per line and one column per comma-separated value. The bold table labels and the 'Source:' lines must stay ordinary paragraphs outside the tables. For both tables: apply the 'Box List Blue' AutoFormat style, make the first row a heading row that repeats at the top of each page, and right-align every column except the first one (header cells included). All values must stay exactly as they are written now. Save the file in place, keeping its current format.",
+  "difficulty": "medium"
+}

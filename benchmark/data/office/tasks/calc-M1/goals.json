@@ -1,0 +1,423 @@
+{
+ "sheet": "Inventory",
+ "sheets": [
+  "Inventory",
+  "Suppliers",
+  "Notes"
+ ],
+ "header": [
+  "SKU",
+  "Product",
+  "Category",
+  "Supplier",
+  "On Hand",
+  "Reorder Point",
+  "Stock Status",
+  "Helper: Days Cover",
+  "Helper: Count Batch"
+ ],
+ "style": "Bad",
+ "style_cols": 7,
+ "hidden_cols": [
+  8,
+  9
+ ],
+ "expected_rows": [
+  [
+   "BEV-125",
+   "Apple Juice 1L",
+   "Beverages",
+   "Summit Beverages",
+   28,
+   60,
+   "LOW",
+   3.5,
+   2
+  ],
+  [
+   "BEV-252",
+   "Cola 330ml 6-pack",
+   "Beverages",
+   "Summit Beverages",
+   72,
+   24,
+   "OK",
+   24.0,
+   4
+  ],
+  [
+   "BEV-302",
+   "Green Tea 500ml",
+   "Beverages",
+   "Summit Beverages",
+   32,
+   48,
+   "LOW",
+   10.7,
+   4
+  ],
+  [
+   "BEV-267",
+   "Mineral Water 1.5L",
+   "Beverages",
+   "Summit Beverages",
+   159,
+   40,
+   "OVER",
+   19.9,
+   3
+  ],
+  [
+   "BEV-131",
+   "Orange Juice 1L",
+   "Beverages",
+   "Summit Beverages",
+   14,
+   48,
+   "LOW",
+   7.0,
+   1
+  ],
+  [
+   "BEV-270",
+   "Sparkling Water 500ml",
+   "Beverages",
+   "Summit Beverages",
+   45,
+   20,
+   "OK",
+   7.5,
+   4
+  ],
+  [
+   "CLE-233",
+   "Bleach 2L",
+   "Cleaning",
+   "CleanCo Wholesale",
+   176,
+   48,
+   "OVER",
+   44.0,
+   2
+  ],
+  [
+   "CLE-160",
+   "Dish Soap 750ml",
+   "Cleaning",
+   "CleanCo Wholesale",
+   70,
+   36,
+   "OK",
+   35.0,
+   2
+  ],
+  [
+   "CLE-175",
+   "Glass Cleaner 500ml",
+   "Cleaning",
+   "CleanCo Wholesale",
+   2,
+   30,
+   "LOW",
+   0.2,
+   1
+  ],
+  [
+   "CLE-197",
+   "Laundry Pods 30ct",
+   "Cleaning",
+   "CleanCo Wholesale",
+   172,
+   48,
+   "OVER",
+   21.5,
+   1
+  ],
+  [
+   "CLE-103",
+   "Paper Towels 6-roll",
+   "Cleaning",
+   "CleanCo Wholesale",
+   98,
+   36,
+   "OK",
+   19.6,
+   2
+  ],
+  [
+   "CLE-183",
+   "Sponges 10-pack",
+   "Cleaning",
+   "CleanCo Wholesale",
+   26,
+   24,
+   "OK",
+   3.2,
+   2
+  ],
+  [
+   "DAI-292",
+   "Butter 250g",
+   "Dairy",
+   "Greenfield Dairy",
+   6,
+   30,
+   "LOW",
+   1.2,
+   3
+  ],
+  [
+   "DAI-254",
+   "Cheddar Cheese 400g",
+   "Dairy",
+   "Greenfield Dairy",
+   88,
+   48,
+   "OK",
+   14.7,
+   1
+  ],
+  [
+   "DAI-214",
+   "Cream Cheese 200g",
+   "Dairy",
+   "Greenfield Dairy",
+   164,
+   60,
+   "OK",
+   18.2,
+   2
+  ],
+  [
+   "DAI-168",
+   "Greek Yogurt 500g",
+   "Dairy",
+   "Greenfield Dairy",
+   97,
+   40,
+   "OK",
+   12.1,
+   4
+  ],
+  [
+   "DAI-224",
+   "Milk 2L",
+   "Dairy",
+   "Greenfield Dairy",
+   13,
+   40,
+   "LOW",
+   1.4,
+   4
+  ],
+  [
+   "DAI-116",
+   "Sour Cream 300ml",
+   "Dairy",
+   "Greenfield Dairy",
+   109,
+   40,
+   "OK",
+   21.8,
+   2
+  ],
+  [
+   "PAN-305",
+   "Basmati Rice 2kg",
+   "Pantry",
+   "Harbor Foods",
+   186,
+   60,
+   "OVER",
+   20.7,
+   4
+  ],
+  [
+   "PAN-208",
+   "Canned Tomatoes 400g",
+   "Pantry",
+   "Harbor Foods",
+   88,
+   40,
+   "OK",
+   44.0,
+   4
+  ],
+  [
+   "PAN-288",
+   "Olive Oil 1L",
+   "Pantry",
+   "Harbor Foods",
+   23,
+   60,
+   "LOW",
+   3.8,
+   1
+  ],
+  [
+   "PAN-142",
+   "Peanut Butter 340g",
+   "Pantry",
+   "Harbor Foods",
+   33,
+   24,
+   "OK",
+   3.7,
+   3
+  ],
+  [
+   "PAN-136",
+   "Penne Pasta 500g",
+   "Pantry",
+   "Harbor Foods",
+   76,
+   40,
+   "OK",
+   8.4,
+   2
+  ],
+  [
+   "PAN-110",
+   "Rolled Oats 1kg",
+   "Pantry",
+   "Harbor Foods",
+   110,
+   48,
+   "OK",
+   22.0,
+   3
+  ],
+  [
+   "SNA-154",
+   "Almonds 200g",
+   "Snacks",
+   "Trailmix Distributors",
+   99,
+   36,
+   "OK",
+   33.0,
+   4
+  ],
+  [
+   "SNA-244",
+   "Chocolate Bar 100g",
+   "Snacks",
+   "Trailmix Distributors",
+   56,
+   60,
+   "LOW",
+   8.0,
+   4
+  ],
+  [
+   "SNA-279",
+   "Granola Bars 6-pack",
+   "Snacks",
+   "Trailmix Distributors",
+   30,
+   24,
+   "OK",
+   7.5,
+   1
+  ],
+  [
+   "SNA-230",
+   "Popcorn 3-pack",
+   "Snacks",
+   "Trailmix Distributors",
+   5,
+   48,
+   "LOW",
+   0.6,
+   2
+  ],
+  [
+   "SNA-187",
+   "Potato Chips 150g",
+   "Snacks",
+   "Trailmix Distributors",
+   224,
+   60,
+   "OVER",
+   28.0,
+   4
+  ],
+  [
+   "SNA-200",
+   "Pretzels 250g",
+   "Snacks",
+   "Trailmix Distributors",
+   55,
+   20,
+   "OK",
+   7.9,
+   1
+  ]
+ ],
+ "low_rows": [
+  2,
+  4,
+  6,
+  10,
+  14,
+  18,
+  22,
+  27,
+  29
+ ],
+ "values": {
+  "Suppliers": [
+   [
+    "Supplier ID",
+    "Supplier",
+    "Order Email",
+    "Lead Time"
+   ],
+   [
+    "SUP-01",
+    "Harbor Foods",
+    "orders@harborfoods.example",
+    "3 days"
+   ],
+   [
+    "SUP-02",
+    "Greenfield Dairy",
+    "supply@greenfield.example",
+    "2 days"
+   ],
+   [
+    "SUP-03",
+    "CleanCo Wholesale",
+    "sales@cleanco.example",
+    "5 days"
+   ],
+   [
+    "SUP-04",
+    "Summit Beverages",
+    "trade@summitbev.example",
+    "4 days"
+   ],
+   [
+    "SUP-05",
+    "Trailmix Distributors",
+    "desk@trailmix.example",
+    "3 days"
+   ]
+  ],
+  "Notes": [
+   [
+    "Inventory restock review - November 2026"
+   ],
+   [
+    "Stock Status: LOW = On Hand below Reorder Point; OVER = more than 3x Reorder Point."
+   ],
+   [
+    "Helper columns H and I are used by the stock-count macro and are not part of the printed report."
+   ],
+   [
+    "Supplier details are maintained by Purchasing - do not edit the Suppliers sheet."
+   ]
+  ]
+ },
+ "input_sha256": "d274ce8d8f091e7303effd7b48de66bafbfb033bc25c9fca4d235b79ea9c96f8"
+}

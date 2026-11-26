@@ -1,0 +1,135 @@
+{
+  "version": 1,
+  "purpose": "task",
+  "instruction": "The card named \"Quarterly audit checklist\" has passed review. On that card remove the Review label, add the Approved label, add Harper as a member, then move the card to the In Progress list. Do not change any other card.",
+  "operator": "blake",
+  "applications": {
+    "planka": {
+      "cards": [
+        {
+          "key": "t-audit",
+          "name": "Quarterly audit checklist",
+          "list": "Ready",
+          "members": [],
+          "labels": [
+            "Review"
+          ]
+        },
+        {
+          "key": "d-vendor",
+          "name": "Vendor risk review",
+          "list": "Ready",
+          "members": [],
+          "labels": [
+            "Review"
+          ]
+        },
+        {
+          "key": "d-policy",
+          "name": "Policy exception review",
+          "list": "Ready",
+          "members": [],
+          "labels": [
+            "Review"
+          ]
+        }
+      ]
+    }
+  },
+  "initial": [
+    {
+      "app": "planka",
+      "ref": "t-audit",
+      "field": "list",
+      "op": "eq",
+      "value": "Ready"
+    },
+    {
+      "app": "planka",
+      "ref": "t-audit",
+      "field": "labels",
+      "op": "eq",
+      "value": [
+        "Review"
+      ]
+    },
+    {
+      "app": "planka",
+      "ref": "t-audit",
+      "field": "members",
+      "op": "eq",
+      "value": []
+    },
+    {
+      "app": "planka",
+      "ref": "d-vendor",
+      "field": "labels",
+      "op": "contains",
+      "value": "Review"
+    },
+    {
+      "app": "planka",
+      "ref": "d-policy",
+      "field": "labels",
+      "op": "contains",
+      "value": "Review"
+    }
+  ],
+  "goals": [
+    {
+      "app": "planka",
+      "ref": "t-audit",
+      "field": "list",
+      "op": "eq",
+      "value": "In Progress"
+    },
+    {
+      "app": "planka",
+      "ref": "t-audit",
+      "field": "labels",
+      "op": "eq",
+      "value": [
+        "Approved"
+      ]
+    },
+    {
+      "app": "planka",
+      "ref": "t-audit",
+      "field": "members",
+      "op": "contains",
+      "value": "harper"
+    },
+    {
+      "app": "planka",
+      "ref": "d-vendor",
+      "field": "labels",
+      "op": "eq",
+      "value": [
+        "Review"
+      ]
+    },
+    {
+      "app": "planka",
+      "ref": "d-vendor",
+      "field": "members",
+      "op": "eq",
+      "value": []
+    },
+    {
+      "app": "planka",
+      "ref": "d-policy",
+      "field": "labels",
+      "op": "eq",
+      "value": [
+        "Review"
+      ]
+    },
+    {
+      "app": "planka",
+      "ref": "d-policy",
+      "field": "members",
+      "op": "eq",
+      "value": []
+    }
+  ]
+}

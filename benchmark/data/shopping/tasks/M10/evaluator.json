@@ -1,0 +1,51 @@
+{
+  "verification_mode": "exact",
+  "expected": {
+    "favorites": [],
+    "cart": {
+      "IN302": 1,
+      "AU300": 1,
+      "ST302": 1
+    },
+    "variants": {
+      "IN302": "Black",
+      "ST302": "Black"
+    },
+    "page": "cart",
+    "checkout_started": false,
+    "budget": 340,
+    "required_search_terms": [
+      "Input",
+      "Audio",
+      "Storage"
+    ]
+  },
+  "selection_rules": [
+    {
+      "category": "Input",
+      "min_rating": 4.5,
+      "min_stock": 1,
+      "max_delivery_days": 2,
+      "compatibility": "Windows/macOS",
+      "spec": "Silent",
+      "required_variant": "Black"
+    },
+    {
+      "category": "Audio",
+      "min_rating": 4.5,
+      "min_stock": 1,
+      "max_delivery_days": 2,
+      "compatibility": "3.5 mm",
+      "spec": "Closed-back"
+    },
+    {
+      "category": "Storage",
+      "min_rating": 4.5,
+      "min_stock": 1,
+      "max_delivery_days": 2,
+      "compatibility": "Windows/macOS",
+      "spec": "Encrypted",
+      "required_variant": "Black"
+    }
+  ]
+}

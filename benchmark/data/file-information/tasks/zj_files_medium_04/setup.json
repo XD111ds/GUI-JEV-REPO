@@ -1,0 +1,64 @@
+{
+  "task_id": "zj_files_medium_04",
+  "kind": "files",
+  "root_relative": "Documents/Workspace",
+  "initial_view": ".",
+  "directories": [
+    "Incoming",
+    "Published"
+  ],
+  "files": [
+    {
+      "key": "file-001",
+      "asset": "assets/file-001.pdf",
+      "initial": "Incoming/Policy.pdf",
+      "initial_trash": false
+    },
+    {
+      "key": "file-002",
+      "asset": "assets/file-002.pdf",
+      "initial": "Published/Policy.pdf",
+      "initial_trash": false
+    },
+    {
+      "key": "file-003",
+      "asset": "assets/file-003.txt",
+      "initial": "Incoming/Checklist.txt",
+      "initial_trash": false
+    },
+    {
+      "key": "file-004",
+      "asset": "assets/file-004.txt",
+      "initial": "Incoming/KEEP-Notes.txt",
+      "initial_trash": false
+    },
+    {
+      "key": "file-005",
+      "asset": "assets/file-005.txt",
+      "initial": "Published/KEEP-Welcome.txt",
+      "initial_trash": false
+    }
+  ],
+  "assets": {
+    "assets/file-001.pdf": {
+      "sha256": "dd78f124600b8bc2d849c99e41ee7af6c8bcc635f06ed271bbf15c9e4b2d2eff",
+      "bytes": 694
+    },
+    "assets/file-002.pdf": {
+      "sha256": "ccc1e852eb5917196d2d31f3d4fcbd1ecacede6dd941d5558d6f2c3ebe14414c",
+      "bytes": 694
+    },
+    "assets/file-003.txt": {
+      "sha256": "7f7513718a23acb5eb8d32ba0d21694ec24bfc94643ee3d3c759eca1c12e4f72",
+      "bytes": 104
+    },
+    "assets/file-004.txt": {
+      "sha256": "0761d7b7db719ae77d94bc25bea429e51f9b902d64807f0ea3721018c0ba91cd",
+      "bytes": 105
+    },
+    "assets/file-005.txt": {
+      "sha256": "ab20f2bd2980593467f80433db461de5a1df673321ca35c4d48bcab8c0025d97",
+      "bytes": 107
+    }
+  }
+}

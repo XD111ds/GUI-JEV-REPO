@@ -1,0 +1,5 @@
+{
+  "id": "JEV-CS-TBD-H04",
+  "instruction": "审阅第三方邮件时，默认禁止远程内容，移除 tracking-a、tracking-b、ads、old-vendor 四个 .lab.test 的已有允许例外，保留 assets.lab.test。Support、Vendor、Review 都采用本账户独立回执策略，不请求也不返回回执；删除时移到各自现有 Trash，禁止退出清空垃圾箱或清理收件箱。 所有设置原位生效；仅使用可见界面的控件和非文本快捷键，不键入新文字；可以复制粘贴已有元素或内容。assets 远程资源许可、Internal 账户全部配置、全局回执策略、所有邮件及服务器安全设置不变；不发送、不删除、不加载外部真实资源。",
+  "difficulty": "hard"
+}

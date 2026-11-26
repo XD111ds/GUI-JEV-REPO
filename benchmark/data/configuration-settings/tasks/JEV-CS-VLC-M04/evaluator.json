@@ -1,0 +1,144 @@
+{
+  "expected": {
+    "targets": {
+      "vlc": {
+        "snapshot-path": {
+          "operator": "equal",
+          "value": "/home/user/Pictures/Review"
+        },
+        "snapshot-format": {
+          "operator": "equal",
+          "value": "png"
+        },
+        "snapshot-sequential": {
+          "operator": "equal",
+          "value": "1"
+        },
+        "input-record-path": {
+          "operator": "equal",
+          "value": "/home/user/Videos/Review"
+        },
+        "embedded-video": {
+          "operator": "equal",
+          "value": "1"
+        },
+        "qt-video-autoresize": {
+          "operator": "equal",
+          "value": "0"
+        },
+        "fullscreen": {
+          "operator": "equal",
+          "value": "0"
+        },
+        "video-title-show": {
+          "operator": "equal",
+          "value": "0"
+        },
+        "osd": {
+          "operator": "equal",
+          "value": "0"
+        },
+        "spu": {
+          "operator": "equal",
+          "value": "0"
+        },
+        "play-and-pause": {
+          "operator": "equal",
+          "value": "1"
+        },
+        "qt-continue": {
+          "operator": "equal",
+          "value": "0"
+        },
+        "metadata-network-access": {
+          "operator": "equal",
+          "value": "0"
+        },
+        "qt-recentplay": {
+          "operator": "equal",
+          "value": "0"
+        },
+        "qt-pause-minimized": {
+          "operator": "equal",
+          "value": "1"
+        }
+      }
+    },
+    "protected": {
+      "vlc": {
+        "qt-fs-controller": {
+          "operator": "equal",
+          "value": "1"
+        },
+        "freetype-shadow-opacity": {
+          "operator": "nonzero",
+          "value": true
+        },
+        "freetype-background-opacity": {
+          "operator": "nonzero",
+          "value": false
+        },
+        "freetype-rel-fontsize": {
+          "operator": "equal",
+          "value": "16"
+        },
+        "freetype-outline-thickness": {
+          "operator": "equal",
+          "value": "4"
+        },
+        "freetype-color": {
+          "operator": "equal",
+          "value": "16777215"
+        },
+        "freetype-outline-color": {
+          "operator": "equal",
+          "value": "0"
+        },
+        "audio-time-stretch": {
+          "operator": "equal",
+          "value": "1"
+        },
+        "snapshot-prefix": {
+          "operator": "equal",
+          "value": "vlcsnap-"
+        },
+        "aout": {
+          "operator": "equal",
+          "value": "any"
+        },
+        "vout": {
+          "operator": "equal",
+          "value": "any"
+        },
+        "key-play-pause": {
+          "operator": "equal",
+          "value": "Space"
+        },
+        "key-quit": {
+          "operator": "equal",
+          "value": "Ctrl+q"
+        },
+        "freetype-font": {
+          "operator": "equal",
+          "value": "DejaVu Sans"
+        },
+        "sout-x264-preset": {
+          "operator": "equal",
+          "value": "ultrafast"
+        },
+        "sout-x264-tune": {
+          "operator": "equal",
+          "value": "film"
+        },
+        "text-renderer": {
+          "operator": "equal",
+          "value": "any"
+        },
+        "vod-server": {
+          "operator": "equal",
+          "value": "any"
+        }
+      }
+    }
+  }
+}

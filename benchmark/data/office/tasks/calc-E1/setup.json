@@ -1,0 +1,10 @@
+{
+  "inputs": [
+    {
+      "src": "inputs/AR_Aging_Oct2026.xlsx",
+      "dst": "/home/user/Desktop/office/calc-E1/AR_Aging_Oct2026.xlsx",
+      "sha256": "896a81217cd39689b92087b74e363f3fa94736e54e0ab19dcea30810c85d984a"
+    }
+  ],
+  "open": "/home/user/Desktop/office/calc-E1/AR_Aging_Oct2026.xlsx"
+}

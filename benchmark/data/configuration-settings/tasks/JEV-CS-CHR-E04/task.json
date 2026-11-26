@@ -1,0 +1,5 @@
+{
+  "id": "JEV-CS-CHR-E04",
+  "instruction": "旧供应商已停用，请移除 old-vendor.lab.test 和 promo.lab.test 的弹窗允许例外，并将弹窗默认行为设为阻止；保留 billing.lab.test 的结算弹窗许可。 所有设置原位生效；仅使用可见界面的控件和非文本快捷键，不键入新文字；可以复制粘贴已有元素或内容。billing.lab.test 的弹窗允许记录和其他权限全部不变；不删除站点数据。",
+  "difficulty": "easy"
+}

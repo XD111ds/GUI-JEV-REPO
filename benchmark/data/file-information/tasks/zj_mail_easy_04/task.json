@@ -1,0 +1,5 @@
+{
+  "id": "zj_mail_easy_04",
+  "instruction": "Move Resolved - catering and Resolved - transport from Inbox into Resolved. Leave Pending - venue in Inbox, and leave the existing Resolved - registration message in Resolved. Work only in Thunderbird's Local Folders using GUI controls, without entering text. All destination folders and standard tags already exist. Preserve every message's sender, subject, date and body, and do not send email. Unless explicitly requested, leave each message's folder, read status, star and tags unchanged. Automatic marking-as-read on selection is disabled.",
+  "difficulty": "easy"
+}

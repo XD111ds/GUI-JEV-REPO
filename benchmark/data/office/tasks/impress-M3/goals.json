@@ -1,0 +1,293 @@
+{
+ "slide_width": 9144000,
+ "tol": 45720,
+ "order": [
+  "Fabrikam Logistics: Q3 Operations Dashboard",
+  "On-Time Delivery by Week",
+  "Warehouse Utilisation by Site",
+  "Cost per Order by Month",
+  "Returns Rate by Category",
+  "Distribution Network",
+  "Next Review"
+ ],
+ "slides": [
+  {
+   "title": "Fabrikam Logistics: Q3 Operations Dashboard",
+   "shapes": [
+    {
+     "kind": "title",
+     "text": "Fabrikam Logistics: Q3 Operations Dashboard",
+     "geom": [
+      685800,
+      2130425,
+      7772400,
+      1470025
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "Operations review, 21 October 2026",
+     "geom": [
+      1371600,
+      3886200,
+      6400800,
+      1752600
+     ]
+    }
+   ]
+  },
+  {
+   "title": "On-Time Delivery by Week",
+   "shapes": [
+    {
+     "kind": "title",
+     "text": "On-Time Delivery by Week",
+     "geom": [
+      457200,
+      274638,
+      8229600,
+      1143000
+     ]
+    },
+    {
+     "kind": "picture",
+     "text": null,
+     "geom": [
+      411480,
+      1600200,
+      5486400,
+      3108960
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "Source: TMS export, weeks 27 to 39",
+     "geom": [
+      502920,
+      4800600,
+      3840480,
+      365760
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "Fabrikam Internal",
+     "geom": [
+      7223760,
+      6355080,
+      1645920,
+      320040
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Warehouse Utilisation by Site",
+   "shapes": [
+    {
+     "kind": "title",
+     "text": "Warehouse Utilisation by Site",
+     "geom": [
+      457200,
+      274638,
+      8229600,
+      1143000
+     ]
+    },
+    {
+     "kind": "picture",
+     "text": null,
+     "geom": [
+      2926080,
+      1554480,
+      5120640,
+      3200400
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "Source: WMS capacity report, 30 September",
+     "geom": [
+      3291840,
+      4846320,
+      4206240,
+      365760
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "Fabrikam Internal",
+     "geom": [
+      7223760,
+      6355080,
+      1645920,
+      320040
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cost per Order by Month",
+   "shapes": [
+    {
+     "kind": "title",
+     "text": "Cost per Order by Month",
+     "geom": [
+      457200,
+      274638,
+      8229600,
+      1143000
+     ]
+    },
+    {
+     "kind": "picture",
+     "text": null,
+     "geom": [
+      1143000,
+      1645920,
+      5852160,
+      3017520
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "Source: finance ledger, July to September",
+     "geom": [
+      4251960,
+      4754879,
+      3566160,
+      365760
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "Fabrikam Internal",
+     "geom": [
+      7223760,
+      6355080,
+      1645920,
+      320040
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Returns Rate by Category",
+   "shapes": [
+    {
+     "kind": "title",
+     "text": "Returns Rate by Category",
+     "geom": [
+      457200,
+      274638,
+      8229600,
+      1143000
+     ]
+    },
+    {
+     "kind": "picture",
+     "text": null,
+     "geom": [
+      2148840,
+      1508760,
+      5303520,
+      3200400
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "Source: returns desk log, Q3",
+     "geom": [
+      914400,
+      4800600,
+      3108960,
+      365760
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "Fabrikam Internal",
+     "geom": [
+      7223760,
+      6355080,
+      1645920,
+      320040
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Distribution Network",
+   "shapes": [
+    {
+     "kind": "title",
+     "text": "Distribution Network",
+     "geom": [
+      457200,
+      274638,
+      8229600,
+      1143000
+     ]
+    },
+    {
+     "kind": "picture",
+     "text": null,
+     "geom": [
+      457200,
+      1645920,
+      3291840,
+      3291840
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "Three regional hubs: Leeds, Bristol, Glasgow\nTwelve cross-dock sites\nAverage lane length 186 km",
+     "geom": [
+      4114800,
+      1737360,
+      4572000,
+      2194560
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Next Review",
+   "shapes": [
+    {
+     "kind": "title",
+     "text": "Next Review",
+     "geom": [
+      457200,
+      274638,
+      8229600,
+      1143000
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "Operations review on 18 November 2026\nOwner: ops.analytics@fabrikam.example",
+     "geom": [
+      457200,
+      1600200,
+      8229600,
+      4525963
+     ]
+    }
+   ]
+  }
+ ],
+ "chart_slides": [
+  "On-Time Delivery by Week",
+  "Warehouse Utilisation by Site",
+  "Cost per Order by Month",
+  "Returns Rate by Category"
+ ],
+ "captions": {
+  "On-Time Delivery by Week": "Source: TMS export, weeks 27 to 39",
+  "Warehouse Utilisation by Site": "Source: WMS capacity report, 30 September",
+  "Cost per Order by Month": "Source: finance ledger, July to September",
+  "Returns Rate by Category": "Source: returns desk log, Q3"
+ },
+ "input_sha256": "1794806b984c599442bef8f0806a815faaced9a0f166ec62031be29eb0d73389"
+}

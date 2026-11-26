@@ -1,0 +1,403 @@
+{
+ "sheets_initial": [
+  "Index",
+  "West",
+  "North",
+  "East"
+ ],
+ "order": [
+  "Index",
+  "North",
+  "East",
+  "West"
+ ],
+ "tab_colors": {
+  "North": "2A6099",
+  "East": "00A933",
+  "West": "FF8000"
+ },
+ "header": [
+  "Order ID",
+  "Sales Rep",
+  "Product",
+  "Units",
+  "Revenue",
+  "Cost"
+ ],
+ "money_cols": [
+  5,
+  6
+ ],
+ "number_format": "#,##0.00",
+ "regions": {
+  "West": [
+   [
+    "W-7103",
+    "G. Alvarez",
+    "Office Chair",
+    11,
+    2077.31,
+    1312.93
+   ],
+   [
+    "W-7105",
+    "G. Alvarez",
+    "Whiteboard",
+    12,
+    1085.61,
+    801.73
+   ],
+   [
+    "W-7108",
+    "G. Alvarez",
+    "Whiteboard",
+    31,
+    2858.3,
+    1669.31
+   ],
+   [
+    "W-7111",
+    "G. Alvarez",
+    "Monitor Arm",
+    19,
+    1408.63,
+    911.49
+   ],
+   [
+    "W-7113",
+    "H. Brooks",
+    "Desk Lamp",
+    32,
+    1178.3,
+    686.47
+   ],
+   [
+    "W-7117",
+    "I. Kowalski",
+    "Filing Cabinet",
+    26,
+    3600.5,
+    2609.47
+   ],
+   [
+    "W-7121",
+    "I. Kowalski",
+    "Standing Desk",
+    4,
+    1679.71,
+    1170.75
+   ],
+   [
+    "W-7123",
+    "H. Brooks",
+    "Filing Cabinet",
+    32,
+    4697.9,
+    2993.99
+   ],
+   [
+    "W-7125",
+    "G. Alvarez",
+    "Monitor Arm",
+    40,
+    2734.58,
+    1968.72
+   ],
+   [
+    "W-7128",
+    "I. Kowalski",
+    "Desk Lamp",
+    34,
+    1283.26,
+    891.52
+   ],
+   [
+    "W-7132",
+    "H. Brooks",
+    "Office Chair",
+    34,
+    5828.74,
+    4082.33
+   ],
+   [
+    "W-7136",
+    "H. Brooks",
+    "Desk Lamp",
+    11,
+    400.01,
+    261.43
+   ],
+   [
+    "W-7139",
+    "H. Brooks",
+    "Whiteboard",
+    19,
+    1701.42,
+    1072.15
+   ],
+   [
+    "W-7142",
+    "I. Kowalski",
+    "Whiteboard",
+    7,
+    647.59,
+    447.68
+   ],
+   [
+    "W-7143",
+    "G. Alvarez",
+    "Desk Lamp",
+    7,
+    254.23,
+    143.38
+   ]
+  ],
+  "North": [
+   [
+    "N-5102",
+    "B. Osei",
+    "Monitor Arm",
+    31,
+    2164.67,
+    1210.6
+   ],
+   [
+    "N-5104",
+    "A. Lindqvist",
+    "Desk Lamp",
+    11,
+    407.97,
+    256.26
+   ],
+   [
+    "N-5109",
+    "B. Osei",
+    "Monitor Arm",
+    33,
+    2332.12,
+    1710.9
+   ],
+   [
+    "N-5111",
+    "C. Moreau",
+    "Whiteboard",
+    17,
+    1622.8,
+    916.6
+   ],
+   [
+    "N-5114",
+    "A. Lindqvist",
+    "Whiteboard",
+    10,
+    919.26,
+    662.11
+   ],
+   [
+    "N-5117",
+    "B. Osei",
+    "Standing Desk",
+    21,
+    8600.37,
+    5182.17
+   ],
+   [
+    "N-5121",
+    "A. Lindqvist",
+    "Whiteboard",
+    31,
+    2800.82,
+    1721.33
+   ],
+   [
+    "N-5124",
+    "A. Lindqvist",
+    "Monitor Arm",
+    7,
+    474.64,
+    301.6
+   ],
+   [
+    "N-5127",
+    "C. Moreau",
+    "Filing Cabinet",
+    36,
+    5398.31,
+    3451.7
+   ],
+   [
+    "N-5129",
+    "A. Lindqvist",
+    "Filing Cabinet",
+    36,
+    5173.79,
+    3580.88
+   ],
+   [
+    "N-5133",
+    "B. Osei",
+    "Filing Cabinet",
+    25,
+    3792.18,
+    2670.21
+   ],
+   [
+    "N-5136",
+    "A. Lindqvist",
+    "Whiteboard",
+    10,
+    867.79,
+    593.43
+   ],
+   [
+    "N-5139",
+    "A. Lindqvist",
+    "Filing Cabinet",
+    14,
+    2051.21,
+    1480.23
+   ],
+   [
+    "N-5141",
+    "A. Lindqvist",
+    "Filing Cabinet",
+    29,
+    4054.22,
+    2540.01
+   ]
+  ],
+  "East": [
+   [
+    "E-6101",
+    "E. Novak",
+    "Filing Cabinet",
+    31,
+    4355.23,
+    2672.4
+   ],
+   [
+    "E-6105",
+    "E. Novak",
+    "Monitor Arm",
+    23,
+    1635.28,
+    1165.46
+   ],
+   [
+    "E-6109",
+    "F. Haddad",
+    "Desk Lamp",
+    18,
+    633.0,
+    439.86
+   ],
+   [
+    "E-6111",
+    "F. Haddad",
+    "Whiteboard",
+    37,
+    3356.45,
+    1894.77
+   ],
+   [
+    "E-6113",
+    "F. Haddad",
+    "Standing Desk",
+    34,
+    13374.76,
+    9598.38
+   ],
+   [
+    "E-6117",
+    "E. Novak",
+    "Standing Desk",
+    30,
+    12479.55,
+    7853.9
+   ],
+   [
+    "E-6120",
+    "E. Novak",
+    "Monitor Arm",
+    40,
+    2913.8,
+    1712.09
+   ],
+   [
+    "E-6122",
+    "D. Tanaka",
+    "Office Chair",
+    37,
+    6443.44,
+    4657.69
+   ],
+   [
+    "E-6127",
+    "E. Novak",
+    "Filing Cabinet",
+    39,
+    5647.45,
+    3993.31
+   ],
+   [
+    "E-6129",
+    "F. Haddad",
+    "Office Chair",
+    19,
+    3274.77,
+    1894.72
+   ],
+   [
+    "E-6131",
+    "D. Tanaka",
+    "Monitor Arm",
+    8,
+    579.1,
+    338.52
+   ],
+   [
+    "E-6135",
+    "D. Tanaka",
+    "Filing Cabinet",
+    4,
+    552.83,
+    393.18
+   ]
+  ]
+ },
+ "index_values": [
+  [
+   "Regional sales pack - October 2026",
+   null
+  ],
+  [
+   "Region",
+   "Tab color"
+  ],
+  [
+   "North",
+   "Blue"
+  ],
+  [
+   "East",
+   "Green"
+  ],
+  [
+   "West",
+   "Orange"
+  ],
+  [
+   null,
+   null
+  ],
+  [
+   "Sheet order: Index first, then the regions in the order listed above.",
+   null
+  ],
+  [
+   "House format (see the East sheet): Revenue and Cost as #,##0.00; header row frozen.",
+   null
+  ]
+ ],
+ "input_sha256": "aa38466cc3b8360b82b26c9e910e2ae5a39fad841c7321d726d72f094b1764ff"
+}

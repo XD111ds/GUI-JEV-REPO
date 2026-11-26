@@ -1,0 +1,42 @@
+{
+  "messages": {
+    "message-001": {
+      "final_folders": [
+        "Inbox"
+      ],
+      "final_read": false,
+      "final_starred": false,
+      "final_tags": [
+        "$label2"
+      ]
+    },
+    "message-002": {
+      "final_folders": [
+        "Inbox"
+      ],
+      "final_read": false,
+      "final_starred": false,
+      "final_tags": [
+        "$label2"
+      ]
+    },
+    "message-003": {
+      "final_folders": [
+        "Inbox"
+      ],
+      "final_read": false,
+      "final_starred": false,
+      "final_tags": [
+        "$label1"
+      ]
+    },
+    "message-004": {
+      "final_folders": [
+        "Inbox"
+      ],
+      "final_read": false,
+      "final_starred": false,
+      "final_tags": []
+    }
+  }
+}

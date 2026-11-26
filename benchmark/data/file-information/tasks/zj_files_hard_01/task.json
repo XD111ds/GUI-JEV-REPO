@@ -1,0 +1,5 @@
+{
+  "id": "zj_files_hard_01",
+  "instruction": "Keep every Source file in place. In Delivery/Client create copies of Source/Current/Guide.pdf, Checklist.txt, Front.png and Side.png. In Delivery/Operations create copies of Source/Current/Checklist.txt, Roster.txt and Timeline.txt. Do not copy Source/Legacy/Checklist.txt or Internal.txt. Preserve all KEEP files and create no other copies. Use only the graphical file manager without entering text. Keep all file contents intact. Leave every unmentioned item in place and leave no extra copies. All named destinations already exist unless they are created by extracting an archive.",
+  "difficulty": "hard"
+}

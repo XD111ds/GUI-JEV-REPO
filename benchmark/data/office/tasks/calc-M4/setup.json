@@ -1,0 +1,10 @@
+{
+  "inputs": [
+    {
+      "src": "inputs/Regional_Sales_Oct2026.xlsx",
+      "dst": "/home/user/Desktop/office/calc-M4/Regional_Sales_Oct2026.xlsx",
+      "sha256": "aa38466cc3b8360b82b26c9e910e2ae5a39fad841c7321d726d72f094b1764ff"
+    }
+  ],
+  "open": "/home/user/Desktop/office/calc-M4/Regional_Sales_Oct2026.xlsx"
+}

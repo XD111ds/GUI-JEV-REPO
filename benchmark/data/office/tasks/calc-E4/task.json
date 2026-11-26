@@ -1,0 +1,5 @@
+{
+  "id": "calc-E4",
+  "instruction": "Duty_Roster_Dec2026.xlsx is open. Payroll needs the premium-rate days in the December duty roster to stand out. On the Roster sheet, give every Saturday and Sunday date column the background colour Red and every company holiday listed on the Holidays sheet for December the background colour Yellow (standard palette colours). Colour the whole date column of the roster, from the date in row 1 down to the last staff row (row 12); colouring the entire spreadsheet column is also fine. Leave the Staff column, all other date columns (including the existing light green annual-leave cells) and the Holidays sheet unchanged, and do not edit, hide, delete or reorder anything. Save the file in place, keeping its current format.",
+  "difficulty": "medium"
+}

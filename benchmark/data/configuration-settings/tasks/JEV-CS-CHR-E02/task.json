@@ -1,0 +1,5 @@
+{
+  "id": "JEV-CS-CHR-E02",
+  "instruction": "培训已经结束，请把 training.lab.test 的摄像头、麦克风与位置权限全部设为阻止。meet.lab.test 仍需摄像头和麦克风。 所有设置原位生效；仅使用可见界面的控件和非文本快捷键，不键入新文字；可以复制粘贴已有元素或内容。meet.lab.test 的摄像头、麦克风允许及位置阻止保持不变；不清理站点数据或登录状态。",
+  "difficulty": "easy"
+}

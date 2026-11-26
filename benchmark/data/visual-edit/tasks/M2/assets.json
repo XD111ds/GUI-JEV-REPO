@@ -1,0 +1,32 @@
+[
+  {
+    "path": "inputs/divider.png",
+    "destination": "/home/user/Desktop/visual-edit/M2/divider.png",
+    "sha256": "58eed4599eb9acd4b97b03a8ecc5203695c87569e8d486d5c0dd892334c6a028"
+  },
+  {
+    "path": "inputs/initial.mlt",
+    "destination": "/home/user/Desktop/visual-edit/M2/initial.mlt",
+    "sha256": "da5e87a63da1c89ddf70d0414991028c3759f58dc5aef909918610f59f6ddd2e"
+  },
+  {
+    "path": "inputs/reference.png",
+    "destination": "/home/user/Desktop/visual-edit/M2/reference.png",
+    "sha256": "7b316c2a7bad11b33cd9b1941bd89b6cf6739b11d35425b0f41d16bc14ab2fc0"
+  },
+  {
+    "path": "inputs/shot01.mp4",
+    "destination": "/home/user/Desktop/visual-edit/M2/shot01.mp4",
+    "sha256": "2198b472ac963a634337bd2f842aa21f3a1b6deafe3a6f0b1d2a6c13524199b7"
+  },
+  {
+    "path": "inputs/shot02.mp4",
+    "destination": "/home/user/Desktop/visual-edit/M2/shot02.mp4",
+    "sha256": "06aa2806071b00b8f6f5fa3b73cfe1205cb58bb51410a078cb9bd656746a7f9e"
+  },
+  {
+    "path": "inputs/shot03.mp4",
+    "destination": "/home/user/Desktop/visual-edit/M2/shot03.mp4",
+    "sha256": "9ebc3df60f488cd1b2f224d481d5858b64be50e6a9db4064df90ba2650af8eb3"
+  }
+]

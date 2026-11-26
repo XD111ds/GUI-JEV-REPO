@@ -1,0 +1,52 @@
+{
+  "verification_mode": "exact",
+  "expected": {
+    "favorites": [],
+    "cart": {
+      "IN270": 1,
+      "WO272": 1,
+      "AU270": 1
+    },
+    "variants": {
+      "IN270": "White"
+    },
+    "page": "cart",
+    "checkout_started": false,
+    "budget": 280,
+    "required_search_terms": [
+      "Input",
+      "Workspace",
+      "Audio"
+    ]
+  },
+  "selection_rules": [
+    {
+      "category": "Input",
+      "min_rating": 4.5,
+      "min_stock": 1,
+      "max_delivery_days": 2,
+      "compatibility": "Windows/macOS",
+      "spec": "Ergonomic",
+      "required_variant": "White",
+      "preference": "highest_rating"
+    },
+    {
+      "category": "Workspace",
+      "min_rating": 4.5,
+      "min_stock": 1,
+      "max_delivery_days": 2,
+      "compatibility": "Standard desk",
+      "spec": "Memory foam",
+      "preference": "longest_warranty"
+    },
+    {
+      "category": "Audio",
+      "min_rating": 4.5,
+      "min_stock": 1,
+      "max_delivery_days": 2,
+      "compatibility": "3.5 mm",
+      "spec": "Closed-back",
+      "preference": "fastest_delivery"
+    }
+  ]
+}

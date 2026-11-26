@@ -1,0 +1,5 @@
+{
+  "output": "/home/user/Desktop/office/impress-M4/Tailspin_2027_Roadmap.pptx",
+  "module": "evaluator.py",
+  "expected": "goals.json"
+}

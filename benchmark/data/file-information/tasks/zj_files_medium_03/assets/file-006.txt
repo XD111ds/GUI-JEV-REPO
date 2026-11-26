@@ -1,0 +1,2 @@
+Extract a delivery and file its guide: KEEP-Index.txt
+Original task-owned content; preserve this file.

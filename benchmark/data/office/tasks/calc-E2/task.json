@@ -1,0 +1,5 @@
+{
+  "id": "calc-E2",
+  "instruction": "Sales_Report_Oct2026.xlsx is open. Before the October sales report goes to the regional managers, tidy up the Sales sheet: make the header row (row 1) bold, freeze the first row so the header stays visible while scrolling, format the Unit Price and Amount columns as Hong Kong dollar currency with two decimals (for example HK$1,234.50), and set every column of the table (A to H) to its optimal width so that no text is cut off and no number shows as ###. Do not change any values, the formats of the other columns, or the Notes sheet, and do not hide, delete or reorder anything. Save the file in place, keeping its current format.",
+  "difficulty": "hard"
+}

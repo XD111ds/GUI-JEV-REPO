@@ -1,0 +1,10 @@
+{
+  "inputs": [
+    {
+      "src": "inputs/Tailspin_2027_Roadmap.pptx",
+      "dst": "/home/user/Desktop/office/impress-M4/Tailspin_2027_Roadmap.pptx",
+      "sha256": "3c63bea0a7264a78da451273c31442ae763464c412da9db816f37b24533547a2"
+    }
+  ],
+  "open": "/home/user/Desktop/office/impress-M4/Tailspin_2027_Roadmap.pptx"
+}

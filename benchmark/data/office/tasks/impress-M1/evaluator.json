@@ -1,0 +1,5 @@
+{
+  "output": "/home/user/Desktop/office/impress-M1/Woodgrove_Atlas_SteerCo.pptx",
+  "module": "evaluator.py",
+  "expected": "goals.json"
+}

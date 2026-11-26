@@ -1,0 +1,23 @@
+{
+  "frames": 300,
+  "pixel_mae_max": 8,
+  "project_export_mae_max": 3,
+  "coverage": {
+    "shot01.mp4": [
+      [
+        0,
+        300,
+        30,
+        329
+      ]
+    ]
+  },
+  "protected_rois": [
+    [
+      0,
+      0,
+      320,
+      180
+    ]
+  ]
+}

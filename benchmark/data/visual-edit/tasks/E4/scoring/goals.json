@@ -1,0 +1,43 @@
+{
+  "frames": 300,
+  "pixel_mae_max": 8,
+  "project_export_mae_max": 3,
+  "coverage": {
+    "shot01.mp4": [
+      [
+        0,
+        300,
+        0,
+        299
+      ]
+    ],
+    "badge.png": [
+      [
+        60,
+        240,
+        0,
+        179
+      ]
+    ]
+  },
+  "localized_rois": [
+    [
+      232,
+      10,
+      312,
+      38
+    ]
+  ],
+  "protected_rois": [
+    [
+      60,
+      45,
+      220,
+      175
+    ]
+  ],
+  "badge_interval": [
+    60,
+    240
+  ]
+}

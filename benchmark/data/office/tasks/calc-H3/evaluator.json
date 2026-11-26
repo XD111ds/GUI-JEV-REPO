@@ -1,0 +1,5 @@
+{
+  "output": "/home/user/Desktop/office/calc-H3/Staff_Survey_2026.xlsx",
+  "module": "evaluator.py",
+  "expected": "goals.json"
+}

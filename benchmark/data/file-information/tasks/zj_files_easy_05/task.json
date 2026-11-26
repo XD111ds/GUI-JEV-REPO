@@ -1,0 +1,5 @@
+{
+  "id": "zj_files_easy_05",
+  "instruction": "Show hidden files and move .intake/Release-Checklist.txt into Review. Leave .intake/KEEP-Reference.txt and README.txt where they are; do not delete the hidden directory. Use only the graphical file manager without entering text. Keep all file contents intact. Leave every unmentioned item in place and leave no extra copies. All named destinations already exist unless they are created by extracting an archive.",
+  "difficulty": "easy"
+}

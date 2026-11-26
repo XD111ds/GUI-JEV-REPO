@@ -1,0 +1,10 @@
+{
+  "inputs": [
+    {
+      "src": "inputs/Supervisor_Onboarding_Week1.pptx",
+      "dst": "/home/user/Desktop/office/impress-E2/Supervisor_Onboarding_Week1.pptx",
+      "sha256": "35c8556048320daf608e60f7c4122213ba5208984984041a18d48a89652d4406"
+    }
+  ],
+  "open": "/home/user/Desktop/office/impress-E2/Supervisor_Onboarding_Week1.pptx"
+}

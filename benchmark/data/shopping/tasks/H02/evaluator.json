@@ -1,0 +1,67 @@
+{
+  "verification_mode": "constraints",
+  "expected": {
+    "favorites": [],
+    "cart": {
+      "VI422": 3,
+      "AU421": 3,
+      "NE422": 1,
+      "PO421": 3
+    },
+    "variants": {
+      "VI422": "Black",
+      "AU421": "Navy"
+    },
+    "page": "cart",
+    "checkout_started": false,
+    "budget": 1081,
+    "required_search_terms": [
+      "Video",
+      "Audio",
+      "Network",
+      "Power"
+    ]
+  },
+  "selection_rules": [
+    {
+      "category": "Video",
+      "min_rating": 4.5,
+      "min_stock": 3,
+      "max_delivery_days": 2,
+      "quantity": 3,
+      "compatibility": "Tripod mount",
+      "spec": "Low-light",
+      "required_variant": "Black"
+    },
+    {
+      "category": "Audio",
+      "min_rating": 4.5,
+      "min_stock": 3,
+      "max_delivery_days": 2,
+      "quantity": 3,
+      "compatibility": "USB-C",
+      "spec": "ANC",
+      "required_variant": "Navy",
+      "preference": "highest_rating"
+    },
+    {
+      "category": "Network",
+      "min_rating": 4.5,
+      "min_stock": 1,
+      "max_delivery_days": 2,
+      "quantity": 1,
+      "compatibility": "Fiber modem",
+      "spec": "Wi-Fi 6"
+    },
+    {
+      "category": "Power",
+      "min_rating": 4.5,
+      "min_stock": 3,
+      "max_delivery_days": 2,
+      "quantity": 3,
+      "compatibility": "USB-C devices",
+      "spec": "65W GaN",
+      "preference": "fastest_delivery"
+    }
+  ]
+}

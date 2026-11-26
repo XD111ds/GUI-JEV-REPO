@@ -1,0 +1,36 @@
+{
+  "final_directories": [
+    "Incoming",
+    "Published"
+  ],
+  "files": {
+    "file-001": {
+      "final": [
+        "Published/Policy.pdf"
+      ],
+      "trash": false
+    },
+    "file-002": {
+      "final": [],
+      "trash": true
+    },
+    "file-003": {
+      "final": [
+        "Published/Checklist.txt"
+      ],
+      "trash": false
+    },
+    "file-004": {
+      "final": [
+        "Incoming/KEEP-Notes.txt"
+      ],
+      "trash": false
+    },
+    "file-005": {
+      "final": [
+        "Published/KEEP-Welcome.txt"
+      ],
+      "trash": false
+    }
+  }
+}

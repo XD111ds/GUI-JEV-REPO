@@ -1,0 +1,54 @@
+{
+  "task_id": "zj_files_easy_02",
+  "kind": "files",
+  "root_relative": "Documents/Workspace",
+  "initial_view": ".",
+  "directories": [
+    "Handoff",
+    "Originals"
+  ],
+  "files": [
+    {
+      "key": "file-001",
+      "asset": "assets/file-001.pdf",
+      "initial": "Originals/Guide.pdf",
+      "initial_trash": false
+    },
+    {
+      "key": "file-002",
+      "asset": "assets/file-002.txt",
+      "initial": "Originals/Quickstart.txt",
+      "initial_trash": false
+    },
+    {
+      "key": "file-003",
+      "asset": "assets/file-003.png",
+      "initial": "Originals/Logo.png",
+      "initial_trash": false
+    },
+    {
+      "key": "file-004",
+      "asset": "assets/file-004.txt",
+      "initial": "Handoff/KEEP-Contact.txt",
+      "initial_trash": false
+    }
+  ],
+  "assets": {
+    "assets/file-001.pdf": {
+      "sha256": "f010e696c6e9c45031b5408e21bf9bf26c3d6857bbc4729ecff51d302effcfc6",
+      "bytes": 718
+    },
+    "assets/file-002.txt": {
+      "sha256": "60cb692b512af1e2b1206434610eaed06973cac8a358a8e2a9321fb0df6723d0",
+      "bytes": 106
+    },
+    "assets/file-003.png": {
+      "sha256": "7c2f4da761385d7abd62ca81cf00d0a0aadce0ae815d446679eb686f5a255d88",
+      "bytes": 779
+    },
+    "assets/file-004.txt": {
+      "sha256": "329bc85d69678f9973fb93e26342dcda17ea4e001145e6da83a32d262ec73c27",
+      "bytes": 108
+    }
+  }
+}

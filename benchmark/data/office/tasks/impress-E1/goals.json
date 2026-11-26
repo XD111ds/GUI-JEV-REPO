@@ -1,0 +1,122 @@
+{
+ "n_slides": 11,
+ "order": [
+  "Q4 2026 Service Review",
+  "Agenda",
+  "Account Overview",
+  "Delivery Performance",
+  "Cost and Savings",
+  "Service Improvements",
+  "2027 Proposal",
+  "Next Steps",
+  "Thank You"
+ ],
+ "backup": [
+  "Backup: Lane-Level Delivery Data",
+  "Backup: Internal Margin Analysis"
+ ],
+ "slides": [
+  {
+   "title": "Q4 2026 Service Review",
+   "texts": [
+    "Fabrikam Logistics for Contoso Retail\nClient meeting, 12 November 2026",
+    "Q4 2026 Service Review"
+   ],
+   "n_shapes": 2
+  },
+  {
+   "title": "Agenda",
+   "texts": [
+    "Account Overview\nDelivery Performance\nCost and Savings\nService Improvements\n2027 Proposal\nNext Steps",
+    "Agenda"
+   ],
+   "n_shapes": 2
+  },
+  {
+   "title": "Account Overview",
+   "texts": [
+    "Account Overview",
+    "Contract since March 2023, renewed in 2025\nThree distribution centres served: Leeds, Bristol, Glasgow\nAverage 1,850 outbound orders per week in Q4"
+   ],
+   "n_shapes": 2
+  },
+  {
+   "title": "Delivery Performance",
+   "texts": [
+    "Delivery Performance",
+    "On-time delivery 96.4% (target 95%)\nDamaged shipments down to 0.3% from 0.6%\nGlasgow lane missed target in October"
+   ],
+   "n_shapes": 2
+  },
+  {
+   "title": "Cost and Savings",
+   "texts": [
+    "Cost and Savings",
+    "Freight cost per order down 4.1% year on year\nRoute consolidation saved 38,000 GBP this quarter\nFuel surcharge stable since August"
+   ],
+   "n_shapes": 2
+  },
+  {
+   "title": "Service Improvements",
+   "texts": [
+    "Live tracking portal launched in September\nWeekend collection pilot at the Leeds site\nReturns processed within 48 hours",
+    "Service Improvements"
+   ],
+   "n_shapes": 2
+  },
+  {
+   "title": "2027 Proposal",
+   "texts": [
+    "2027 Proposal",
+    "Add a fourth site in Birmingham from April\nTwo-year price lock on core lanes\nQuarterly joint review instead of half-yearly"
+   ],
+   "n_shapes": 2
+  },
+  {
+   "title": "Next Steps",
+   "texts": [
+    "Contoso to confirm the Birmingham volumes by 30 November\nFabrikam to send the draft contract amendment\nFollow-up meeting in early December",
+    "Next Steps"
+   ],
+   "n_shapes": 2
+  },
+  {
+   "title": "Thank You",
+   "texts": [
+    "Questions and discussion\naccount.team@fabrikam.example",
+    "Thank You"
+   ],
+   "n_shapes": 2
+  },
+  {
+   "title": "Backup: Lane-Level Delivery Data",
+   "texts": [
+    "Backup: Lane-Level Delivery Data",
+    "Leeds: 97.8% on time, 610 orders per week\nBristol: 96.9% on time, 540 orders per week\nGlasgow: 94.1% on time, 700 orders per week"
+   ],
+   "n_shapes": 2
+  },
+  {
+   "title": "Backup: Internal Margin Analysis",
+   "texts": [
+    "Backup: Internal Margin Analysis",
+    "For Fabrikam staff only\nGross margin on the account 11.2%\nBirmingham site breaks even at 400 orders per week"
+   ],
+   "n_shapes": 2
+  }
+ ],
+ "initial_order": [
+  "Q4 2026 Service Review",
+  "Agenda",
+  "Service Improvements",
+  "Next Steps",
+  "Backup: Lane-Level Delivery Data",
+  "Delivery Performance",
+  "2027 Proposal",
+  "Account Overview",
+  "Backup: Internal Margin Analysis",
+  "Cost and Savings",
+  "Thank You"
+ ],
+ "input_sha256": "b20f2b515e57a89b27549746ebfbe0a912a4be60a8347826ef2c572b32698d93"
+}

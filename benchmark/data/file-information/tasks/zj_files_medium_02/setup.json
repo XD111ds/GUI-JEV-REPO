@@ -1,0 +1,78 @@
+{
+  "task_id": "zj_files_medium_02",
+  "kind": "files",
+  "root_relative": "Documents/Workspace",
+  "initial_view": ".",
+  "directories": [
+    "Delivery",
+    "Delivery/Team-A",
+    "Delivery/Team-B",
+    "Drafts",
+    "Reference",
+    "Working"
+  ],
+  "files": [
+    {
+      "key": "file-001",
+      "asset": "assets/file-001.pdf",
+      "initial": "Reference/Policy.pdf",
+      "initial_trash": false
+    },
+    {
+      "key": "file-002",
+      "asset": "assets/file-002.txt",
+      "initial": "Drafts/Runbook.txt",
+      "initial_trash": false
+    },
+    {
+      "key": "file-003",
+      "asset": "assets/file-003.txt",
+      "initial": "Drafts/Roster.txt",
+      "initial_trash": false
+    },
+    {
+      "key": "file-004",
+      "asset": "assets/file-004.txt",
+      "initial": "Reference/Internal-Notes.txt",
+      "initial_trash": false
+    },
+    {
+      "key": "file-005",
+      "asset": "assets/file-005.txt",
+      "initial": "Delivery/Team-A/KEEP-Contact.txt",
+      "initial_trash": false
+    },
+    {
+      "key": "file-006",
+      "asset": "assets/file-006.txt",
+      "initial": "Working/KEEP-Queue.txt",
+      "initial_trash": false
+    }
+  ],
+  "assets": {
+    "assets/file-001.pdf": {
+      "sha256": "9c8ec4853cf9ad8aaf795ad4f0ab3b4f2a31099da8a99117498bfd3e6769f541",
+      "bytes": 731
+    },
+    "assets/file-002.txt": {
+      "sha256": "f066f031b1e9338e4c323e06c5689b011812065129ead4e7ea119f94cbc19233",
+      "bytes": 115
+    },
+    "assets/file-003.txt": {
+      "sha256": "9f2136417eddc497a929e543695eb05432287039057edd1d44630838e0529b12",
+      "bytes": 114
+    },
+    "assets/file-004.txt": {
+      "sha256": "fa780921bc970c5bea46838e80fb3a6a1e89c0c9217c607b4bc1ec40cbd38641",
+      "bytes": 122
+    },
+    "assets/file-005.txt": {
+      "sha256": "bb1f29a4831f0789ad05b53004fa0a2182645d725ccd35545a8fb5a5cabe3204",
+      "bytes": 120
+    },
+    "assets/file-006.txt": {
+      "sha256": "ef9e100569cb4a820e54a01f2508391e560961d4746b733bc818e471f19763a2",
+      "bytes": 118
+    }
+  }
+}

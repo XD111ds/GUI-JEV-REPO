@@ -1,0 +1,5 @@
+{
+  "id": "impress-M2",
+  "instruction": "Northwind_Q3_QBR.pptx is open. Bring this deck in line with the current company template before it goes to the executive team. Some slides were copied from last year's deck and still use the old 2024 master slide (beige background, no blue band); every slide must use the current master slides with the blue band: the content slides the current Title and Content master, the cover and the Thank You slide the current Title Slide master. Then remove the old 2024 master slide from the file. Add slide numbers and the date to the slides; the date must update automatically and use the format \"November 2, 2026\" (full month name, day, year). The cover and the Thank You slide must show neither a slide number nor a date. Do not change the layout, order or text of any slide. Save the file in place, keeping its current format.",
+  "difficulty": "easy"
+}

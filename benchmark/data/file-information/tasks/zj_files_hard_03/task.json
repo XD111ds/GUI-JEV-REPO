@@ -1,0 +1,5 @@
+{
+  "id": "zj_files_hard_03",
+  "instruction": "Move the entire Incoming/Orion folder into Active and the entire Incoming/Vega folder into Archive. Then move Incoming/Handover.txt into Active/Orion/Docs. Preserve all folder structures, Incoming/Delta, Incoming/KEEP-Queue.txt and existing Active/KEEP-Index.txt. The old Incoming/Orion and Incoming/Vega trees must be gone. Use only the graphical file manager without entering text. Keep all file contents intact. Leave every unmentioned item in place and leave no extra copies. All named destinations already exist unless they are created by extracting an archive.",
+  "difficulty": "hard"
+}

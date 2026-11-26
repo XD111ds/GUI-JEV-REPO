@@ -1,0 +1,34 @@
+{
+  "final_directories": [
+    "Handoff",
+    "Originals"
+  ],
+  "files": {
+    "file-001": {
+      "final": [
+        "Originals/Guide.pdf",
+        "Handoff/Guide.pdf"
+      ],
+      "trash": false
+    },
+    "file-002": {
+      "final": [
+        "Originals/Quickstart.txt",
+        "Handoff/Quickstart.txt"
+      ],
+      "trash": false
+    },
+    "file-003": {
+      "final": [
+        "Originals/Logo.png"
+      ],
+      "trash": false
+    },
+    "file-004": {
+      "final": [
+        "Handoff/KEEP-Contact.txt"
+      ],
+      "trash": false
+    }
+  }
+}

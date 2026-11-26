@@ -1,0 +1,5 @@
+{
+  "output": "/home/user/Desktop/office/calc-E4/Duty_Roster_Dec2026.xlsx",
+  "module": "evaluator.py",
+  "expected": "goals.json"
+}

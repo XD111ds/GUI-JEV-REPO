@@ -1,0 +1,64 @@
+{
+  "final_directories": [
+    "Archive",
+    "Archive/v1",
+    "Handoff",
+    "Inbox",
+    "Inbox/v2",
+    "Published"
+  ],
+  "files": {
+    "file-001": {
+      "final": [
+        "Archive/v1/Handbook.pdf"
+      ],
+      "trash": false,
+      "final_mode": 420
+    },
+    "file-002": {
+      "final": [
+        "Published/Handbook.pdf",
+        "Handoff/Handbook.pdf"
+      ],
+      "trash": false,
+      "final_mode": 292
+    },
+    "file-003": {
+      "final": [
+        "Archive/v1/Policy.pdf"
+      ],
+      "trash": false,
+      "final_mode": 420
+    },
+    "file-004": {
+      "final": [
+        "Published/Policy.pdf",
+        "Handoff/Policy.pdf"
+      ],
+      "trash": false,
+      "final_mode": 292
+    },
+    "file-005": {
+      "final": [],
+      "trash": true
+    },
+    "file-006": {
+      "final": [
+        "Published/KEEP-Index.txt"
+      ],
+      "trash": false
+    },
+    "file-007": {
+      "final": [
+        "Archive/v1/KEEP-History.txt"
+      ],
+      "trash": false
+    },
+    "file-008": {
+      "final": [
+        "Handoff/KEEP-Contact.txt"
+      ],
+      "trash": false
+    }
+  }
+}

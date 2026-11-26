@@ -1,0 +1,5 @@
+{
+  "output": "/home/user/Desktop/office/writer-M1/Closeout_Report_WMS.docx",
+  "module": "evaluator.py",
+  "expected": "goals.json"
+}

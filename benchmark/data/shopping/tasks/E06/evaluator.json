@@ -1,0 +1,35 @@
+{
+  "verification_mode": "exact",
+  "expected": {
+    "favorites": [
+      "ST062"
+    ],
+    "cart": {},
+    "variants": {},
+    "page": "favorites",
+    "checkout_started": false,
+    "filters": {
+      "rating": 4.7,
+      "price": 160,
+      "stock": true
+    },
+    "sort": "price_asc",
+    "budget": 160,
+    "required_search_terms": [
+      "Storage"
+    ]
+  },
+  "selection_rules": [
+    {
+      "category": "Storage",
+      "min_rating": 4.7,
+      "min_stock": 1,
+      "max_delivery_days": 2,
+      "compatibility": "Windows/macOS",
+      "spec": "Encrypted",
+      "warranty": "2 years",
+      "max_price": 160,
+      "preference": "lowest_price"
+    }
+  ]
+}
